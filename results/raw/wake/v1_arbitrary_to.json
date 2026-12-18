@@ -1,0 +1,45 @@
+[
+  {
+    "detector_name": "unsafe-delegatecall",
+    "impact": "medium",
+    "confidence": "medium",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/unsafe-delegatecall",
+    "detection": {
+      "message": "Possibly unsafe delegatecall in `Example.delegate(address)`",
+      "location": {
+        "path": "/tmp/wake/v1_arbitrary_to/Example.sol",
+        "relative_path": "Example.sol",
+        "contract": "Example",
+        "source_start_line": 10,
+        "source_unit_name": "Example.sol",
+        "start_offset": 255,
+        "end_offset": 270,
+        "start_line": 13,
+        "start_col": 27,
+        "end_line": 13,
+        "end_col": 42,
+        "source": "    }\n\n    function delegate(address to) external payable {\n        (bool success,) = to.delegatecall(msg.data);\n        require(success);\n    }\n}"
+      },
+      "subdetections": [
+        {
+          "message": "Exploitable from `Example.delegate(address)`",
+          "location": {
+            "path": "/tmp/wake/v1_arbitrary_to/Example.sol",
+            "relative_path": "Example.sol",
+            "contract": "Example",
+            "source_start_line": 10,
+            "source_unit_name": "Example.sol",
+            "start_offset": 237,
+            "end_offset": 280,
+            "start_line": 13,
+            "start_col": 9,
+            "end_line": 13,
+            "end_col": 52,
+            "source": "    }\n\n    function delegate(address to) external payable {\n        (bool success,) = to.delegatecall(msg.data);\n        require(success);\n    }\n}"
+          }
+        }
+      ]
+    },
+    "suppressed": false
+  }
+]

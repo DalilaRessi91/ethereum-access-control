@@ -1,0 +1,4 @@
+crytic-compile==0.4.2
+semgrep==1.189.0
+slither-analyzer==0.11.6
+solc-select==1.2.0

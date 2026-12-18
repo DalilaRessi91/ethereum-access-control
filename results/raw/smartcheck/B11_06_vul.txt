@@ -1,0 +1,137 @@
+/artifact/tool_inputs/pairs/B11_06_vul/MintController.sol
+jar:file:/opt/tools/env/node/node_modules/@smartdec/smartcheck/jdeploy-bundle/smartcheck-2.0-jar-with-dependencies.jar!/solidity-rules.xmlline 2:16 extraneous input '=' expecting {'~', '^', '>=', '>', '<', '<=', DecimalNumber, StringLiteral}
+line 18:0 extraneous input 'abstract' expecting {<EOF>, 'pragma', 'import', 'contract', 'library', 'interface'}
+line 199:18 missing ';' at '{'
+line 316:18 missing ';' at '{'
+line 332:18 missing ';' at '{'
+line 344:18 missing ';' at '{'
+line 385:18 missing ';' at '{'
+line 397:18 missing ';' at '{'
+line 434:18 missing ';' at '{'
+line 448:18 missing ';' at '{'
+line 477:18 missing ';' at '{'
+line 520:18 missing ';' at '{'
+line 545:0 extraneous input 'abstract' expecting {<EOF>, 'pragma', 'import', 'contract', 'library', 'interface'}
+line 569:18 missing ';' at '{'
+line 601:18 missing ';' at '{'
+line 679:0 extraneous input 'abstract' expecting {<EOF>, 'pragma', 'import', 'contract', 'library', 'interface'}
+ruleId: SOLIDITY_ADDRESS_HARDCODED
+patternId: b140cd
+severity: 1
+line: 614
+column: 41
+content: 0xf
+
+ruleId: SOLIDITY_ADDRESS_HARDCODED
+patternId: b140cd
+severity: 1
+line: 687
+column: 49
+content: 0x00
+
+ruleId: SOLIDITY_GAS_LIMIT_IN_LOOPS
+patternId: 17f23a
+severity: 1
+line: 577
+column: 19
+content: true
+
+ruleId: SOLIDITY_PRAGMAS_VERSION
+patternId: 23fc32
+severity: 1
+line: 2
+column: 24
+content: ^
+
+ruleId: SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+patternId: 5616b2
+severity: 1
+line: 562
+column: 12
+content: private
+
+ruleId: SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+patternId: 5616b2
+severity: 1
+line: 563
+column: 10
+content: private
+
+ruleId: SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+patternId: 5616b2
+severity: 1
+line: 685
+column: 33
+content: private
+
+ruleId: SOLIDITY_SHOULD_NOT_BE_PURE
+patternId: 11314f
+severity: 1
+line: 198
+column: 4
+content: functionmulDiv(uint256x,uint256y,uint256denominator)internalpurereturns(uint256result){unchecked<missing ';'>{uint256prod0;uint256prod1;assembly{letmm:=mulmod(x,y,not(0))prod0:=mul(x,y)prod1:=sub(sub(mm,prod0),lt(mm,prod0))}if(prod1==0){returnprod0/denominator;}require(denominator>prod1,"Math: mulDiv overflow");uint256remainder;assembly{remainder:=mulmod(x,y,denominator)prod1:=sub(prod1,gt(remainder,prod0))prod0:=sub(prod0,remainder)}uint256twos=denominator&(~denominator+1);assembly{denominator:=div(denominator,twos)prod0:=div(prod0,twos)twos:=add(div(sub(0,twos),twos),1)}prod0|=prod1*twos;uint256inverse=(3*denominator)^2;inverse*=2-denominator*inverse;inverse*=2-denominator*inverse;inverse*=2-denominator*inverse;inverse*=2-denominator*inverse;inverse*=2-denominator*inverse;inverse*=2-denominator*inverse;result=prod0*inverse;returnresult;}}
+
+ruleId: SOLIDITY_SHOULD_NOT_BE_PURE
+patternId: 11314f
+severity: 1
+line: 568
+column: 4
+content: functiontoString(uint256value)internalpurereturns(stringmemory){unchecked<missing ';'>{uint256length=Math.log10(value)+1;stringmemorybuffer=newstring(length);uint256ptr;assembly{ptr:=add(buffer,add(32,length))}while(true){ptr--;assembly{mstore8(ptr,byte(mod(value,10),_SYMBOLS))}value/=10;if(value==0)break;}returnbuffer;}}
+
+ruleId: SOLIDITY_UPGRADE_TO_050
+patternId: 341gim
+severity: 1
+line: 23
+column: 55
+content: bytescalldata
+
+ruleId: SOLIDITY_USING_INLINE_ASSEMBLY
+patternId: 109cd5
+severity: 1
+line: 205
+column: 12
+content: assembly{letmm:=mulmod(x,y,not(0))prod0:=mul(x,y)prod1:=sub(sub(mm,prod0),lt(mm,prod0))}
+
+ruleId: SOLIDITY_USING_INLINE_ASSEMBLY
+patternId: 109cd5
+severity: 1
+line: 228
+column: 12
+content: assembly{remainder:=mulmod(x,y,denominator)prod1:=sub(prod1,gt(remainder,prod0))prod0:=sub(prod0,remainder)}
+
+ruleId: SOLIDITY_USING_INLINE_ASSEMBLY
+patternId: 109cd5
+severity: 1
+line: 242
+column: 12
+content: assembly{denominator:=div(denominator,twos)prod0:=div(prod0,twos)twos:=add(div(sub(0,twos),twos),1)}
+
+ruleId: SOLIDITY_USING_INLINE_ASSEMBLY
+patternId: 109cd5
+severity: 1
+line: 574
+column: 12
+content: assembly{ptr:=add(buffer,add(32,length))}
+
+ruleId: SOLIDITY_USING_INLINE_ASSEMBLY
+patternId: 109cd5
+severity: 1
+line: 580
+column: 16
+content: assembly{mstore8(ptr,byte(mod(value,10),_SYMBOLS))}
+
+ruleId: SOLIDITY_VISIBILITY
+patternId: 910067
+severity: 1
+line: 886
+column: 4
+content: constructor(){_grantRole(DEFAULT_ADMIN_ROLE,msg.sender);}
+
+SOLIDITY_VISIBILITY :1
+SOLIDITY_PRAGMAS_VERSION :1
+SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA :3
+SOLIDITY_ADDRESS_HARDCODED :2
+SOLIDITY_UPGRADE_TO_050 :1
+SOLIDITY_GAS_LIMIT_IN_LOOPS :1
+SOLIDITY_USING_INLINE_ASSEMBLY :5
+SOLIDITY_SHOULD_NOT_BE_PURE :2

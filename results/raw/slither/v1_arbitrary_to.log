@@ -1,0 +1,42 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v1/v1_arbitrary_to/Example.sol' running (wd: /artifact)
+
+Detector: controlled-delegatecall
+Example.delegate(address) (tool_inputs/v1/v1_arbitrary_to/Example.sol#12-15) uses delegatecall to a input-controlled function id
+	- (success,None) = to.delegatecall(msg.data) (tool_inputs/v1/v1_arbitrary_to/Example.sol#13)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#controlled-delegatecall
+
+Detector: missing-zero-check
+Example.constructor(address)._owner (tool_inputs/v1/v1_arbitrary_to/Example.sol#8) lacks a zero-check on :
+		- owner = _owner (tool_inputs/v1/v1_arbitrary_to/Example.sol#9)
+Example.delegate(address).to (tool_inputs/v1/v1_arbitrary_to/Example.sol#12) lacks a zero-check on :
+		- (success,None) = to.delegatecall(msg.data) (tool_inputs/v1/v1_arbitrary_to/Example.sol#13)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess
+	- AbiReencodingHeadOverflowWithStaticArrayCleanup
+	- DirtyBytesArrayToStorage
+	- DataLocationChangeInInternalOverride
+	- NestedCalldataArrayAbiReencodingSizeValidation
+	- SignedImmutables
+	- ABIDecodeTwoDimensionalArrayMemory
+	- KeccakCaching.
+It is used by:
+	- ^0.8.0 (tool_inputs/v1/v1_arbitrary_to/Example.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: low-level-calls
+Low level call in Example.delegate(address) (tool_inputs/v1/v1_arbitrary_to/Example.sol#12-15):
+	- (success,None) = to.delegatecall(msg.data) (tool_inputs/v1/v1_arbitrary_to/Example.sol#13)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+
+Detector: immutable-states
+Example.owner (tool_inputs/v1/v1_arbitrary_to/Example.sol#6) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/dlt/v1_arbitrary_to/Example.sol analyzed (1 contracts with 102 detectors), 6 result(s) found
+exit 255

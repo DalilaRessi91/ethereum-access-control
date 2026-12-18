@@ -1,0 +1,35 @@
+
+------------------------------
+# Configuration
+------------------------------
+Root - /tmp/v1_missing_guard
+Source - /tmp/v1_missing_guard
+Remappings - []
+EVM version - prague
+------------------------------
+# Source Scope
+------------------------------
+Include Filepaths Containing - [
+    "Example.sol",
+]
+Exclude Filepaths Containing - No specific criteria.
+Auto Excluding Files - [
+    "lib",
+    "test",
+    "script",
+]
+------------------------------
+# Compiling Abstract Syntax Trees
+------------------------------
+Ingesting 1 compiled files [solc : v0.8.33]
+------------------------------
+# Scanning Contracts
+------------------------------
+Running 88 detectors
+Detectors run, printing report.
+Report printed to /out/v1_missing_guard.json
+
+💡 Did Aderyn help you today?
+Show some love with a quick star on GitHub Star ⭐
+https://github.com/Cyfrin/aderyn
+exit 0

@@ -1,0 +1,11 @@
+/artifact/tool_inputs/pairs/B31_03_safe/Jackpot.sol
+jar:file:/opt/tools/env/node/node_modules/@smartdec/smartcheck/jdeploy-bundle/smartcheck-2.0-jar-with-dependencies.jar!/solidity-rules.xmlline 11:12 no viable alternative at input '{payable'
+line 14:0 extraneous input '}' expecting {<EOF>, 'pragma', 'import', 'contract', 'library', 'interface'}
+ruleId: SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+patternId: 5616b2
+severity: 1
+line: 5
+column: 12
+content: private
+
+SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA :1

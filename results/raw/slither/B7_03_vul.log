@@ -1,0 +1,35 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol' running (wd: /artifact)
+
+Detector: calls-loop
+WithdrawalQueue.processQueue() (tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol#28-34) has external calls inside a loop: address(queue[i].account).transfer(queue[i].amount) (tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol#31)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: reentrancy-unlimited-gas
+Reentrancy in WithdrawalQueue.processQueue() (tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol#28-34):
+	External calls:
+	- address(queue[i].account).transfer(queue[i].amount) (tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol#31)
+	State variables written after the call(s):
+	- delete queue (tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol#33)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-5
+
+Detector: cache-array-length
+Loop condition i < queue.length (tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol#30) should use cached array length instead of referencing `length` member of the storage array.
+ Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#cache-array-length
+
+Detector: immutable-states
+WithdrawalQueue.operator (tool_inputs/v2/B7_03_vul/WithdrawalQueue.sol#10) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/pairs/B7_03_vul/WithdrawalQueue.sol analyzed (1 contracts with 102 detectors), 5 result(s) found
+exit 255

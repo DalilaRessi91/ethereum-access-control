@@ -1,0 +1,148 @@
+# An Empirical Analysis of Access Control Patterns in Ethereum Smart Contracts — replication package
+
+This repository contains everything needed to regenerate the tables and numbers of the paper
+*An Empirical Analysis of Access Control Patterns in Ethereum Smart Contracts* (journal extension of
+the DLT 2026 workshop paper *Access Control in Ethereum Smart Contracts*):
+
+- the **empirical characterization** of 181,717 Solidity source files (AST analysis, Section 5);
+- the **paired benchmark** of 62 vulnerable/corrected contract pairs and the 15 examples of the
+  workshop paper, each validated by Foundry exploit tests;
+- the **detection evaluation** of nine analysis tools and of an LLM on the benchmark (Section 7).
+
+All stored results are included, so every table can be rebuilt without running any tool.
+
+## Quick start
+
+```sh
+docker build --platform linux/amd64 -t ac-artifact .
+docker run --rm --platform linux/amd64 -v "$PWD:/artifact" ac-artifact make tables
+```
+
+`make tables` rebuilds every table from the stored results and compares each cell and each number
+quoted in the text with the values printed in the paper; it ends with
+`all tables and numbers match the paper`. Other targets (`make help`):
+
+| Command | What it does | Time |
+|---|---|---|
+| `make tables` | parse raw tool outputs, score, generate all tables, check them against the paper | < 1 min |
+| `make test` | install pinned dependencies and run the Foundry tests (248 for the pairs, 15 for the workshop examples) | ~2 min |
+| `make inputs` | rebuild the tool inputs from the benchmark and check they equal the analysed ones | ~2 min |
+| `make tools` | re-run the nine tools; outputs already in `results/raw/` are kept (delete a file to re-run it) | hours |
+| `make smartbugs` | re-run Mando and CCC through SmartBugs (needs a SmartBugs 2.2.0 checkout and Docker) | hours |
+| `make llm` | query `openai/gpt-oss-120b` on Groq, 3 runs per input (needs `GROQ_API_KEY`) | days (free tier) |
+| `make empirical-export DB=… STUDY=…` | rebuild `results/empirical/` from the analysis database | ~10 min |
+| `make empirical-ast CORPUS=…` | re-run the AST analysis on the Zellic corpus | hours |
+
+## Where each result comes from
+
+| Paper | Generated file | Produced by |
+|---|---|---|
+| Table `tab:sender-checks` | `results/tables/sender_checks.tex` | `empirical/paper_tables.py` |
+| Table `tab:condition-forms` | `results/tables/condition_forms.tex` | `empirical/paper_tables.py` |
+| Table `tab:opz-ac-imports` | `results/tables/ac_abstractions.tex` | `empirical/paper_tables.py` |
+| Table `tab:operation-inventory` | `results/tables/operation_inventory.tex` | `empirical/paper_tables.py` |
+| Table `tab:phase-mode` | `results/tables/phase_mode.tex` | `empirical/paper_tables.py` |
+| Numbers in Section 5 | `results/numbers_empirical.json` | `empirical/paper_tables.py` |
+| Table `tab:mechanism-detection` | `results/tables/mechanism_detection.tex` | `evaluation/paper_tables.py` |
+| Table `tab:missing-guards-operation` | `results/tables/missing_guards_operation.tex` | `evaluation/paper_tables.py` |
+| Numbers in Sections 4 and 7 | `results/numbers.json` | `evaluation/paper_tables.py` |
+
+## Layout
+
+```
+benchmark/      Foundry project: src/pairs (62 pairs), src/dlt (15 workshop examples), test/ (exploit tests),
+                manifest.csv (leaf, operation, guard form, vulnerable function, SHA-256 of every file)
+tool_inputs/    the exact inputs given to the tools: flattened sources and compiled bytecode
+tools/          tool installation (setup.sh, pinned requirements, patches), run_tools.sh, make_inputs.py
+evaluation/     parse_results.py (raw outputs -> findings), annotations.py (designated defect of every case
+                and property of every rule), score.py (correspondence and discrimination), paper_tables.py,
+                check_numbers.py and the expected values printed in the paper
+llm/            prompt, input preparation and Groq client
+empirical/      ac_ast.py (AST analysis), its regression tests, reference files, export_aggregates.py,
+                paper_tables.py, trim_database.py
+results/raw/    raw output of every tool (and of the LLM) on every input
+results/derived findings, run status, per-finding correspondence, per-pair outcomes
+results/empirical  aggregates exported from the analysis database
+```
+
+## Benchmark
+
+Each pair has a vulnerable version (`*_vul.sol`) and a corrected version (`*_safe.sol`) that differ only
+in the designated defect. Four tests per pair check that the exploit succeeds on the vulnerable version,
+fails on the corrected one, and that the intended authorized use works on both. Passing tests establish
+the behaviour under those scenarios; they do not prove the absence of other defects. Pairs `B31_01` and
+`B31_02` concern storage confidentiality rather than B.3.1 as defined and are excluded from the primary
+evaluation (`in_primary_evaluation = no` in the manifest). Solidity 0.8.19 (0.4.24 for four legacy
+pairs), EVM `paris`, OpenZeppelin Contracts 4.9.6, forge-std 1.18.0.
+
+## Evaluation criteria
+
+Every access-control-related finding of a tool on a case is annotated against the designated defect:
+
+- **exact** — the finding is at the defect (function, modifier, helper or state variable) and reports the
+  intended defect;
+- **partial** — related but not the defect: the right location with a different explanation, the exploit's
+  sink instead of the defect, the construct without the failure, or a matching property without location;
+- **none** — about something else; **not assessable** — a generic label without location or mechanism.
+
+A pair is *distinguished* when the vulnerable version has a finding of the required level and the
+corrected version has none. Results are reported with exact correspondence (**E**) and with exact or
+partial correspondence (**E+P**). For each tool only pairs whose two inputs were analysed completely are
+counted; partial analyses (SmartCheck parse errors), timeouts and failures are reported separately and
+never counted as missed detections. The annotations are in `evaluation/annotations.py`; the resulting
+judgement for every finding, with its rationale, is in `results/derived/correspondence.csv`.
+
+## Tools
+
+| Tool | Version | Input | Time limit |
+|---|---|---|---|
+| Slither | 0.11.6 | flattened source | 600 s |
+| Mythril | 0.24.8 (`--execution-timeout 300`) | flattened source | 900 s |
+| Aderyn | 0.6.8 | flattened source | 600 s |
+| Semgrep | 1.189.0, Decurity rules v1.2.1 | flattened source | 600 s |
+| Solhint | 6.0.0 (`solhint:all`) | flattened source | – |
+| SmartCheck | 2.0.1 | flattened source | 600 s |
+| Wake | 5.0.0 (`detect all`) | flattened source | – |
+| SoMo | VPRLab/SoMo d292474 + `tools/patches/somo.patch` | flattened source | 900 s |
+| AChecker | DependableSystemsLab/AChecker e4e47ef + `tools/patches/achecker.patch` | runtime bytecode | 900 s, timeouts retried with 2700 s |
+| Mando, CCC | SmartBugs 2.2.0 images | flattened source | 3000 s |
+
+The patches only make the tools run on the evaluation machine (a resource limit unsupported on macOS;
+the SoMo compiler switcher). The stored results were produced on macOS 14 (Apple M3); absolute paths in
+the raw outputs were replaced by `/artifact`, `/opt/tools/env` and `/home/user`.
+
+## LLM
+
+`llm/prepare_inputs.py` removes all comments from the benchmark sources (the workshop examples contain
+explanatory comments) and keeps OpenZeppelin imports as imports. `llm/run_groq.py` sends each input
+with a generic auditing prompt and stores every response in `results/raw/llm/`. Model
+`openai/gpt-oss-120b`, provider defaults for temperature and reasoning effort, JSON output, 3 independent
+runs per input.
+
+## Empirical characterization
+
+The corpus is the Zellic Smart Contract Source Index
+(`Zellic/smart-contract-fiesta` on Hugging Face, revision `ec612458a66d1228180cb2c8a3dc923fb546e0c7`),
+restricted to the 181,717 files listed in `empirical/reference/sol_file_list.txt`. `empirical/ac_ast.py`
+compiles each file (typed compilation unit when possible, file-level AST otherwise), extracts conditions,
+authorization abstractions, operation sites and entry–site associations, and stores the evidence in an
+SQLite database (about 20 GB). The aggregates used by the paper are stored in `results/empirical/`.
+They are extracted from study `deb02496fd06929bd4fa7f3b2575f9da8ded368dab76f02c4a34b88b4a6ba869` by
+`empirical/export_aggregates.py`. A reduced copy of the database containing only that study and the
+replay of the workshop regex (`empirical/trim_database.py`) is archived on Zenodo (*DOI to be added*);
+to rebuild the aggregates from it:
+
+```sh
+xz -d ac_ast_results.sqlite.xz && mv ac_ast_results.sqlite empirical/
+make empirical-export DB=empirical/ac_ast_results.sqlite
+```
+
+To repeat the analysis itself, run `make empirical-ast CORPUS=…` on the corpus and then
+`make empirical-export DB=empirical/ac_ast_results.sqlite STUDY=<new study id>`: a new run has a new
+study identifier, since it hashes the analyzer. The comparison with the workshop regex uses a per-file
+replay of the workshop implementation (table `ast_files_v2`), produced by `ac_ast.py --full` without
+`--direct-operations`.
+
+## License
+
+Code under the MIT License; data (annotations, outputs, aggregates) under CC BY 4.0. See `LICENSE`.

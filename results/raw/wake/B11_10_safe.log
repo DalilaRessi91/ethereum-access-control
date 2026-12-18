@@ -1,0 +1,27 @@
+[23:43:16] Found 1 *.sol files in 0.00 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+[23:43:17] Compiled 1 files using 1 solc runs in 0.52 s         compiler.py:1402
+           Processed compilation results in 0.08 s              compiler.py:1667
+           Wrote build artifacts in 0.02 s                      compiler.py:1803
+
+
+╭─ [HIGH][MEDIUM] Unchecked return value [unchecked-return-value] ─────────────╮
+│   28     function flashCallback(uint256 fee, bytes calldata data) external { │
+│   29         require(msg.sender == pool);                                    │
+│   30         uint256 amount = abi.decode(data, (uint256));                   │
+│ ❱ 31         token.transfer(msg.sender, amount + fee);                       │
+│   32     }                                                                   │
+│   33 }                                                                       │
+╰─ FlashBorrower.sol ──────────────────────────────────────────────────────────╯
+
+
+╭─ [MEDIUM][HIGH] Unsafe variant of ERC-20 call [unsafe-erc20-call] ───────────╮
+│   28     function flashCallback(uint256 fee, bytes calldata data) external { │
+│   29         require(msg.sender == pool);                                    │
+│   30         uint256 amount = abi.decode(data, (uint256));                   │
+│ ❱ 31         token.transfer(msg.sender, amount + fee);                       │
+│   32     }                                                                   │
+│   33 }                                                                       │
+╰─ FlashBorrower.sol ──────────────────────────────────────────────────────────╯
+exit 3

@@ -1,0 +1,617 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "stakeFor",
+            "source_mapping": {
+              "start": 346,
+              "length": 196,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "StakingPool",
+                "source_mapping": {
+                  "start": 172,
+                  "length": 372,
+                  "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "stakeFor(address,uint256)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "token.transferFrom(from,address(this),amount)",
+            "source_mapping": {
+              "start": 450,
+              "length": 47,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                18
+              ],
+              "starting_column": 9,
+              "ending_column": 56
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "stakeFor",
+                "source_mapping": {
+                  "start": 346,
+                  "length": 196,
+                  "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StakingPool",
+                    "source_mapping": {
+                      "start": 172,
+                      "length": 372,
+                      "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "stakeFor(address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "StakingPool.stakeFor(address,uint256) (tool_inputs/pairs/B11_11_safe/StakingPool.sol#16-20) uses arbitrary from in transferFrom: token.transferFrom(from,address(this),amount) (tool_inputs/pairs/B11_11_safe/StakingPool.sol#18)\n",
+        "markdown": "[StakingPool.stakeFor(address,uint256)](tool_inputs/pairs/B11_11_safe/StakingPool.sol#L16-L20) uses arbitrary from in transferFrom: [token.transferFrom(from,address(this),amount)](tool_inputs/pairs/B11_11_safe/StakingPool.sol#L18)\n",
+        "first_markdown_element": "tool_inputs/pairs/B11_11_safe/StakingPool.sol#L16-L20",
+        "id": "85ae3fd2eec17d05ffc686115fae7729878e1d731e40fab44755d515a5e9c236",
+        "check": "arbitrary-send-erc20",
+        "impact": "High",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#arbitrary-from-in-transferfrom"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "stakeFor",
+            "source_mapping": {
+              "start": 346,
+              "length": 196,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "StakingPool",
+                "source_mapping": {
+                  "start": 172,
+                  "length": 372,
+                  "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "stakeFor(address,uint256)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "token.transferFrom(from,address(this),amount)",
+            "source_mapping": {
+              "start": 450,
+              "length": 47,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                18
+              ],
+              "starting_column": 9,
+              "ending_column": 56
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "stakeFor",
+                "source_mapping": {
+                  "start": 346,
+                  "length": 196,
+                  "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StakingPool",
+                    "source_mapping": {
+                      "start": 172,
+                      "length": 372,
+                      "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "stakeFor(address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "StakingPool.stakeFor(address,uint256) (tool_inputs/pairs/B11_11_safe/StakingPool.sol#16-20) ignores return value by token.transferFrom(from,address(this),amount) (tool_inputs/pairs/B11_11_safe/StakingPool.sol#18)\n",
+        "markdown": "[StakingPool.stakeFor(address,uint256)](tool_inputs/pairs/B11_11_safe/StakingPool.sol#L16-L20) ignores return value by [token.transferFrom(from,address(this),amount)](tool_inputs/pairs/B11_11_safe/StakingPool.sol#L18)\n",
+        "first_markdown_element": "tool_inputs/pairs/B11_11_safe/StakingPool.sol#L16-L20",
+        "id": "c6dad11b0865af2676ab9c4c445025b2c0ed451f5eb230f04c1331cdd75b7055",
+        "check": "unchecked-transfer",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#unchecked-transfer"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "stakeFor",
+            "source_mapping": {
+              "start": 346,
+              "length": 196,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "StakingPool",
+                "source_mapping": {
+                  "start": 172,
+                  "length": 372,
+                  "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "stakeFor(address,uint256)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "token.transferFrom(from,address(this),amount)",
+            "source_mapping": {
+              "start": 450,
+              "length": 47,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                18
+              ],
+              "starting_column": 9,
+              "ending_column": 56
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "stakeFor",
+                "source_mapping": {
+                  "start": 346,
+                  "length": 196,
+                  "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StakingPool",
+                    "source_mapping": {
+                      "start": 172,
+                      "length": 372,
+                      "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "stakeFor(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "underlying_type": "external_calls"
+            }
+          },
+          {
+            "type": "node",
+            "name": "token.transferFrom(from,address(this),amount)",
+            "source_mapping": {
+              "start": 450,
+              "length": 47,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                18
+              ],
+              "starting_column": 9,
+              "ending_column": 56
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "stakeFor",
+                "source_mapping": {
+                  "start": 346,
+                  "length": 196,
+                  "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StakingPool",
+                    "source_mapping": {
+                      "start": 172,
+                      "length": 372,
+                      "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "stakeFor(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "underlying_type": "external_calls_sending_eth"
+            }
+          },
+          {
+            "type": "node",
+            "name": "staked[msg.sender] += amount",
+            "source_mapping": {
+              "start": 507,
+              "length": 28,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                19
+              ],
+              "starting_column": 9,
+              "ending_column": 37
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "stakeFor",
+                "source_mapping": {
+                  "start": 346,
+                  "length": 196,
+                  "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "StakingPool",
+                    "source_mapping": {
+                      "start": 172,
+                      "length": 372,
+                      "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "stakeFor(address,uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "underlying_type": "variables_written",
+              "variable_name": "staked"
+            }
+          }
+        ],
+        "description": "Reentrancy in StakingPool.stakeFor(address,uint256) (tool_inputs/pairs/B11_11_safe/StakingPool.sol#16-20):\n\tExternal calls:\n\t- token.transferFrom(from,address(this),amount) (tool_inputs/pairs/B11_11_safe/StakingPool.sol#18)\n\tState variables written after the call(s):\n\t- staked[msg.sender] += amount (tool_inputs/pairs/B11_11_safe/StakingPool.sol#19)\n",
+        "markdown": "Reentrancy in [StakingPool.stakeFor(address,uint256)](tool_inputs/pairs/B11_11_safe/StakingPool.sol#L16-L20):\n\tExternal calls:\n\t- [token.transferFrom(from,address(this),amount)](tool_inputs/pairs/B11_11_safe/StakingPool.sol#L18)\n\tState variables written after the call(s):\n\t- [staked[msg.sender] += amount](tool_inputs/pairs/B11_11_safe/StakingPool.sol#L19)\n",
+        "first_markdown_element": "tool_inputs/pairs/B11_11_safe/StakingPool.sol#L16-L20",
+        "id": "be802106b266de14ae83774bf9f74b8d25781bfa6a50432c58f741faa110f827",
+        "check": "reentrancy-benign",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-3"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "0.8.19",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "filename_short": "tool_inputs/pairs/B11_11_safe/StakingPool.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "0.8",
+                ".19"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- VerbatimInvalidDeduplication\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess.\nIt is used by:\n\t- 0.8.19 (tool_inputs/pairs/B11_11_safe/StakingPool.sol#2)\n",
+        "markdown": "Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- VerbatimInvalidDeduplication\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess.\nIt is used by:\n\t- [0.8.19](tool_inputs/pairs/B11_11_safe/StakingPool.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/pairs/B11_11_safe/StakingPool.sol#L2",
+        "id": "b5bd1ec5cecf14169d1cf669918aa0cf7554c321c8b983f1e2c2aebb69bf0fbe",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      }
+    ]
+  }
+}

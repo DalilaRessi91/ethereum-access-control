@@ -1,0 +1,3 @@
+ContractFlag.SECURE
+None
+exit 0

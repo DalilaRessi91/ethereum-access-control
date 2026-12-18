@@ -1,0 +1,19 @@
+ContractFlag.VULNERABLE
+Modifiers Status:
+Modifier: onlyOwner, Status: ModifierStatus.VULNERABLE
+
+Modifier Check Result: 
+Modifier: onlyOwner
+
+Path Status: VULNERABLE
+Constraint: owner, Value: "attacker"	Constraint: msg.sender, Value: "attacker"
+Insecure Path: 
+Entry Point: Example.privileged()
+owner_2(address) := msg.sender(address)
+Entry Point: Example.onlyOwner()
+owner_3(address) := ϕ(['owner_1', 'owner_2', 'owner_0'])
+TMP_0(bool) = msg.sender == owner_3
+TMP_1(None) = SOLIDITY_CALL require(bool)(TMP_0)
+
+
+exit 0

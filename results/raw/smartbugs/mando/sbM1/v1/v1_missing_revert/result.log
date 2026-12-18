@@ -1,0 +1,23 @@
+Solidity version 0.8.39 detected, skipping SOLC_BIN export
+[2026-12-16 03:27:53.232490] MANDO Initializing
+Setting the default backend to "pytorch". You can change it in the ~/.dgl/config.json file or export the DGLBACKEND environment variable.  Valid options are: pytorch, mxnet, tensorflow (all lowercase)
+[2026-12-16 03:35:09.256749] INFO: __main__: Setting execution timeout to 3000 seconds
+[2026-12-16 03:35:09.343244] INFO: __main__: Analyzing only for bug types: ['access_control', 'arithmetic', 'denial_of_service', 'front_running', 'reentrancy', 'time_manipulation', 'unchecked_low_level_calls']
+[2026-12-16 03:36:51.749636] INFO: __main__: Number of buggy nodes: 1
+[2026-12-16 03:36:51.843663] INFO: __main__: Number of clean nodes: 7
+[2026-12-16 03:40:31.654462] INFO: __main__: Number of buggy nodes: 5
+[2026-12-16 03:40:31.729569] INFO: __main__: Number of clean nodes: 3
+[2026-12-16 03:44:15.898797] INFO: __main__: Number of buggy nodes: 6
+[2026-12-16 03:44:16.028061] INFO: __main__: Number of clean nodes: 2
+[2026-12-16 03:46:37.720885] INFO: __main__: Number of buggy nodes: 8
+[2026-12-16 03:46:37.723267] INFO: __main__: Number of clean nodes: 0
+[2026-12-16 03:48:00.974161] INFO: __main__: Number of buggy nodes: 6
+[2026-12-16 03:48:00.975445] INFO: __main__: Number of clean nodes: 2
+[2026-12-16 03:48:46.473189] INFO: __main__: Number of buggy nodes: 5
+[2026-12-16 03:48:46.494341] INFO: __main__: Number of clean nodes: 3
+[2026-12-16 03:50:36.771400] INFO: __main__: Number of buggy nodes: 1
+[2026-12-16 03:50:36.800910] INFO: __main__: Number of clean nodes: 7
+Result: {"summaries": [{"type": "access_control", "graph_runtime": 76658, "node_runtime": 14238, "number_of_bug_node": 1, "vulnerability": 1, "number_of_normal_node": 7, "results": []}, {"type": "arithmetic", "graph_runtime": 172069, "node_runtime": 38168, "number_of_bug_node": 5, "vulnerability": 1, "number_of_normal_node": 3, "results": [{"id": 2, "code_lines": [12], "vulnerability": 1}, {"id": 4, "code_lines": [15], "vulnerability": 1}]}, {"type": "denial_of_service", "graph_runtime": 198851, "node_runtime": 12776, "number_of_bug_node": 6, "vulnerability": 1, "number_of_normal_node": 2, "results": [{"id": 1, "code_lines": [10], "vulnerability": 1}, {"id": 2, "code_lines": [12], "vulnerability": 1}, {"id": 6, "code_lines": [7], "vulnerability": 1}]}, {"type": "front_running", "graph_runtime": 31966, "node_runtime": 19673, "number_of_bug_node": 8, "vulnerability": 1, "number_of_normal_node": 0, "results": [{"id": 1, "code_lines": [10], "vulnerability": 1}, {"id": 2, "code_lines": [12], "vulnerability": 1}, {"id": 4, "code_lines": [15], "vulnerability": 1}, {"id": 6, "code_lines": [7], "vulnerability": 1}]}, {"type": "reentrancy", "graph_runtime": 38915, "node_runtime": 17263, "number_of_bug_node": 6, "vulnerability": 1, "number_of_normal_node": 2, "results": [{"id": 1, "code_lines": [10], "vulnerability": 1}, {"id": 2, "code_lines": [12], "vulnerability": 1}, {"id": 4, "code_lines": [15], "vulnerability": 1}, {"id": 6, "code_lines": [7], "vulnerability": 1}]}, {"type": "time_manipulation", "graph_runtime": 16118, "node_runtime": 15992, "number_of_bug_node": 5, "vulnerability": 1, "number_of_normal_node": 3, "results": [{"id": 1, "code_lines": [10], "vulnerability": 1}, {"id": 6, "code_lines": [7], "vulnerability": 1}]}, {"type": "unchecked_low_level_calls", "graph_runtime": 68859, "node_runtime": 35209, "number_of_bug_node": 1, "vulnerability": 1, "number_of_normal_node": 7, "results": []}], "messages": "OK"}
+[2026-12-16 03:50:36.823768] INFO: __main__: [2026-12-16 03:50:36.823577] Results written to output.json
+DGL backend not selected or invalid.  Assuming PyTorch for now.
+Using backend: pytorch

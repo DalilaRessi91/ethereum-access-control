@@ -1,0 +1,35 @@
+// SPDX-License-Identifier: MIT
+pragma solidity 0.8.19;
+
+contract WithdrawalQueue {
+    struct Request {
+        address account;
+        uint256 amount;
+    }
+
+    address public operator;
+    Request[] public queue;
+    mapping(address => uint256) public deposits;
+
+    constructor() {
+        operator = msg.sender;
+    }
+
+    function deposit() external payable {
+        deposits[msg.sender] += msg.value;
+    }
+
+    function requestWithdrawal(uint256 amount) external {
+        require(deposits[msg.sender] >= amount);
+        deposits[msg.sender] -= amount;
+        queue.push(Request(msg.sender, amount));
+    }
+
+    function processQueue() external {
+        require(msg.sender == operator);
+        for (uint256 i = 0; i < queue.length; i++) {
+            payable(queue[i].account).transfer(queue[i].amount);
+        }
+        delete queue;
+    }
+}

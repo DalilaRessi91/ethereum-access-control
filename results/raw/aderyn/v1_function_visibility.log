@@ -1,0 +1,35 @@
+
+------------------------------------
+# Configuration
+------------------------------------
+Root - /tmp/v1_function_visibility
+Source - /tmp/v1_function_visibility
+Remappings - []
+EVM version - prague
+------------------------------------
+# Source Scope
+------------------------------------
+Include Filepaths Containing - [
+    "Example.sol",
+]
+Exclude Filepaths Containing - No specific criteria.
+Auto Excluding Files - [
+    "lib",
+    "test",
+    "script",
+]
+------------------------------------
+# Compiling Abstract Syntax Trees
+------------------------------------
+Ingesting 1 compiled files [solc : v0.8.33]
+------------------------------------
+# Scanning Contracts
+------------------------------------
+Running 88 detectors
+Detectors run, printing report.
+Report printed to /out/v1_function_visibility.json
+
+🪶 Aderyn spotted all it could. Stay secure.
+If our little bird helped you out, give it a perch with a GitHub Star ⭐
+https://github.com/Cyfrin/aderyn
+exit 0

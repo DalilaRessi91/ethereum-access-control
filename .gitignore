@@ -1,0 +1,8 @@
+benchmark/lib/
+benchmark/out/
+benchmark/cache/
+tools/env/
+empirical/*.sqlite
+__pycache__/
+.DS_Store
+zenodo/

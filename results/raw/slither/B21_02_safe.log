@@ -1,0 +1,25 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B21_02_safe/Governed.sol' running (wd: /artifact)
+
+Detector: events-access
+Governed.transferOwnership(address) (tool_inputs/v2/B21_02_safe/Governed.sol#21-23) should emit an event for: 
+	- owner = newOwner (tool_inputs/v2/B21_02_safe/Governed.sol#22) 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-events-access-control
+
+Detector: missing-zero-check
+Governed.transferOwnership(address).newOwner (tool_inputs/v2/B21_02_safe/Governed.sol#21) lacks a zero-check on :
+		- owner = newOwner (tool_inputs/v2/B21_02_safe/Governed.sol#22)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B21_02_safe/Governed.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+/artifact/tool_inputs/pairs/B21_02_safe/Governed.sol analyzed (1 contracts with 102 detectors), 3 result(s) found
+exit 255

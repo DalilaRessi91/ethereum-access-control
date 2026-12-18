@@ -1,0 +1,98 @@
+[
+  {
+    "detector_name": "tx-origin",
+    "impact": "medium",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#phishing-attacks",
+    "detection": {
+      "message": "Unsafe usage of tx.origin",
+      "location": {
+        "path": "/tmp/wake/B22_01_vul/Ledger.sol",
+        "relative_path": "Ledger.sol",
+        "contract": "Ledger",
+        "source_start_line": 9,
+        "source_unit_name": "Ledger.sol",
+        "start_offset": 309,
+        "end_offset": 318,
+        "start_line": 12,
+        "start_col": 27,
+        "end_line": 12,
+        "end_col": 36,
+        "source": "    }\n\n    function transfer(address to, uint256 amount) external returns (bool) {\n        require(balanceOf[tx.origin] >= amount);\n        balanceOf[tx.origin] -= amount;\n        balanceOf[to] += amount;\n        return true;"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "tx-origin",
+    "impact": "medium",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#phishing-attacks",
+    "detection": {
+      "message": "Unsafe usage of tx.origin",
+      "location": {
+        "path": "/tmp/wake/B22_01_vul/Ledger.sol",
+        "relative_path": "Ledger.sol",
+        "contract": "Ledger",
+        "source_start_line": 10,
+        "source_unit_name": "Ledger.sol",
+        "start_offset": 350,
+        "end_offset": 359,
+        "start_line": 13,
+        "start_col": 19,
+        "end_line": 13,
+        "end_col": 28,
+        "source": "\n    function transfer(address to, uint256 amount) external returns (bool) {\n        require(balanceOf[tx.origin] >= amount);\n        balanceOf[tx.origin] -= amount;\n        balanceOf[to] += amount;\n        return true;\n    }"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "tx-origin",
+    "impact": "warning",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#account-abstraction",
+    "detection": {
+      "message": "Use of tx.origin may interfere with ERC-4337 account abstraction",
+      "location": {
+        "path": "/tmp/wake/B22_01_vul/Ledger.sol",
+        "relative_path": "Ledger.sol",
+        "contract": "Ledger",
+        "source_start_line": 9,
+        "source_unit_name": "Ledger.sol",
+        "start_offset": 309,
+        "end_offset": 318,
+        "start_line": 12,
+        "start_col": 27,
+        "end_line": 12,
+        "end_col": 36,
+        "source": "    }\n\n    function transfer(address to, uint256 amount) external returns (bool) {\n        require(balanceOf[tx.origin] >= amount);\n        balanceOf[tx.origin] -= amount;\n        balanceOf[to] += amount;\n        return true;"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "tx-origin",
+    "impact": "warning",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#account-abstraction",
+    "detection": {
+      "message": "Use of tx.origin may interfere with ERC-4337 account abstraction",
+      "location": {
+        "path": "/tmp/wake/B22_01_vul/Ledger.sol",
+        "relative_path": "Ledger.sol",
+        "contract": "Ledger",
+        "source_start_line": 10,
+        "source_unit_name": "Ledger.sol",
+        "start_offset": 350,
+        "end_offset": 359,
+        "start_line": 13,
+        "start_col": 19,
+        "end_line": 13,
+        "end_col": 28,
+        "source": "\n    function transfer(address to, uint256 amount) external returns (bool) {\n        require(balanceOf[tx.origin] >= amount);\n        balanceOf[tx.origin] -= amount;\n        balanceOf[to] += amount;\n        return true;\n    }"
+      }
+    },
+    "suppressed": false
+  }
+]

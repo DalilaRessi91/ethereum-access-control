@@ -1,0 +1,35 @@
+
+------------------------
+# Configuration
+------------------------
+Root - /tmp/B41_02_vul
+Source - /tmp/B41_02_vul
+Remappings - []
+EVM version - prague
+------------------------
+# Source Scope
+------------------------
+Include Filepaths Containing - [
+    "UserVault.sol",
+]
+Exclude Filepaths Containing - No specific criteria.
+Auto Excluding Files - [
+    "lib",
+    "test",
+    "script",
+]
+------------------------
+# Compiling Abstract Syntax Trees
+------------------------
+Ingesting 1 compiled files [solc : v0.8.19]
+------------------------
+# Scanning Contracts
+------------------------
+Running 88 detectors
+Detectors run, printing report.
+Report printed to /out/B41_02_vul.json
+
+Aderyn saved you hours of headaches.
+☕ Buy us a virtual coffee with a GitHub star:
+https://github.com/Cyfrin/aderyn
+exit 0

@@ -1,0 +1,35 @@
+
+-------------------------
+# Configuration
+-------------------------
+Root - /tmp/B11_12_safe
+Source - /tmp/B11_12_safe
+Remappings - []
+EVM version - prague
+-------------------------
+# Source Scope
+-------------------------
+Include Filepaths Containing - [
+    "RewardsDistributor.sol",
+]
+Exclude Filepaths Containing - No specific criteria.
+Auto Excluding Files - [
+    "lib",
+    "test",
+    "script",
+]
+-------------------------
+# Compiling Abstract Syntax Trees
+-------------------------
+Ingesting 1 compiled files [solc : v0.8.19]
+-------------------------
+# Scanning Contracts
+-------------------------
+Running 88 detectors
+Detectors run, printing report.
+Report printed to /out/B11_12_safe.json
+
+🐦 Aderyn finds bugs. You write safer code.
+⭐ Star us on GitHub if that sounds fair:
+https://github.com/Cyfrin/aderyn
+exit 0

@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "dependencies": {
+    "@smartdec/smartcheck": "2.0.1",
+    "solhint": "6.0.0"
+  }
+}

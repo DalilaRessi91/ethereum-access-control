@@ -1,0 +1,19 @@
+Solidity version 0.8.19 detected, skipping SOLC_BIN export
+[2026-12-16 00:02:51.738980] MANDO Initializing
+Setting the default backend to "pytorch". You can change it in the ~/.dgl/config.json file or export the DGLBACKEND environment variable.  Valid options are: pytorch, mxnet, tensorflow (all lowercase)
+[2026-12-16 00:11:05.308619] INFO: __main__: Setting execution timeout to 900 seconds
+[2026-12-16 00:11:05.595082] INFO: __main__: Analyzing only for bug types: ['access_control', 'arithmetic', 'denial_of_service', 'front_running', 'reentrancy', 'time_manipulation', 'unchecked_low_level_calls']
+[2026-12-16 00:11:08.780012] DEBUG: sco.common.process_graphs.control_flow_graph_generator: Invalid compilation: 
+Invalid solc compilation /sb/UpgradeableProxy.sol:18:1: Error: Expected pragma, import directive or contract/interface/library definition.
+abstract contract Context {
+^------^
+
+[2026-12-16 00:11:08.792709] ERROR: __main__: An error occurred: Failed to generate CFG for /sb/UpgradeableProxy.sol
+Result: {"messages": "Failed to generate CFG for /sb/UpgradeableProxy.sol"}
+[2026-12-16 00:11:08.901476] INFO: __main__: [2026-12-16 00:11:08.898963] Results written to output.json
+DGL backend not selected or invalid.  Assuming PyTorch for now.
+Using backend: pytorch
+Traceback (most recent call last):
+  File "/app/sco/inference.py", line 84, in main
+    raise ValueError(f"Failed to generate CFG for {sm_path}")
+ValueError: Failed to generate CFG for /sb/UpgradeableProxy.sol

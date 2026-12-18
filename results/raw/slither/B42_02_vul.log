@@ -1,0 +1,29 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B42_02_vul/Token.sol' running (wd: /artifact)
+
+Detector: uninitialized-state
+Token.initialized (tool_inputs/v2/B42_02_vul/Token.sol#5) is never initialized. It is used in:
+	- Token.init(address,uint256) (tool_inputs/v2/B42_02_vul/Token.sol#9-13)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#uninitialized-state-variables
+
+Detector: missing-zero-check
+Token.init(address,uint256).minter_ (tool_inputs/v2/B42_02_vul/Token.sol#9) lacks a zero-check on :
+		- minter = minter_ (tool_inputs/v2/B42_02_vul/Token.sol#11)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B42_02_vul/Token.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: constable-states
+Token.initialized (tool_inputs/v2/B42_02_vul/Token.sol#5) should be constant 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-constant
+/artifact/tool_inputs/pairs/B42_02_vul/Token.sol analyzed (1 contracts with 102 detectors), 4 result(s) found
+exit 255

@@ -1,0 +1,53 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B41_02_safe/UserVault.sol' running (wd: /artifact)
+
+Detector: missing-zero-check
+UserVault.initialize(address).owner_ (tool_inputs/v2/B41_02_safe/UserVault.sol#509) lacks a zero-check on :
+		- owner = owner_ (tool_inputs/v2/B41_02_safe/UserVault.sol#510)
+UserVault.withdraw(address,uint256).to (tool_inputs/v2/B41_02_safe/UserVault.sol#515) lacks a zero-check on :
+		- to.transfer(amount) (tool_inputs/v2/B41_02_safe/UserVault.sol#517)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: assembly
+Address._revert(bytes,string) (tool_inputs/v2/B41_02_safe/UserVault.sol#233-245) uses assembly
+	- INLINE ASM (tool_inputs/v2/B41_02_safe/UserVault.sol#238-241)
+Clones.clone(address) (tool_inputs/v2/B41_02_safe/UserVault.sol#271-282) uses assembly
+	- INLINE ASM (tool_inputs/v2/B41_02_safe/UserVault.sol#273-280)
+Clones.cloneDeterministic(address,bytes32) (tool_inputs/v2/B41_02_safe/UserVault.sol#291-302) uses assembly
+	- INLINE ASM (tool_inputs/v2/B41_02_safe/UserVault.sol#293-300)
+Clones.predictDeterministicAddress(address,bytes32,address) (tool_inputs/v2/B41_02_safe/UserVault.sol#307-323) uses assembly
+	- INLINE ASM (tool_inputs/v2/B41_02_safe/UserVault.sol#313-322)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#assembly-usage
+
+Detector: dead-code
+Initializable._getInitializedVersion() (tool_inputs/v2/B41_02_safe/UserVault.sol#488-490) is never used and should be removed
+Initializable._isInitializing() (tool_inputs/v2/B41_02_safe/UserVault.sol#495-497) is never used and should be removed
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dead-code
+
+Detector: solc-version
+Version constraint =0.8.19^0.8.0^0.8.1^0.8.2 is too complex.
+It is used by:
+	- =0.8.19^0.8.0^0.8.1^0.8.2 (tool_inputs/v2/B41_02_safe/UserVault.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: low-level-calls
+Low level call in Address.sendValue(address,uint256) (tool_inputs/v2/B41_02_safe/UserVault.sol#66-71):
+	- (success,None) = recipient.call{value: amount}() (tool_inputs/v2/B41_02_safe/UserVault.sol#69)
+Low level call in Address.functionCallWithValue(address,bytes,uint256,string) (tool_inputs/v2/B41_02_safe/UserVault.sol#130-139):
+	- (success,returndata) = target.call{value: value}(data) (tool_inputs/v2/B41_02_safe/UserVault.sol#137)
+Low level call in Address.functionStaticCall(address,bytes,string) (tool_inputs/v2/B41_02_safe/UserVault.sol#157-164):
+	- (success,returndata) = target.staticcall(data) (tool_inputs/v2/B41_02_safe/UserVault.sol#162)
+Low level call in Address.functionDelegateCall(address,bytes,string) (tool_inputs/v2/B41_02_safe/UserVault.sol#182-189):
+	- (success,returndata) = target.delegatecall(data) (tool_inputs/v2/B41_02_safe/UserVault.sol#187)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+
+Detector: too-many-digits
+Clones.clone(address) (tool_inputs/v2/B41_02_safe/UserVault.sol#271-282) uses literals with too many digits:
+	- mstore(uint256,uint256)(0x00,implementation << 0x60 >> 0xe8 | 0x3d602d80600a3d3981f3363d3d373d3d3d363d73000000) (tool_inputs/v2/B41_02_safe/UserVault.sol#276)
+Clones.cloneDeterministic(address,bytes32) (tool_inputs/v2/B41_02_safe/UserVault.sol#291-302) uses literals with too many digits:
+	- mstore(uint256,uint256)(0x00,implementation << 0x60 >> 0xe8 | 0x3d602d80600a3d3981f3363d3d373d3d3d363d73000000) (tool_inputs/v2/B41_02_safe/UserVault.sol#296)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#too-many-digits
+/artifact/tool_inputs/pairs/B41_02_safe/UserVault.sol analyzed (5 contracts with 102 detectors), 15 result(s) found
+exit 255

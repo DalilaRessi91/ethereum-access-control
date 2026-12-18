@@ -1,0 +1,30 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B63_02_safe/RewardHarvester.sol' running (wd: /artifact)
+
+Detector: missing-zero-check
+RewardHarvester.constructor(address).distributor_ (tool_inputs/v2/B63_02_safe/RewardHarvester.sol#8) lacks a zero-check on :
+		- distributor = distributor_ (tool_inputs/v2/B63_02_safe/RewardHarvester.sol#10)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B63_02_safe/RewardHarvester.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: low-level-calls
+Low level call in RewardHarvester.harvest(address,bytes) (tool_inputs/v2/B63_02_safe/RewardHarvester.sol#13-17):
+	- (ok,None) = target.call(data) (tool_inputs/v2/B63_02_safe/RewardHarvester.sol#15)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+
+Detector: immutable-states
+RewardHarvester.distributor (tool_inputs/v2/B63_02_safe/RewardHarvester.sol#6) should be immutable 
+RewardHarvester.owner (tool_inputs/v2/B63_02_safe/RewardHarvester.sol#5) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/pairs/B63_02_safe/RewardHarvester.sol analyzed (1 contracts with 102 detectors), 5 result(s) found
+exit 255

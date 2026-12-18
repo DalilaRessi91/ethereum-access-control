@@ -1,0 +1,136 @@
+[
+  {
+    "detector_name": "unchecked-return-value",
+    "impact": "high",
+    "confidence": "medium",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/unchecked-return-value",
+    "detection": {
+      "message": "Unchecked return value",
+      "location": {
+        "path": "/tmp/wake/B62_02_vul/Aggregator.sol",
+        "relative_path": "Aggregator.sol",
+        "contract": "Aggregator",
+        "source_start_line": 20,
+        "source_unit_name": "Aggregator.sol",
+        "start_offset": 654,
+        "end_offset": 711,
+        "start_line": 23,
+        "start_col": 9,
+        "end_line": 23,
+        "end_col": 66,
+        "source": "    }\n\n    function swap(address adapter, IERC20 tokenIn, uint256 amountIn, bytes calldata data) external {\n        tokenIn.transferFrom(msg.sender, address(this), amountIn);\n        (bool ok, ) = adapter.delegatecall(data);\n        require(ok);\n    }"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "unsafe-erc20-call",
+    "impact": "medium",
+    "confidence": "high",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/unsafe-erc20-call",
+    "detection": {
+      "message": "Unsafe variant of ERC-20 call",
+      "location": {
+        "path": "/tmp/wake/B62_02_vul/Aggregator.sol",
+        "relative_path": "Aggregator.sol",
+        "contract": "Aggregator",
+        "source_start_line": 20,
+        "source_unit_name": "Aggregator.sol",
+        "start_offset": 654,
+        "end_offset": 711,
+        "start_line": 23,
+        "start_col": 9,
+        "end_line": 23,
+        "end_col": 66,
+        "source": "    }\n\n    function swap(address adapter, IERC20 tokenIn, uint256 amountIn, bytes calldata data) external {\n        tokenIn.transferFrom(msg.sender, address(this), amountIn);\n        (bool ok, ) = adapter.delegatecall(data);\n        require(ok);\n    }"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "unsafe-delegatecall",
+    "impact": "medium",
+    "confidence": "medium",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/unsafe-delegatecall",
+    "detection": {
+      "message": "Possibly unsafe delegatecall in `Aggregator.swap(address,contract IERC20,uint256,bytes)`",
+      "location": {
+        "path": "/tmp/wake/B62_02_vul/Aggregator.sol",
+        "relative_path": "Aggregator.sol",
+        "contract": "Aggregator",
+        "source_start_line": 21,
+        "source_unit_name": "Aggregator.sol",
+        "start_offset": 735,
+        "end_offset": 755,
+        "start_line": 24,
+        "start_col": 23,
+        "end_line": 24,
+        "end_col": 43,
+        "source": "\n    function swap(address adapter, IERC20 tokenIn, uint256 amountIn, bytes calldata data) external {\n        tokenIn.transferFrom(msg.sender, address(this), amountIn);\n        (bool ok, ) = adapter.delegatecall(data);\n        require(ok);\n    }\n}"
+      },
+      "subdetections": [
+        {
+          "message": "Exploitable from `Aggregator.swap(address,contract IERC20,uint256,bytes)`",
+          "location": {
+            "path": "/tmp/wake/B62_02_vul/Aggregator.sol",
+            "relative_path": "Aggregator.sol",
+            "contract": "Aggregator",
+            "source_start_line": 21,
+            "source_unit_name": "Aggregator.sol",
+            "start_offset": 721,
+            "end_offset": 761,
+            "start_line": 24,
+            "start_col": 9,
+            "end_line": 24,
+            "end_col": 49,
+            "source": "\n    function swap(address adapter, IERC20 tokenIn, uint256 amountIn, bytes calldata data) external {\n        tokenIn.transferFrom(msg.sender, address(this), amountIn);\n        (bool ok, ) = adapter.delegatecall(data);\n        require(ok);\n    }\n}"
+          }
+        }
+      ]
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "reentrancy",
+    "impact": "warning",
+    "confidence": "medium",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/reentrancy",
+    "detection": {
+      "message": "Possible reentrancy in `Aggregator.swap(address,contract IERC20,uint256,bytes)`",
+      "location": {
+        "path": "/tmp/wake/B62_02_vul/Aggregator.sol",
+        "relative_path": "Aggregator.sol",
+        "contract": "Aggregator",
+        "source_start_line": 20,
+        "source_unit_name": "Aggregator.sol",
+        "start_offset": 654,
+        "end_offset": 674,
+        "start_line": 23,
+        "start_col": 9,
+        "end_line": 23,
+        "end_col": 29,
+        "source": "    }\n\n    function swap(address adapter, IERC20 tokenIn, uint256 amountIn, bytes calldata data) external {\n        tokenIn.transferFrom(msg.sender, address(this), amountIn);\n        (bool ok, ) = adapter.delegatecall(data);\n        require(ok);\n    }"
+      },
+      "subdetections": [
+        {
+          "message": "Exploitable from `Aggregator.swap(address,contract IERC20,uint256,bytes)`",
+          "location": {
+            "path": "/tmp/wake/B62_02_vul/Aggregator.sol",
+            "relative_path": "Aggregator.sol",
+            "contract": "Aggregator",
+            "source_start_line": 20,
+            "source_unit_name": "Aggregator.sol",
+            "start_offset": 654,
+            "end_offset": 711,
+            "start_line": 23,
+            "start_col": 9,
+            "end_line": 23,
+            "end_col": 66,
+            "source": "    }\n\n    function swap(address adapter, IERC20 tokenIn, uint256 amountIn, bytes calldata data) external {\n        tokenIn.transferFrom(msg.sender, address(this), amountIn);\n        (bool ok, ) = adapter.delegatecall(data);\n        require(ok);\n    }"
+          }
+        }
+      ]
+    },
+    "suppressed": false
+  }
+]

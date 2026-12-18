@@ -1,0 +1,28 @@
+[23:40:47] Found 1 *.sol files in 0.01 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Downloading solc 0.8.38 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+[23:40:53] Compiled 1 files using 1 solc runs in 1.08 s         compiler.py:1402
+           Processed compilation results in 0.06 s              compiler.py:1667
+           Wrote build artifacts in 0.01 s                      compiler.py:1803
+
+
+╭─ [MEDIUM][MEDIUM] Possibly unsafe delegatecall in `Example.delegate(address)─╮
+│   10     }                                                                   │
+│   11                                                                         │
+│   12     function delegate(address to) external payable {                    │
+│ ❱ 13         (bool success,) = to.delegatecall(msg.data);                    │
+│   14         require(success);                                               │
+│   15     }                                                                   │
+│   16 }                                                                       │
+╰─ Example.sol ────────────────────────────────────────────────────────────────╯
+└── ╭─ Exploitable from `Example.delegate(address)` ────────────╮
+    │   10     }                                                │
+    │   11                                                      │
+    │   12     function delegate(address to) external payable { │
+    │ ❱ 13         (bool success,) = to.delegatecall(msg.data); │
+    │   14         require(success);                            │
+    │   15     }                                                │
+    │   16 }                                                    │
+    ╰─ Example.sol ─────────────────────────────────────────────╯
+exit 3

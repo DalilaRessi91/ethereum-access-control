@@ -1,0 +1,1420 @@
+tool,input_id,run,input_support,run_detail,contract_level,exact,partial,rules
+slither,B11_01_safe,completed,full,,0,0,0,
+slither,B11_01_vul,completed,full,,0,0,0,
+slither,B11_02_safe,completed,full,,0,0,0,
+slither,B11_02_vul,completed,full,,0,0,0,
+slither,B11_03_safe,completed,full,,0,0,0,
+slither,B11_03_vul,completed,full,,0,0,0,
+slither,B11_04_safe,completed,full,,0,0,0,
+slither,B11_04_vul,completed,full,,0,0,0,
+slither,B11_05_safe,completed,full,,0,0,0,
+slither,B11_05_vul,completed,full,,1,1,0,arbitrary-send-eth
+slither,B11_06_safe,completed,full,,0,0,0,
+slither,B11_06_vul,completed,full,,0,0,0,
+slither,B11_07_safe,completed,full,,0,0,0,
+slither,B11_07_vul,completed,full,,0,0,0,
+slither,B11_08_safe,completed,full,,0,0,0,
+slither,B11_08_vul,completed,full,,0,0,0,
+slither,B11_09_safe,completed,full,,0,0,0,
+slither,B11_09_vul,completed,full,,1,1,0,suicidal
+slither,B11_10_safe,completed,full,,0,0,0,
+slither,B11_10_vul,completed,full,,0,0,0,
+slither,B11_11_safe,completed,full,,1,1,0,arbitrary-send-erc20
+slither,B11_11_vul,completed,full,,1,1,0,arbitrary-send-erc20
+slither,B11_12_safe,completed,full,,0,0,0,
+slither,B11_12_vul,completed,full,,0,0,0,
+slither,B11_13_safe,completed,full,,1,0,0,arbitrary-send-eth
+slither,B11_13_vul,completed,full,,1,0,0,arbitrary-send-eth
+slither,B11_14_safe,completed,full,,1,0,1,arbitrary-send-eth
+slither,B11_14_vul,completed,full,,1,0,1,arbitrary-send-eth
+slither,B12_01_safe,completed,full,,0,0,0,
+slither,B12_01_vul,completed,full,,0,0,0,
+slither,B12_02_safe,completed,full,,0,0,0,
+slither,B12_02_vul,completed,full,,0,0,0,
+slither,B12_03_safe,completed,full,,0,0,0,
+slither,B12_03_vul,completed,full,,0,0,0,
+slither,B12_04_safe,completed,full,,0,0,0,
+slither,B12_04_vul,completed,full,,0,0,0,
+slither,B12_05_safe,completed,full,,0,0,0,
+slither,B12_05_vul,completed,full,,0,0,0,
+slither,B12_06_safe,completed,full,,0,0,0,
+slither,B12_06_vul,completed,full,,1,0,1,arbitrary-send-eth
+slither,B12_07_safe,completed,full,,0,0,0,
+slither,B12_07_vul,completed,full,,0,0,0,
+slither,B12_08_safe,completed,full,,0,0,0,
+slither,B12_08_vul,completed,full,,0,0,0,
+slither,B21_01_safe,completed,full,,0,0,0,
+slither,B21_01_vul,completed,full,,1,1,1,arbitrary-send-eth;tx-origin
+slither,B21_02_safe,completed,full,,0,0,0,
+slither,B21_02_vul,completed,full,,0,0,0,
+slither,B21_03_safe,completed,full,,0,0,0,
+slither,B21_03_vul,completed,full,,1,1,0,tx-origin
+slither,B21_04_safe,completed,full,,1,0,0,arbitrary-send-eth
+slither,B21_04_vul,completed,full,,1,0,0,arbitrary-send-eth
+slither,B22_01_safe,completed,full,,0,0,0,
+slither,B22_01_vul,completed,full,,1,0,1,tx-origin
+slither,B22_02_safe,completed,full,,0,0,0,
+slither,B22_02_vul,completed,full,,0,0,0,
+slither,B22_03_safe,completed,full,,0,0,0,
+slither,B22_03_vul,completed,full,,0,0,0,
+slither,B31_01_safe,completed,full,,0,0,0,
+slither,B31_01_vul,completed,full,,0,0,0,
+slither,B31_02_safe,completed,full,,0,0,0,
+slither,B31_02_vul,completed,full,,0,0,0,
+slither,B31_03_safe,completed,full,,1,0,0,arbitrary-send-eth
+slither,B31_03_vul,completed,full,,1,0,0,arbitrary-send-eth
+slither,B32_01_safe,completed,full,,0,0,0,
+slither,B32_01_vul,completed,full,,0,0,0,
+slither,B32_02_safe,completed,full,,0,0,0,
+slither,B32_02_vul,completed,full,,0,0,0,
+slither,B32_03_safe,completed,full,,1,0,1,controlled-delegatecall
+slither,B32_03_vul,completed,full,,1,0,1,controlled-delegatecall
+slither,B32_04_safe,completed,full,,0,0,0,
+slither,B32_04_vul,completed,full,,0,0,0,
+slither,B41_01_safe,completed,full,,0,0,0,
+slither,B41_01_vul,completed,full,,0,0,0,
+slither,B41_02_safe,completed,full,,0,0,0,
+slither,B41_02_vul,completed,full,,0,0,0,
+slither,B41_03_safe,completed,full,,0,0,0,
+slither,B41_03_vul,completed,full,,0,0,0,
+slither,B42_01_safe,completed,full,,0,0,0,
+slither,B42_01_vul,completed,full,,0,0,0,
+slither,B42_02_safe,completed,full,,0,0,0,
+slither,B42_02_vul,completed,full,,0,0,0,
+slither,B42_03_safe,completed,full,,0,0,0,
+slither,B42_03_vul,completed,full,,0,0,0,
+slither,B42_04_safe,completed,full,,0,0,0,
+slither,B42_04_vul,completed,full,,0,0,0,
+slither,B43_01_safe,completed,full,,0,0,0,
+slither,B43_01_vul,completed,full,,0,0,0,
+slither,B43_02_safe,completed,full,,0,0,0,
+slither,B43_02_vul,completed,full,,0,0,0,
+slither,B44_01_safe,completed,full,,0,0,0,
+slither,B44_01_vul,completed,full,,0,0,0,
+slither,B44_02_safe,completed,full,,0,0,0,
+slither,B44_02_vul,completed,full,,0,0,0,
+slither,B44_03_safe,completed,full,,0,0,0,
+slither,B44_03_vul,completed,full,,0,0,0,
+slither,B5_01_safe,completed,full,,0,0,0,
+slither,B5_01_vul,completed,full,,0,0,0,
+slither,B5_02_safe,completed,full,,0,0,0,
+slither,B5_02_vul,completed,full,,0,0,0,
+slither,B5_03_safe,completed,full,,0,0,0,
+slither,B5_03_vul,completed,full,,0,0,0,
+slither,B5_04_safe,completed,full,,0,0,0,
+slither,B5_04_vul,completed,full,,0,0,0,
+slither,B5_05_safe,completed,full,,1,0,1,arbitrary-send-eth
+slither,B5_05_vul,completed,full,,0,0,0,
+slither,B61_01_safe,completed,full,,1,0,1,controlled-delegatecall
+slither,B61_01_vul,completed,full,,1,0,1,controlled-delegatecall
+slither,B61_02_safe,completed,full,,1,0,0,calls-loop
+slither,B61_02_vul,completed,full,,1,0,0,calls-loop
+slither,B62_01_safe,completed,full,,1,1,0,controlled-delegatecall
+slither,B62_01_vul,completed,full,,1,1,0,controlled-delegatecall
+slither,B62_02_safe,completed,full,,1,1,0,controlled-delegatecall
+slither,B62_02_vul,completed,full,,1,1,0,controlled-delegatecall
+slither,B63_01_safe,completed,full,,0,0,0,
+slither,B63_01_vul,completed,full,,0,0,0,
+slither,B63_02_safe,completed,full,,0,0,0,
+slither,B63_02_vul,completed,full,,0,0,0,
+slither,B7_01_safe,completed,full,,0,0,0,
+slither,B7_01_vul,completed,full,,0,0,0,
+slither,B7_02_safe,completed,full,,0,0,0,
+slither,B7_02_vul,completed,full,,1,0,1,calls-loop
+slither,B7_03_safe,completed,full,,1,0,1,calls-loop
+slither,B7_03_vul,completed,full,,1,0,1,calls-loop
+slither,v1_arbitrary_to,completed,full,,1,1,0,controlled-delegatecall
+slither,v1_dos_gas,completed,full,,0,0,0,
+slither,v1_forward_msg_data,completed,full,,1,0,1,controlled-delegatecall
+slither,v1_function_visibility,completed,full,,0,0,0,
+slither,v1_incorrect_guard,completed,full,,0,0,0,
+slither,v1_missing_guard,completed,full,,0,0,0,
+slither,v1_missing_revert,completed,full,,0,0,0,
+slither,v1_re_inherit,completed,full,,0,0,0,
+slither,v1_re_initialized,completed,full,,0,0,0,
+slither,v1_replay,completed,full,,0,0,0,
+slither,v1_tx_as_sender,completed,full,,0,0,0,
+slither,v1_tx_authorization,completed,full,,1,1,1,arbitrary-send-eth;tx-origin
+slither,v1_uninitialized,completed,full,,0,0,0,
+slither,v1_variable_visibility,completed,full,,1,0,1,arbitrary-send-eth
+slither,v1_wrong_constructor,completed,full,,0,0,0,
+semgrep,B11_01_safe,completed,full,,0,0,0,
+semgrep,B11_01_vul,completed,full,,0,0,0,
+semgrep,B11_02_safe,completed,full,,0,0,0,
+semgrep,B11_02_vul,completed,full,,0,0,0,
+semgrep,B11_03_safe,completed,full,,0,0,0,
+semgrep,B11_03_vul,completed,full,,0,0,0,
+semgrep,B11_04_safe,completed,full,,0,0,0,
+semgrep,B11_04_vul,completed,full,,0,0,0,
+semgrep,B11_05_safe,completed,full,,0,0,0,
+semgrep,B11_05_vul,completed,full,,0,0,0,
+semgrep,B11_06_safe,completed,full,,0,0,0,
+semgrep,B11_06_vul,completed,full,,0,0,0,
+semgrep,B11_07_safe,completed,full,,0,0,0,
+semgrep,B11_07_vul,completed,full,,0,0,0,
+semgrep,B11_08_safe,completed,full,,0,0,0,
+semgrep,B11_08_vul,completed,full,,0,0,0,
+semgrep,B11_09_safe,completed,full,,0,0,0,
+semgrep,B11_09_vul,completed,full,,0,0,0,
+semgrep,B11_10_safe,completed,full,,0,0,0,
+semgrep,B11_10_vul,completed,full,,0,0,0,
+semgrep,B11_11_safe,completed,full,,0,0,0,
+semgrep,B11_11_vul,completed,full,,0,0,0,
+semgrep,B11_12_safe,completed,full,,0,0,0,
+semgrep,B11_12_vul,completed,full,,0,0,0,
+semgrep,B11_13_safe,completed,full,,0,0,0,
+semgrep,B11_13_vul,completed,full,,0,0,0,
+semgrep,B11_14_safe,completed,full,,0,0,0,
+semgrep,B11_14_vul,completed,full,,0,0,0,
+semgrep,B12_01_safe,completed,full,,0,0,0,
+semgrep,B12_01_vul,completed,full,,0,0,0,
+semgrep,B12_02_safe,completed,full,,0,0,0,
+semgrep,B12_02_vul,completed,full,,0,0,0,
+semgrep,B12_03_safe,completed,full,,0,0,0,
+semgrep,B12_03_vul,completed,full,,0,0,0,
+semgrep,B12_04_safe,completed,full,,0,0,0,
+semgrep,B12_04_vul,completed,full,,0,0,0,
+semgrep,B12_05_safe,completed,full,,0,0,0,
+semgrep,B12_05_vul,completed,full,,0,0,0,
+semgrep,B12_06_safe,completed,full,,0,0,0,
+semgrep,B12_06_vul,completed,full,,0,0,0,
+semgrep,B12_07_safe,completed,full,,0,0,0,
+semgrep,B12_07_vul,completed,full,,0,0,0,
+semgrep,B12_08_safe,completed,full,,0,0,0,
+semgrep,B12_08_vul,completed,full,,0,0,0,
+semgrep,B21_01_safe,completed,full,,0,0,0,
+semgrep,B21_01_vul,completed,full,,0,0,0,
+semgrep,B21_02_safe,completed,full,,0,0,0,
+semgrep,B21_02_vul,completed,full,,0,0,0,
+semgrep,B21_03_safe,completed,full,,0,0,0,
+semgrep,B21_03_vul,completed,full,,0,0,0,
+semgrep,B21_04_safe,completed,full,,0,0,0,
+semgrep,B21_04_vul,completed,full,,0,0,0,
+semgrep,B22_01_safe,completed,full,,0,0,0,
+semgrep,B22_01_vul,completed,full,,0,0,0,
+semgrep,B22_02_safe,completed,full,,0,0,0,
+semgrep,B22_02_vul,completed,full,,0,0,0,
+semgrep,B22_03_safe,completed,full,,0,0,0,
+semgrep,B22_03_vul,completed,full,,0,0,0,
+semgrep,B31_01_safe,completed,full,,0,0,0,
+semgrep,B31_01_vul,completed,full,,0,0,0,
+semgrep,B31_02_safe,completed,full,,0,0,0,
+semgrep,B31_02_vul,completed,full,,0,0,0,
+semgrep,B31_03_safe,completed,full,,0,0,0,
+semgrep,B31_03_vul,completed,full,,0,0,0,
+semgrep,B32_01_safe,completed,full,,0,0,0,
+semgrep,B32_01_vul,completed,full,,0,0,0,
+semgrep,B32_02_safe,completed,full,,0,0,0,
+semgrep,B32_02_vul,completed,full,,0,0,0,
+semgrep,B32_03_safe,completed,full,,0,0,0,
+semgrep,B32_03_vul,completed,full,,0,0,0,
+semgrep,B32_04_safe,completed,full,,0,0,0,
+semgrep,B32_04_vul,completed,full,,0,0,0,
+semgrep,B41_01_safe,completed,full,,0,0,0,
+semgrep,B41_01_vul,completed,full,,0,0,0,
+semgrep,B41_02_safe,completed,full,,0,0,0,
+semgrep,B41_02_vul,completed,full,,0,0,0,
+semgrep,B41_03_safe,completed,full,,0,0,0,
+semgrep,B41_03_vul,completed,full,,0,0,0,
+semgrep,B42_01_safe,completed,full,,0,0,0,
+semgrep,B42_01_vul,completed,full,,0,0,0,
+semgrep,B42_02_safe,completed,full,,0,0,0,
+semgrep,B42_02_vul,completed,full,,0,0,0,
+semgrep,B42_03_safe,completed,full,,0,0,0,
+semgrep,B42_03_vul,completed,full,,0,0,0,
+semgrep,B42_04_safe,completed,full,,0,0,0,
+semgrep,B42_04_vul,completed,full,,0,0,0,
+semgrep,B43_01_safe,completed,full,,0,0,0,
+semgrep,B43_01_vul,completed,full,,0,0,0,
+semgrep,B43_02_safe,completed,full,,0,0,0,
+semgrep,B43_02_vul,completed,full,,0,0,0,
+semgrep,B44_01_safe,completed,full,,0,0,0,
+semgrep,B44_01_vul,completed,full,,0,0,0,
+semgrep,B44_02_safe,completed,full,,0,0,0,
+semgrep,B44_02_vul,completed,full,,0,0,0,
+semgrep,B44_03_safe,completed,full,,0,0,0,
+semgrep,B44_03_vul,completed,full,,0,0,0,
+semgrep,B5_01_safe,completed,full,,0,0,0,
+semgrep,B5_01_vul,completed,full,,0,0,0,
+semgrep,B5_02_safe,completed,full,,0,0,0,
+semgrep,B5_02_vul,completed,full,,0,0,0,
+semgrep,B5_03_safe,completed,full,,0,0,0,
+semgrep,B5_03_vul,completed,full,,0,0,0,
+semgrep,B5_04_safe,completed,full,,0,0,0,
+semgrep,B5_04_vul,completed,full,,0,0,0,
+semgrep,B5_05_safe,completed,full,,0,0,0,
+semgrep,B5_05_vul,completed,full,,0,0,0,
+semgrep,B61_01_safe,completed,full,,0,0,0,
+semgrep,B61_01_vul,completed,full,,0,0,0,
+semgrep,B61_02_safe,completed,full,,0,0,0,
+semgrep,B61_02_vul,completed,full,,0,0,0,
+semgrep,B62_01_safe,completed,full,,1,1,0,delegatecall-to-arbitrary-address
+semgrep,B62_01_vul,completed,full,,1,1,0,delegatecall-to-arbitrary-address
+semgrep,B62_02_safe,completed,full,,1,1,0,delegatecall-to-arbitrary-address
+semgrep,B62_02_vul,completed,full,,1,1,0,delegatecall-to-arbitrary-address
+semgrep,B63_01_safe,completed,full,,1,1,0,arbitrary-low-level-call
+semgrep,B63_01_vul,completed,full,,1,1,0,arbitrary-low-level-call
+semgrep,B63_02_safe,completed,full,,1,1,0,arbitrary-low-level-call
+semgrep,B63_02_vul,completed,full,,1,1,0,arbitrary-low-level-call
+semgrep,B7_01_safe,completed,full,,0,0,0,
+semgrep,B7_01_vul,completed,full,,0,0,0,
+semgrep,B7_02_safe,completed,full,,0,0,0,
+semgrep,B7_02_vul,completed,full,,0,0,0,
+semgrep,B7_03_safe,completed,full,,0,0,0,
+semgrep,B7_03_vul,completed,full,,0,0,0,
+semgrep,v1_arbitrary_to,completed,full,,0,0,0,
+semgrep,v1_dos_gas,completed,full,,0,0,0,
+semgrep,v1_forward_msg_data,completed,full,,0,0,0,
+semgrep,v1_function_visibility,completed,full,,0,0,0,
+semgrep,v1_incorrect_guard,completed,full,,0,0,0,
+semgrep,v1_missing_guard,completed,full,,0,0,0,
+semgrep,v1_missing_revert,completed,full,,0,0,0,
+semgrep,v1_re_inherit,completed,full,,0,0,0,
+semgrep,v1_re_initialized,completed,full,,0,0,0,
+semgrep,v1_replay,completed,full,,0,0,0,
+semgrep,v1_tx_as_sender,completed,full,,0,0,0,
+semgrep,v1_tx_authorization,completed,full,,0,0,0,
+semgrep,v1_uninitialized,completed,full,,0,0,0,
+semgrep,v1_variable_visibility,completed,full,,0,0,0,
+semgrep,v1_wrong_constructor,completed,full,,0,0,0,
+solhint,B11_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_03_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_03_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_04_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_04_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_05_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_05_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_06_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_06_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_07_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_07_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_08_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_08_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_09_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_09_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_10_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_10_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_11_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_11_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_12_safe,completed,full,,1,0,0,func-visibility
+solhint,B11_12_vul,completed,full,,1,0,0,func-visibility
+solhint,B11_13_safe,completed,full,,0,0,0,
+solhint,B11_13_vul,completed,full,,0,0,0,
+solhint,B11_14_safe,completed,full,,0,0,0,
+solhint,B11_14_vul,completed,full,,0,0,0,
+solhint,B12_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B12_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B12_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B12_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B12_03_safe,completed,full,,1,0,0,func-visibility
+solhint,B12_03_vul,completed,full,,1,0,0,func-visibility
+solhint,B12_04_safe,completed,full,,1,0,0,func-visibility
+solhint,B12_04_vul,completed,full,,1,0,0,func-visibility
+solhint,B12_05_safe,completed,full,,1,0,0,func-visibility
+solhint,B12_05_vul,completed,full,,1,0,0,func-visibility
+solhint,B12_06_safe,completed,full,,0,0,0,
+solhint,B12_06_vul,completed,full,,0,0,0,
+solhint,B12_07_safe,completed,full,,1,0,0,func-visibility
+solhint,B12_07_vul,completed,full,,1,0,0,func-visibility
+solhint,B12_08_safe,completed,full,,1,0,0,func-visibility
+solhint,B12_08_vul,completed,full,,1,0,0,func-visibility
+solhint,B21_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B21_01_vul,completed,full,,1,1,0,avoid-tx-origin;func-visibility
+solhint,B21_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B21_02_vul,completed,full,,1,1,0,avoid-tx-origin;func-visibility
+solhint,B21_03_safe,completed,full,,1,0,0,func-visibility
+solhint,B21_03_vul,completed,full,,1,1,0,avoid-tx-origin;func-visibility
+solhint,B21_04_safe,completed,full,,1,0,0,func-visibility
+solhint,B21_04_vul,completed,full,,1,1,0,avoid-tx-origin;func-visibility
+solhint,B22_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B22_01_vul,completed,full,,1,1,0,avoid-tx-origin;func-visibility
+solhint,B22_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B22_02_vul,completed,full,,1,1,0,avoid-tx-origin;func-visibility
+solhint,B22_03_safe,completed,full,,0,0,0,
+solhint,B22_03_vul,completed,full,,1,1,0,avoid-tx-origin
+solhint,B31_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B31_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B31_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B31_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B31_03_safe,completed,full,,0,0,0,
+solhint,B31_03_vul,completed,full,,0,0,0,
+solhint,B32_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B32_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B32_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B32_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B32_03_safe,completed,full,,1,0,0,func-visibility
+solhint,B32_03_vul,completed,full,,1,0,0,func-visibility
+solhint,B32_04_safe,completed,full,,0,0,0,
+solhint,B32_04_vul,completed,full,,1,1,0,func-visibility
+solhint,B41_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B41_01_vul,completed,full,,0,0,0,
+solhint,B41_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B41_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B41_03_safe,completed,full,,1,0,0,func-visibility
+solhint,B41_03_vul,completed,full,,0,0,0,
+solhint,B42_01_safe,completed,full,,0,0,0,
+solhint,B42_01_vul,completed,full,,0,0,0,
+solhint,B42_02_safe,completed,full,,0,0,0,
+solhint,B42_02_vul,completed,full,,0,0,0,
+solhint,B42_03_safe,completed,full,,0,0,0,
+solhint,B42_03_vul,completed,full,,0,0,0,
+solhint,B42_04_safe,completed,full,,0,0,0,
+solhint,B42_04_vul,completed,full,,0,0,0,
+solhint,B43_01_safe,completed,full,,0,0,0,
+solhint,B43_01_vul,completed,full,,0,0,0,
+solhint,B43_02_safe,completed,full,,0,0,0,
+solhint,B43_02_vul,completed,full,,0,0,0,
+solhint,B44_01_safe,completed,full,,0,0,0,
+solhint,B44_01_vul,completed,full,,0,0,0,
+solhint,B44_02_safe,completed,full,,0,0,0,
+solhint,B44_02_vul,completed,full,,0,0,0,
+solhint,B44_03_safe,completed,full,,0,0,0,
+solhint,B44_03_vul,completed,full,,0,0,0,
+solhint,B5_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B5_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B5_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B5_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B5_03_safe,completed,full,,1,0,0,func-visibility
+solhint,B5_03_vul,completed,full,,1,0,0,func-visibility
+solhint,B5_04_safe,completed,full,,1,0,0,func-visibility
+solhint,B5_04_vul,completed,full,,1,0,0,func-visibility
+solhint,B5_05_safe,completed,full,,1,0,0,func-visibility
+solhint,B5_05_vul,completed,full,,1,0,0,func-visibility
+solhint,B61_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B61_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B61_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B61_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B62_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B62_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B62_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B62_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B63_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B63_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B63_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B63_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B7_01_safe,completed,full,,1,0,0,func-visibility
+solhint,B7_01_vul,completed,full,,1,0,0,func-visibility
+solhint,B7_02_safe,completed,full,,1,0,0,func-visibility
+solhint,B7_02_vul,completed,full,,1,0,0,func-visibility
+solhint,B7_03_safe,completed,full,,1,0,0,func-visibility
+solhint,B7_03_vul,completed,full,,1,0,0,func-visibility
+solhint,v1_arbitrary_to,completed,full,,1,0,0,func-visibility
+solhint,v1_dos_gas,completed,full,,1,0,0,func-visibility
+solhint,v1_forward_msg_data,failed,,TypeError: Cannot read properties of null (reading 'accept'),0,0,0,
+solhint,v1_function_visibility,completed,full,,1,0,0,func-visibility
+solhint,v1_incorrect_guard,completed,full,,0,0,0,
+solhint,v1_missing_guard,completed,full,,1,0,0,func-visibility
+solhint,v1_missing_revert,completed,full,,0,0,0,
+solhint,v1_re_inherit,completed,full,,0,0,0,
+solhint,v1_re_initialized,completed,full,,0,0,0,
+solhint,v1_replay,completed,full,,0,0,0,
+solhint,v1_tx_as_sender,completed,full,,1,1,0,avoid-tx-origin;func-visibility
+solhint,v1_tx_authorization,completed,full,,1,1,0,avoid-tx-origin;func-visibility
+solhint,v1_uninitialized,completed,full,,1,0,0,func-visibility
+solhint,v1_variable_visibility,completed,full,,0,0,0,
+solhint,v1_wrong_constructor,completed,full,,0,0,0,
+smartcheck,B11_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_03_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_03_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_04_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_04_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_05_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_05_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_06_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_06_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_07_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_07_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_08_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_08_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_09_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_09_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_10_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_10_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_11_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_11_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_12_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_12_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B11_13_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),0,0,0,
+smartcheck,B11_13_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),0,0,0,
+smartcheck,B11_14_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),0,0,0,
+smartcheck,B11_14_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),0,0,0,
+smartcheck,B12_01_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_01_vul,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_02_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_02_vul,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_03_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_03_vul,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_04_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_04_vul,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_05_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_05_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_06_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_06_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_07_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_07_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_08_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B12_08_vul,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B21_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B21_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B21_02_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B21_02_vul,completed,full,,1,1,0,SOLIDITY_TX_ORIGIN;SOLIDITY_VISIBILITY
+smartcheck,B21_03_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B21_03_vul,completed,full,,1,1,0,SOLIDITY_TX_ORIGIN;SOLIDITY_VISIBILITY
+smartcheck,B21_04_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B21_04_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B22_01_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B22_01_vul,completed,full,,1,1,0,SOLIDITY_TX_ORIGIN;SOLIDITY_VISIBILITY
+smartcheck,B22_02_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B22_02_vul,completed,full,,1,1,0,SOLIDITY_TX_ORIGIN;SOLIDITY_VISIBILITY
+smartcheck,B22_03_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),0,0,0,
+smartcheck,B22_03_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,1,0,SOLIDITY_TX_ORIGIN
+smartcheck,B31_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,1,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,B31_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,1,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,B31_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,1,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,B31_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,1,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,B31_03_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+smartcheck,B31_03_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),0,0,0,
+smartcheck,B32_01_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B32_01_vul,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B32_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B32_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B32_03_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B32_03_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B32_04_safe,completed,full,,0,0,0,
+smartcheck,B32_04_vul,completed,full,,1,1,0,SOLIDITY_VISIBILITY
+smartcheck,B41_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B41_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,B41_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B41_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B41_03_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B41_03_vul,completed,full,,0,0,0,
+smartcheck,B42_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,B42_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B42_02_safe,completed,full,,0,0,0,
+smartcheck,B42_02_vul,completed,full,,0,0,0,
+smartcheck,B42_03_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_GAS_LIMIT_IN_LOOPS;SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+smartcheck,B42_03_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_GAS_LIMIT_IN_LOOPS
+smartcheck,B42_04_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,B42_04_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B43_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B43_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B43_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B43_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B44_01_safe,completed,full,,0,0,0,
+smartcheck,B44_01_vul,completed,full,,0,0,0,
+smartcheck,B44_02_safe,completed,full,,0,0,0,
+smartcheck,B44_02_vul,completed,full,,0,0,0,
+smartcheck,B44_03_safe,completed,full,,0,0,0,
+smartcheck,B44_03_vul,completed,full,,0,0,0,
+smartcheck,B5_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_02_safe,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_02_vul,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_03_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_03_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_04_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_04_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_05_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B5_05_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B61_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B61_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B61_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_GAS_LIMIT_IN_LOOPS;SOLIDITY_VISIBILITY
+smartcheck,B61_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_GAS_LIMIT_IN_LOOPS;SOLIDITY_VISIBILITY
+smartcheck,B62_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B62_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B62_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B62_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B63_01_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B63_01_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B63_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B63_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B7_01_safe,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,B7_01_vul,completed,full,,1,1,0,SOLIDITY_GAS_LIMIT_IN_LOOPS;SOLIDITY_VISIBILITY
+smartcheck,B7_02_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B7_02_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B7_03_safe,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,0,0,SOLIDITY_VISIBILITY
+smartcheck,B7_03_vul,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,1,0,SOLIDITY_GAS_LIMIT_IN_LOOPS;SOLIDITY_VISIBILITY
+smartcheck,v1_arbitrary_to,completed,full,,1,0,0,SOLIDITY_VISIBILITY
+smartcheck,v1_dos_gas,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,1,0,SOLIDITY_GAS_LIMIT_IN_LOOPS;SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,v1_forward_msg_data,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+smartcheck,v1_function_visibility,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,v1_incorrect_guard,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+smartcheck,v1_missing_guard,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,v1_missing_revert,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+smartcheck,v1_re_inherit,completed,full,,0,0,0,
+smartcheck,v1_re_initialized,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+smartcheck,v1_replay,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),0,0,0,
+smartcheck,v1_tx_as_sender,completed,full,,1,1,0,SOLIDITY_TX_ORIGIN;SOLIDITY_VISIBILITY
+smartcheck,v1_tx_authorization,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),1,1,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_TX_ORIGIN;SOLIDITY_VISIBILITY
+smartcheck,v1_uninitialized,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA;SOLIDITY_VISIBILITY
+smartcheck,v1_variable_visibility,completed,partial,grammar does not parse the whole file (Solidity >= 0.6 constructs),0,0,0,
+smartcheck,v1_wrong_constructor,completed,full,,1,0,0,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA
+mythril,B11_01_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B11_01_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B11_02_safe,completed,full,,0,0,0,
+mythril,B11_02_vul,completed,full,,0,0,0,
+mythril,B11_03_safe,completed,full,,0,0,0,
+mythril,B11_03_vul,completed,full,,0,0,0,
+mythril,B11_04_safe,completed,full,,0,0,0,
+mythril,B11_04_vul,completed,full,,0,0,0,
+mythril,B11_05_safe,completed,full,,1,1,0,SWC-105 Unprotected Ether Withdrawal
+mythril,B11_05_vul,completed,full,,1,1,0,SWC-105 Unprotected Ether Withdrawal
+mythril,B11_06_safe,completed,full,,0,0,0,
+mythril,B11_06_vul,completed,full,,0,0,0,
+mythril,B11_07_safe,completed,full,,1,0,1,SWC-112 Delegatecall to user-supplied address
+mythril,B11_07_vul,completed,full,,1,0,1,SWC-112 Delegatecall to user-supplied address
+mythril,B11_08_safe,completed,full,,0,0,0,
+mythril,B11_08_vul,completed,full,,0,0,0,
+mythril,B11_09_safe,completed,full,,0,0,0,
+mythril,B11_09_vul,completed,full,,1,1,0,SWC-106 Unprotected Selfdestruct
+mythril,B11_10_safe,completed,full,,0,0,0,
+mythril,B11_10_vul,completed,full,,0,0,0,
+mythril,B11_11_safe,completed,full,,0,0,0,
+mythril,B11_11_vul,completed,full,,0,0,0,
+mythril,B11_12_safe,completed,full,,0,0,0,
+mythril,B11_12_vul,completed,full,,0,0,0,
+mythril,B11_13_safe,completed,full,,1,0,0,SWC-105 Unprotected Ether Withdrawal
+mythril,B11_13_vul,completed,full,,1,0,0,SWC-105 Unprotected Ether Withdrawal
+mythril,B11_14_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B11_14_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B12_01_safe,completed,full,,0,0,0,
+mythril,B12_01_vul,completed,full,,0,0,0,
+mythril,B12_02_safe,completed,full,,0,0,0,
+mythril,B12_02_vul,completed,full,,0,0,0,
+mythril,B12_03_safe,completed,full,,0,0,0,
+mythril,B12_03_vul,completed,full,,0,0,0,
+mythril,B12_04_safe,completed,full,,0,0,0,
+mythril,B12_04_vul,completed,full,,0,0,0,
+mythril,B12_05_safe,completed,full,,0,0,0,
+mythril,B12_05_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B12_06_safe,completed,full,,0,0,0,
+mythril,B12_06_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B12_07_safe,completed,full,,0,0,0,
+mythril,B12_07_vul,completed,full,,0,0,0,
+mythril,B12_08_safe,completed,full,,0,0,0,
+mythril,B12_08_vul,completed,full,,0,0,0,
+mythril,B21_01_safe,completed,full,,0,0,0,
+mythril,B21_01_vul,completed,full,,1,1,0,SWC-115 Dependence on tx.origin
+mythril,B21_02_safe,completed,full,,0,0,0,
+mythril,B21_02_vul,completed,full,,1,1,0,SWC-115 Dependence on tx.origin
+mythril,B21_03_safe,completed,full,,0,0,0,
+mythril,B21_03_vul,completed,full,,0,0,0,
+mythril,B21_04_safe,completed,full,,1,0,0,SWC-105 Unprotected Ether Withdrawal
+mythril,B21_04_vul,completed,full,,1,1,0,SWC-105 Unprotected Ether Withdrawal;SWC-115 Dependence on tx.origin
+mythril,B22_01_safe,completed,full,,0,0,0,
+mythril,B22_01_vul,completed,full,,0,0,0,
+mythril,B22_02_safe,completed,full,,0,0,0,
+mythril,B22_02_vul,completed,full,,0,0,0,
+mythril,B22_03_safe,completed,full,,0,0,0,
+mythril,B22_03_vul,completed,full,,0,0,0,
+mythril,B31_01_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B31_01_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B31_02_safe,completed,full,,1,0,0,SWC-105 Unprotected Ether Withdrawal
+mythril,B31_02_vul,completed,full,,1,0,0,SWC-105 Unprotected Ether Withdrawal
+mythril,B31_03_safe,completed,full,,0,0,0,
+mythril,B31_03_vul,completed,full,,0,0,0,
+mythril,B32_01_safe,completed,full,,0,0,0,
+mythril,B32_01_vul,completed,full,,0,0,0,
+mythril,B32_02_safe,completed,full,,0,0,0,
+mythril,B32_02_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B32_03_safe,completed,full,,1,0,1,SWC-112 Delegatecall to user-supplied address
+mythril,B32_03_vul,completed,full,,1,0,1,SWC-112 Delegatecall to user-supplied address
+mythril,B32_04_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B32_04_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B41_01_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B41_01_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B41_02_safe,completed,full,,0,0,0,
+mythril,B41_02_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B41_03_safe,completed,full,,0,0,0,
+mythril,B41_03_vul,completed,full,,0,0,0,
+mythril,B42_01_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B42_01_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B42_02_safe,completed,full,,0,0,0,
+mythril,B42_02_vul,completed,full,,0,0,0,
+mythril,B42_03_safe,completed,full,,0,0,0,
+mythril,B42_03_vul,completed,full,,0,0,0,
+mythril,B42_04_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B42_04_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B43_01_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B43_01_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B43_02_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B43_02_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B44_01_safe,completed,full,,0,0,0,
+mythril,B44_01_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B44_02_safe,completed,full,,0,0,0,
+mythril,B44_02_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B44_03_safe,completed,full,,0,0,0,
+mythril,B44_03_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B5_01_safe,completed,full,,0,0,0,
+mythril,B5_01_vul,completed,full,,0,0,0,
+mythril,B5_02_safe,completed,full,,0,0,0,
+mythril,B5_02_vul,completed,full,,0,0,0,
+mythril,B5_03_safe,completed,full,,0,0,0,
+mythril,B5_03_vul,completed,full,,0,0,0,
+mythril,B5_04_safe,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B5_04_vul,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,B5_05_safe,completed,full,,0,0,0,
+mythril,B5_05_vul,completed,full,,0,0,0,
+mythril,B61_01_safe,completed,full,,1,0,1,SWC-112 Delegatecall to user-supplied address
+mythril,B61_01_vul,completed,full,,1,0,1,SWC-112 Delegatecall to user-supplied address
+mythril,B61_02_safe,completed,full,,0,0,0,
+mythril,B61_02_vul,completed,full,,0,0,0,
+mythril,B62_01_safe,completed,full,,0,0,0,
+mythril,B62_01_vul,completed,full,,1,1,0,SWC-112 Delegatecall to user-supplied address
+mythril,B62_02_safe,completed,full,,0,0,0,
+mythril,B62_02_vul,completed,full,,1,1,0,SWC-112 Delegatecall to user-supplied address
+mythril,B63_01_safe,completed,full,,0,0,0,
+mythril,B63_01_vul,completed,full,,0,0,0,
+mythril,B63_02_safe,completed,full,,0,0,0,
+mythril,B63_02_vul,completed,full,,0,0,0,
+mythril,B7_01_safe,completed,full,,0,0,0,
+mythril,B7_01_vul,completed,full,,0,0,0,
+mythril,B7_02_safe,completed,full,,0,0,0,
+mythril,B7_02_vul,completed,full,,0,0,0,
+mythril,B7_03_safe,completed,full,,0,0,0,
+mythril,B7_03_vul,completed,full,,0,0,0,
+mythril,v1_arbitrary_to,completed,full,,1,1,0,SWC-112 Delegatecall to user-supplied address
+mythril,v1_dos_gas,completed,full,,0,0,0,
+mythril,v1_forward_msg_data,completed,full,,1,0,1,SWC-112 Delegatecall to user-supplied address
+mythril,v1_function_visibility,completed,full,,0,0,0,
+mythril,v1_incorrect_guard,completed,full,,0,0,0,
+mythril,v1_missing_guard,completed,full,,0,0,0,
+mythril,v1_missing_revert,completed,full,,0,0,0,
+mythril,v1_re_inherit,completed,full,,0,0,0,
+mythril,v1_re_initialized,completed,full,,0,0,0,
+mythril,v1_replay,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,v1_tx_as_sender,completed,full,,0,0,0,
+mythril,v1_tx_authorization,completed,full,,1,1,0,SWC-115 Dependence on tx.origin
+mythril,v1_uninitialized,completed,full,,0,0,0,
+mythril,v1_variable_visibility,completed,full,,1,0,1,SWC-105 Unprotected Ether Withdrawal
+mythril,v1_wrong_constructor,completed,full,,0,0,0,
+achecker,B11_01_safe,completed,full,,0,0,0,
+achecker,B11_01_vul,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B11_02_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B11_02_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B11_03_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B11_03_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B11_04_safe,completed,full,,0,0,0,
+achecker,B11_04_vul,completed,full,,0,0,0,
+achecker,B11_05_safe,completed,full,,0,0,0,
+achecker,B11_05_vul,completed,full,,0,0,0,
+achecker,B11_06_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B11_06_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B11_07_safe,completed,full,,0,0,0,
+achecker,B11_07_vul,completed,full,,1,1,0,missing-ac-check
+achecker,B11_08_safe,completed,full,,0,0,0,
+achecker,B11_08_vul,completed,full,,0,0,0,
+achecker,B11_09_safe,completed,full,,0,0,0,
+achecker,B11_09_vul,completed,full,,1,1,0,missing-ac-check
+achecker,B11_10_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B11_10_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B11_11_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B11_11_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B11_12_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B11_12_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B11_13_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B11_13_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B11_14_safe,failed,,OverflowError: cannot fit 'int' into an index-sized integer,0,0,0,
+achecker,B11_14_vul,failed,,OverflowError: cannot fit 'int' into an index-sized integer,0,0,0,
+achecker,B12_01_safe,completed,full,,0,0,0,
+achecker,B12_01_vul,completed,full,,0,0,0,
+achecker,B12_02_safe,completed,full,,0,0,0,
+achecker,B12_02_vul,completed,full,,0,0,0,
+achecker,B12_03_safe,completed,full,,0,0,0,
+achecker,B12_03_vul,completed,full,,0,0,0,
+achecker,B12_04_safe,completed,full,,0,0,0,
+achecker,B12_04_vul,completed,full,,0,0,0,
+achecker,B12_05_safe,completed,full,,0,0,0,
+achecker,B12_05_vul,completed,full,,0,0,0,
+achecker,B12_06_safe,completed,full,,0,0,0,
+achecker,B12_06_vul,completed,full,,0,0,0,
+achecker,B12_07_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B12_07_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B12_08_safe,completed,full,,0,0,0,
+achecker,B12_08_vul,completed,full,,0,0,0,
+achecker,B21_01_safe,completed,full,,0,0,0,
+achecker,B21_01_vul,completed,full,,0,0,0,
+achecker,B21_02_safe,completed,full,,0,0,0,
+achecker,B21_02_vul,completed,full,,0,0,0,
+achecker,B21_03_safe,completed,full,,0,0,0,
+achecker,B21_03_vul,completed,full,,0,0,0,
+achecker,B21_04_safe,completed,full,,0,0,0,
+achecker,B21_04_vul,completed,full,,0,0,0,
+achecker,B22_01_safe,completed,full,,0,0,0,
+achecker,B22_01_vul,completed,full,,0,0,0,
+achecker,B22_02_safe,completed,full,,0,0,0,
+achecker,B22_02_vul,completed,full,,0,0,0,
+achecker,B22_03_safe,completed,full,,0,0,0,
+achecker,B22_03_vul,completed,full,,0,0,0,
+achecker,B31_01_safe,completed,full,,0,0,0,
+achecker,B31_01_vul,completed,full,,1,0,1,violated-ac-check;violated-ac-item-change
+achecker,B31_02_safe,completed,full,,0,0,0,
+achecker,B31_02_vul,completed,full,,0,0,0,
+achecker,B31_03_safe,completed,full,,0,0,0,
+achecker,B31_03_vul,completed,full,,0,0,0,
+achecker,B32_01_safe,completed,full,,0,0,0,
+achecker,B32_01_vul,completed,full,,0,0,0,
+achecker,B32_02_safe,completed,full,,0,0,0,
+achecker,B32_02_vul,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B32_03_safe,completed,full,,0,0,0,
+achecker,B32_03_vul,completed,full,,1,0,0,missing-ac-check
+achecker,B32_04_safe,completed,full,,0,0,0,
+achecker,B32_04_vul,completed,full,,0,0,0,
+achecker,B41_01_safe,completed,full,,0,0,0,
+achecker,B41_01_vul,completed,full,,1,1,0,violated-ac-check;violated-ac-item-change
+achecker,B41_02_safe,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B41_02_vul,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B41_03_safe,completed,full,,0,0,0,
+achecker,B41_03_vul,completed,full,,1,1,0,violated-ac-check;violated-ac-item-change
+achecker,B42_01_safe,completed,full,,1,1,0,violated-ac-check;violated-ac-item-change
+achecker,B42_01_vul,completed,full,,1,1,0,violated-ac-check;violated-ac-item-change
+achecker,B42_02_safe,completed,full,,0,0,0,
+achecker,B42_02_vul,completed,full,,0,0,0,
+achecker,B42_03_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B42_03_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B42_04_safe,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B42_04_vul,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B43_01_safe,completed,full,,1,0,1,violated-ac-check;violated-ac-item-change
+achecker,B43_01_vul,completed,full,,1,0,1,violated-ac-check;violated-ac-item-change
+achecker,B43_02_safe,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B43_02_vul,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B44_01_safe,completed,full,,0,0,0,
+achecker,B44_01_vul,completed,full,,1,0,1,violated-ac-check;violated-ac-item-change
+achecker,B44_02_safe,completed,full,,0,0,0,
+achecker,B44_02_vul,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B44_03_safe,completed,full,,0,0,0,
+achecker,B44_03_vul,completed,full,,1,1,1,violated-ac-check;violated-ac-item-change
+achecker,B5_01_safe,completed,full,,0,0,0,
+achecker,B5_01_vul,completed,full,,0,0,0,
+achecker,B5_02_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B5_02_vul,timeout,,time budget exceeded,0,0,0,
+achecker,B5_03_safe,completed,full,,0,0,0,
+achecker,B5_03_vul,completed,full,,0,0,0,
+achecker,B5_04_safe,completed,full,,0,0,0,
+achecker,B5_04_vul,completed,full,,0,0,0,
+achecker,B5_05_safe,completed,full,,0,0,0,
+achecker,B5_05_vul,completed,full,,0,0,0,
+achecker,B61_01_safe,completed,full,,0,0,0,
+achecker,B61_01_vul,completed,full,,0,0,0,
+achecker,B61_02_safe,completed,full,,0,0,0,
+achecker,B61_02_vul,completed,full,,0,0,0,
+achecker,B62_01_safe,completed,full,,1,0,0,missing-ac-check
+achecker,B62_01_vul,completed,full,,1,0,0,missing-ac-check
+achecker,B62_02_safe,completed,full,,0,0,0,
+achecker,B62_02_vul,completed,full,,0,0,0,
+achecker,B63_01_safe,completed,full,,0,0,0,
+achecker,B63_01_vul,completed,full,,0,0,0,
+achecker,B63_02_safe,completed,full,,0,0,0,
+achecker,B63_02_vul,completed,full,,0,0,0,
+achecker,B7_01_safe,completed,full,,0,0,0,
+achecker,B7_01_vul,completed,full,,0,0,0,
+achecker,B7_02_safe,completed,full,,0,0,0,
+achecker,B7_02_vul,completed,full,,0,0,0,
+achecker,B7_03_safe,timeout,,time budget exceeded,0,0,0,
+achecker,B7_03_vul,timeout,,time budget exceeded,0,0,0,
+achecker,v1_arbitrary_to,completed,full,,1,1,0,missing-ac-check
+achecker,v1_dos_gas,timeout,,time budget exceeded,0,0,0,
+achecker,v1_forward_msg_data,completed,full,,0,0,0,
+achecker,v1_function_visibility,completed,full,,0,0,0,
+achecker,v1_incorrect_guard,completed,full,,0,0,0,
+achecker,v1_missing_guard,completed,full,,0,0,0,
+achecker,v1_missing_revert,completed,full,,0,0,0,
+achecker,v1_re_inherit,completed,full,,0,0,0,
+achecker,v1_re_initialized,completed,full,,0,0,0,
+achecker,v1_replay,completed,full,,0,0,0,
+achecker,v1_tx_as_sender,completed,full,,0,0,0,
+achecker,v1_tx_authorization,completed,full,,0,0,0,
+achecker,v1_uninitialized,completed,full,,0,0,0,
+achecker,v1_variable_visibility,completed,full,,0,0,0,
+achecker,v1_wrong_constructor,completed,full,,0,0,0,
+aderyn,B11_01_safe,completed,full,,0,0,0,
+aderyn,B11_01_vul,completed,full,,0,0,0,
+aderyn,B11_02_safe,completed,full,,0,0,0,
+aderyn,B11_02_vul,completed,full,,0,0,0,
+aderyn,B11_03_safe,completed,full,,0,0,0,
+aderyn,B11_03_vul,completed,full,,0,0,0,
+aderyn,B11_04_safe,completed,full,,0,0,0,
+aderyn,B11_04_vul,completed,full,,0,0,0,
+aderyn,B11_05_safe,completed,full,,0,0,0,
+aderyn,B11_05_vul,completed,full,,1,1,0,eth-send-unchecked-address
+aderyn,B11_06_safe,completed,full,,0,0,0,
+aderyn,B11_06_vul,completed,full,,0,0,0,
+aderyn,B11_07_safe,completed,full,,0,0,0,
+aderyn,B11_07_vul,completed,full,,0,0,0,
+aderyn,B11_08_safe,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B11_08_vul,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B11_09_safe,completed,full,,0,0,0,
+aderyn,B11_09_vul,completed,full,,0,0,0,
+aderyn,B11_10_safe,completed,full,,0,0,0,
+aderyn,B11_10_vul,completed,full,,0,0,0,
+aderyn,B11_11_safe,completed,full,,0,0,0,
+aderyn,B11_11_vul,completed,full,,1,1,0,arbitrary-transfer-from
+aderyn,B11_12_safe,completed,full,,1,0,1,eth-send-unchecked-address
+aderyn,B11_12_vul,completed,full,,1,0,1,eth-send-unchecked-address
+aderyn,B11_13_safe,completed,full,,0,0,0,
+aderyn,B11_13_vul,completed,full,,0,0,0,
+aderyn,B11_14_safe,completed,full,,1,0,1,eth-send-unchecked-address
+aderyn,B11_14_vul,completed,full,,1,0,1,eth-send-unchecked-address
+aderyn,B12_01_safe,completed,full,,0,0,0,
+aderyn,B12_01_vul,completed,full,,0,0,0,
+aderyn,B12_02_safe,completed,full,,0,0,0,
+aderyn,B12_02_vul,completed,full,,0,0,0,
+aderyn,B12_03_safe,completed,full,,0,0,0,
+aderyn,B12_03_vul,completed,full,,0,0,0,
+aderyn,B12_04_safe,completed,full,,0,0,0,
+aderyn,B12_04_vul,completed,full,,0,0,0,
+aderyn,B12_05_safe,completed,full,,0,0,0,
+aderyn,B12_05_vul,completed,full,,0,0,0,
+aderyn,B12_06_safe,completed,full,,0,0,0,
+aderyn,B12_06_vul,completed,full,,1,0,1,eth-send-unchecked-address
+aderyn,B12_07_safe,completed,full,,0,0,0,
+aderyn,B12_07_vul,completed,full,,0,0,0,
+aderyn,B12_08_safe,completed,full,,0,0,0,
+aderyn,B12_08_vul,completed,full,,0,0,0,
+aderyn,B21_01_safe,completed,full,,0,0,0,
+aderyn,B21_01_vul,completed,full,,1,1,0,tx-origin-used-for-auth
+aderyn,B21_02_safe,completed,full,,0,0,0,
+aderyn,B21_02_vul,completed,full,,1,1,0,tx-origin-used-for-auth
+aderyn,B21_03_safe,completed,full,,0,0,0,
+aderyn,B21_03_vul,completed,full,,1,1,0,tx-origin-used-for-auth
+aderyn,B21_04_safe,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B21_04_vul,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B22_01_safe,completed,full,,0,0,0,
+aderyn,B22_01_vul,completed,full,,1,0,1,tx-origin-used-for-auth
+aderyn,B22_02_safe,completed,full,,0,0,0,
+aderyn,B22_02_vul,completed,full,,0,0,0,
+aderyn,B22_03_safe,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B22_03_vul,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B31_01_safe,completed,full,,0,0,0,
+aderyn,B31_01_vul,completed,full,,0,0,0,
+aderyn,B31_02_safe,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B31_02_vul,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B31_03_safe,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B31_03_vul,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B32_01_safe,completed,full,,0,0,0,
+aderyn,B32_01_vul,completed,full,,0,0,0,
+aderyn,B32_02_safe,completed,full,,0,0,0,
+aderyn,B32_02_vul,completed,full,,0,0,0,
+aderyn,B32_03_safe,completed,full,,0,0,0,
+aderyn,B32_03_vul,completed,full,,0,0,0,
+aderyn,B32_04_safe,completed,full,,0,0,0,
+aderyn,B32_04_vul,completed,full,,0,0,0,
+aderyn,B41_01_safe,completed,full,,0,0,0,
+aderyn,B41_01_vul,completed,full,,0,0,0,
+aderyn,B41_02_safe,completed,full,,0,0,0,
+aderyn,B41_02_vul,completed,full,,0,0,0,
+aderyn,B41_03_safe,completed,full,,0,0,0,
+aderyn,B41_03_vul,completed,full,,0,0,0,
+aderyn,B42_01_safe,completed,full,,0,0,0,
+aderyn,B42_01_vul,completed,full,,1,1,0,unprotected-initializer
+aderyn,B42_02_safe,completed,full,,0,0,0,
+aderyn,B42_02_vul,completed,full,,0,0,0,
+aderyn,B42_03_safe,completed,full,,0,0,0,
+aderyn,B42_03_vul,completed,full,,0,0,0,
+aderyn,B42_04_safe,completed,full,,0,0,0,
+aderyn,B42_04_vul,completed,full,,0,0,0,
+aderyn,B43_01_safe,completed,full,,0,0,0,
+aderyn,B43_01_vul,completed,full,,0,0,0,
+aderyn,B43_02_safe,completed,full,,0,0,0,
+aderyn,B43_02_vul,completed,full,,0,0,0,
+aderyn,B44_01_safe,completed,full,,0,0,0,
+aderyn,B44_01_vul,completed,full,,0,0,0,
+aderyn,B44_02_safe,completed,full,,0,0,0,
+aderyn,B44_02_vul,completed,full,,0,0,0,
+aderyn,B44_03_safe,completed,full,,0,0,0,
+aderyn,B44_03_vul,completed,full,,0,0,0,
+aderyn,B5_01_safe,completed,full,,1,0,0,ecrecover
+aderyn,B5_01_vul,completed,full,,1,0,0,ecrecover
+aderyn,B5_02_safe,completed,full,,1,0,0,ecrecover
+aderyn,B5_02_vul,completed,full,,1,0,0,ecrecover
+aderyn,B5_03_safe,completed,full,,1,0,0,ecrecover
+aderyn,B5_03_vul,completed,full,,1,0,0,ecrecover
+aderyn,B5_04_safe,completed,full,,1,0,0,ecrecover
+aderyn,B5_04_vul,completed,full,,1,0,0,ecrecover
+aderyn,B5_05_safe,completed,full,,0,0,0,
+aderyn,B5_05_vul,completed,full,,1,1,0,ecrecover
+aderyn,B61_01_safe,completed,full,,0,0,0,
+aderyn,B61_01_vul,completed,full,,1,0,1,unprotected-initializer
+aderyn,B61_02_safe,completed,full,,0,0,0,
+aderyn,B61_02_vul,completed,full,,0,0,0,
+aderyn,B62_01_safe,completed,full,,1,1,0,delegate-call-unchecked-address
+aderyn,B62_01_vul,completed,full,,1,1,0,delegate-call-unchecked-address
+aderyn,B62_02_safe,completed,full,,1,1,0,delegate-call-unchecked-address
+aderyn,B62_02_vul,completed,full,,1,1,0,delegate-call-unchecked-address
+aderyn,B63_01_safe,completed,full,,0,0,0,
+aderyn,B63_01_vul,completed,full,,0,0,0,
+aderyn,B63_02_safe,completed,full,,0,0,0,
+aderyn,B63_02_vul,completed,full,,0,0,0,
+aderyn,B7_01_safe,completed,full,,0,0,0,
+aderyn,B7_01_vul,completed,full,,0,0,0,
+aderyn,B7_02_safe,completed,full,,1,0,0,eth-send-unchecked-address
+aderyn,B7_02_vul,completed,full,,0,0,0,
+aderyn,B7_03_safe,completed,full,,0,0,0,
+aderyn,B7_03_vul,completed,full,,0,0,0,
+aderyn,v1_arbitrary_to,completed,full,,1,1,0,delegate-call-unchecked-address
+aderyn,v1_dos_gas,completed,full,,0,0,0,
+aderyn,v1_forward_msg_data,completed,full,,0,0,0,
+aderyn,v1_function_visibility,completed,full,,1,1,0,unprotected-initializer
+aderyn,v1_incorrect_guard,completed,full,,0,0,0,
+aderyn,v1_missing_guard,completed,full,,0,0,0,
+aderyn,v1_missing_revert,completed,full,,0,0,0,
+aderyn,v1_re_inherit,completed,full,,1,1,0,unprotected-initializer
+aderyn,v1_re_initialized,completed,full,,1,1,0,unprotected-initializer
+aderyn,v1_replay,completed,full,,1,0,0,ecrecover
+aderyn,v1_tx_as_sender,completed,full,,0,0,0,
+aderyn,v1_tx_authorization,completed,full,,1,1,0,tx-origin-used-for-auth
+aderyn,v1_uninitialized,completed,full,,0,0,0,
+aderyn,v1_variable_visibility,completed,full,,1,0,1,eth-send-unchecked-address
+aderyn,v1_wrong_constructor,completed,full,,0,0,0,
+wake,B11_01_safe,completed,full,,0,0,0,
+wake,B11_01_vul,completed,full,,0,0,0,
+wake,B11_02_safe,completed,full,,0,0,0,
+wake,B11_02_vul,completed,full,,0,0,0,
+wake,B11_03_safe,completed,full,,0,0,0,
+wake,B11_03_vul,completed,full,,0,0,0,
+wake,B11_04_safe,completed,full,,0,0,0,
+wake,B11_04_vul,completed,full,,0,0,0,
+wake,B11_05_safe,completed,full,,0,0,0,
+wake,B11_05_vul,completed,full,,0,0,0,
+wake,B11_06_safe,completed,full,,0,0,0,
+wake,B11_06_vul,completed,full,,0,0,0,
+wake,B11_07_safe,completed,full,,0,0,0,
+wake,B11_07_vul,completed,full,,0,0,0,
+wake,B11_08_safe,completed,full,,0,0,0,
+wake,B11_08_vul,completed,full,,0,0,0,
+wake,B11_09_safe,completed,full,,0,0,0,
+wake,B11_09_vul,completed,full,,1,1,0,unprotected-selfdestruct
+wake,B11_10_safe,completed,full,,0,0,0,
+wake,B11_10_vul,completed,full,,0,0,0,
+wake,B11_11_safe,completed,full,,0,0,0,
+wake,B11_11_vul,completed,full,,0,0,0,
+wake,B11_12_safe,completed,full,,0,0,0,
+wake,B11_12_vul,completed,full,,0,0,0,
+wake,B11_13_safe,completed,full,,0,0,0,
+wake,B11_13_vul,completed,full,,0,0,0,
+wake,B11_14_safe,completed,full,,0,0,0,
+wake,B11_14_vul,completed,full,,0,0,0,
+wake,B12_01_safe,completed,full,,0,0,0,
+wake,B12_01_vul,completed,full,,0,0,0,
+wake,B12_02_safe,completed,full,,0,0,0,
+wake,B12_02_vul,completed,full,,0,0,0,
+wake,B12_03_safe,completed,full,,0,0,0,
+wake,B12_03_vul,completed,full,,0,0,0,
+wake,B12_04_safe,completed,full,,0,0,0,
+wake,B12_04_vul,completed,full,,0,0,0,
+wake,B12_05_safe,completed,full,,0,0,0,
+wake,B12_05_vul,completed,full,,0,0,0,
+wake,B12_06_safe,completed,full,,0,0,0,
+wake,B12_06_vul,completed,full,,0,0,0,
+wake,B12_07_safe,completed,full,,0,0,0,
+wake,B12_07_vul,completed,full,,0,0,0,
+wake,B12_08_safe,completed,full,,0,0,0,
+wake,B12_08_vul,completed,full,,0,0,0,
+wake,B21_01_safe,completed,full,,0,0,0,
+wake,B21_01_vul,completed,full,,1,1,0,tx-origin
+wake,B21_02_safe,completed,full,,0,0,0,
+wake,B21_02_vul,completed,full,,1,1,0,tx-origin
+wake,B21_03_safe,completed,full,,0,0,0,
+wake,B21_03_vul,completed,full,,1,1,0,tx-origin
+wake,B21_04_safe,completed,full,,0,0,0,
+wake,B21_04_vul,completed,full,,1,1,0,tx-origin
+wake,B22_01_safe,completed,full,,0,0,0,
+wake,B22_01_vul,completed,full,,1,1,0,tx-origin
+wake,B22_02_safe,completed,full,,0,0,0,
+wake,B22_02_vul,completed,full,,1,1,0,tx-origin
+wake,B22_03_safe,completed,full,,0,0,0,
+wake,B22_03_vul,completed,full,,1,1,0,tx-origin
+wake,B31_01_safe,completed,full,,0,0,0,
+wake,B31_01_vul,completed,full,,0,0,0,
+wake,B31_02_safe,completed,full,,0,0,0,
+wake,B31_02_vul,completed,full,,0,0,0,
+wake,B31_03_safe,completed,full,,0,0,0,
+wake,B31_03_vul,completed,full,,0,0,0,
+wake,B32_01_safe,completed,full,,0,0,0,
+wake,B32_01_vul,completed,full,,0,0,0,
+wake,B32_02_safe,completed,full,,0,0,0,
+wake,B32_02_vul,completed,full,,0,0,0,
+wake,B32_03_safe,completed,full,,0,0,0,
+wake,B32_03_vul,completed,full,,1,0,1,unsafe-delegatecall
+wake,B32_04_safe,completed,full,,0,0,0,
+wake,B32_04_vul,completed,full,,0,0,0,
+wake,B41_01_safe,completed,full,,0,0,0,
+wake,B41_01_vul,completed,full,,0,0,0,
+wake,B41_02_safe,completed,full,,0,0,0,
+wake,B41_02_vul,completed,full,,0,0,0,
+wake,B41_03_safe,completed,full,,0,0,0,
+wake,B41_03_vul,completed,full,,0,0,0,
+wake,B42_01_safe,completed,full,,0,0,0,
+wake,B42_01_vul,completed,full,,0,0,0,
+wake,B42_02_safe,completed,full,,0,0,0,
+wake,B42_02_vul,completed,full,,0,0,0,
+wake,B42_03_safe,completed,full,,0,0,0,
+wake,B42_03_vul,completed,full,,0,0,0,
+wake,B42_04_safe,completed,full,,0,0,0,
+wake,B42_04_vul,completed,full,,0,0,0,
+wake,B43_01_safe,completed,full,,0,0,0,
+wake,B43_01_vul,completed,full,,0,0,0,
+wake,B43_02_safe,completed,full,,0,0,0,
+wake,B43_02_vul,completed,full,,0,0,0,
+wake,B44_01_safe,completed,full,,0,0,0,
+wake,B44_01_vul,completed,full,,0,0,0,
+wake,B44_02_safe,completed,full,,0,0,0,
+wake,B44_02_vul,completed,full,,0,0,0,
+wake,B44_03_safe,completed,full,,0,0,0,
+wake,B44_03_vul,completed,full,,0,0,0,
+wake,B5_01_safe,completed,full,,0,0,0,
+wake,B5_01_vul,completed,full,,0,0,0,
+wake,B5_02_safe,completed,full,,0,0,0,
+wake,B5_02_vul,completed,full,,0,0,0,
+wake,B5_03_safe,completed,full,,0,0,0,
+wake,B5_03_vul,completed,full,,0,0,0,
+wake,B5_04_safe,completed,full,,0,0,0,
+wake,B5_04_vul,completed,full,,0,0,0,
+wake,B5_05_safe,completed,full,,0,0,0,
+wake,B5_05_vul,completed,full,,0,0,0,
+wake,B61_01_safe,completed,full,,0,0,0,
+wake,B61_01_vul,completed,full,,0,0,0,
+wake,B61_02_safe,completed,full,,0,0,0,
+wake,B61_02_vul,completed,full,,0,0,0,
+wake,B62_01_safe,completed,full,,1,1,0,unsafe-delegatecall
+wake,B62_01_vul,completed,full,,1,1,0,unsafe-delegatecall
+wake,B62_02_safe,completed,full,,1,1,0,unsafe-delegatecall
+wake,B62_02_vul,completed,full,,1,1,0,unsafe-delegatecall
+wake,B63_01_safe,completed,full,,0,0,0,
+wake,B63_01_vul,completed,full,,0,0,0,
+wake,B63_02_safe,completed,full,,0,0,0,
+wake,B63_02_vul,completed,full,,0,0,0,
+wake,B7_01_safe,completed,full,,0,0,0,
+wake,B7_01_vul,completed,full,,0,0,0,
+wake,B7_02_safe,completed,full,,0,0,0,
+wake,B7_02_vul,completed,full,,0,0,0,
+wake,B7_03_safe,completed,full,,0,0,0,
+wake,B7_03_vul,completed,full,,0,0,0,
+wake,v1_arbitrary_to,completed,full,,1,1,0,unsafe-delegatecall
+wake,v1_dos_gas,completed,full,,0,0,0,
+wake,v1_forward_msg_data,completed,full,,0,0,0,
+wake,v1_function_visibility,completed,full,,0,0,0,
+wake,v1_incorrect_guard,completed,full,,0,0,0,
+wake,v1_missing_guard,completed,full,,0,0,0,
+wake,v1_missing_revert,completed,full,,0,0,0,
+wake,v1_re_inherit,completed,full,,0,0,0,
+wake,v1_re_initialized,completed,full,,0,0,0,
+wake,v1_replay,completed,full,,0,0,0,
+wake,v1_tx_as_sender,completed,full,,1,1,0,tx-origin
+wake,v1_tx_authorization,completed,full,,1,1,0,tx-origin
+wake,v1_uninitialized,completed,full,,0,0,0,
+wake,v1_variable_visibility,completed,full,,0,0,0,
+wake,v1_wrong_constructor,completed,full,,0,0,0,
+somo,B11_01_safe,completed,full,,0,0,0,
+somo,B11_01_vul,completed,full,,0,0,0,
+somo,B11_02_safe,completed,full,,0,0,0,
+somo,B11_02_vul,completed,full,,0,0,0,
+somo,B11_03_safe,completed,full,,0,0,0,
+somo,B11_03_vul,completed,full,,0,0,0,
+somo,B11_04_safe,completed,full,,0,0,0,
+somo,B11_04_vul,completed,full,,0,0,0,
+somo,B11_05_safe,completed,full,,0,0,0,
+somo,B11_05_vul,completed,full,,0,0,0,
+somo,B11_06_safe,completed,full,,0,0,0,
+somo,B11_06_vul,completed,full,,0,0,0,
+somo,B11_07_safe,completed,full,,0,0,0,
+somo,B11_07_vul,completed,full,,0,0,0,
+somo,B11_08_safe,completed,full,,0,0,0,
+somo,B11_08_vul,completed,full,,0,0,0,
+somo,B11_09_safe,completed,full,,0,0,0,
+somo,B11_09_vul,completed,full,,0,0,0,
+somo,B11_10_safe,completed,full,,0,0,0,
+somo,B11_10_vul,completed,full,,0,0,0,
+somo,B11_11_safe,completed,full,,0,0,0,
+somo,B11_11_vul,completed,full,,0,0,0,
+somo,B11_12_safe,completed,full,,0,0,0,
+somo,B11_12_vul,completed,full,,0,0,0,
+somo,B11_13_safe,completed,full,,0,0,0,
+somo,B11_13_vul,completed,full,,0,0,0,
+somo,B11_14_safe,completed,full,,0,0,0,
+somo,B11_14_vul,completed,full,,0,0,0,
+somo,B12_01_safe,completed,full,,0,0,0,
+somo,B12_01_vul,completed,full,,0,0,0,
+somo,B12_02_safe,completed,full,,0,0,0,
+somo,B12_02_vul,completed,full,,0,0,0,
+somo,B12_03_safe,completed,full,,0,0,0,
+somo,B12_03_vul,completed,full,,0,0,0,
+somo,B12_04_safe,completed,full,,0,0,0,
+somo,B12_04_vul,completed,full,,0,0,0,
+somo,B12_05_safe,completed,full,,0,0,0,
+somo,B12_05_vul,completed,full,,0,0,0,
+somo,B12_06_safe,completed,full,,0,0,0,
+somo,B12_06_vul,completed,full,,0,0,0,
+somo,B12_07_safe,completed,full,,0,0,0,
+somo,B12_07_vul,completed,full,,0,0,0,
+somo,B12_08_safe,completed,full,,0,0,0,
+somo,B12_08_vul,completed,full,,0,0,0,
+somo,B21_01_safe,completed,full,,0,0,0,
+somo,B21_01_vul,completed,full,,0,0,0,
+somo,B21_02_safe,completed,full,,0,0,0,
+somo,B21_02_vul,completed,full,,0,0,0,
+somo,B21_03_safe,completed,full,,0,0,0,
+somo,B21_03_vul,completed,full,,0,0,0,
+somo,B21_04_safe,completed,full,,0,0,0,
+somo,B21_04_vul,completed,full,,0,0,0,
+somo,B22_01_safe,completed,full,,0,0,0,
+somo,B22_01_vul,completed,full,,0,0,0,
+somo,B22_02_safe,completed,full,,0,0,0,
+somo,B22_02_vul,completed,full,,0,0,0,
+somo,B22_03_safe,completed,full,,0,0,0,
+somo,B22_03_vul,completed,full,,0,0,0,
+somo,B31_01_safe,completed,full,,0,0,0,
+somo,B31_01_vul,completed,full,,0,0,0,
+somo,B31_02_safe,completed,full,,0,0,0,
+somo,B31_02_vul,completed,full,,0,0,0,
+somo,B31_03_safe,completed,full,,0,0,0,
+somo,B31_03_vul,completed,full,,0,0,0,
+somo,B32_01_safe,completed,full,,0,0,0,
+somo,B32_01_vul,completed,full,,0,0,0,
+somo,B32_02_safe,completed,full,,0,0,0,
+somo,B32_02_vul,completed,full,,0,0,0,
+somo,B32_03_safe,completed,full,,0,0,0,
+somo,B32_03_vul,completed,full,,0,0,0,
+somo,B32_04_safe,completed,full,,0,0,0,
+somo,B32_04_vul,completed,full,,0,0,0,
+somo,B41_01_safe,completed,full,,0,0,0,
+somo,B41_01_vul,completed,full,,0,0,0,
+somo,B41_02_safe,completed,full,,0,0,0,
+somo,B41_02_vul,completed,full,,0,0,0,
+somo,B41_03_safe,completed,full,,0,0,0,
+somo,B41_03_vul,completed,full,,0,0,0,
+somo,B42_01_safe,completed,full,,0,0,0,
+somo,B42_01_vul,completed,full,,0,0,0,
+somo,B42_02_safe,completed,full,,0,0,0,
+somo,B42_02_vul,completed,full,,0,0,0,
+somo,B42_03_safe,completed,full,,0,0,0,
+somo,B42_03_vul,completed,full,,0,0,0,
+somo,B42_04_safe,completed,full,,0,0,0,
+somo,B42_04_vul,completed,full,,0,0,0,
+somo,B43_01_safe,completed,full,,0,0,0,
+somo,B43_01_vul,completed,full,,1,1,0,bypassable-modifier
+somo,B43_02_safe,completed,full,,0,0,0,
+somo,B43_02_vul,completed,full,,0,0,0,
+somo,B44_01_safe,completed,full,,0,0,0,
+somo,B44_01_vul,completed,full,,0,0,0,
+somo,B44_02_safe,completed,full,,0,0,0,
+somo,B44_02_vul,completed,full,,0,0,0,
+somo,B44_03_safe,completed,full,,0,0,0,
+somo,B44_03_vul,completed,full,,0,0,0,
+somo,B5_01_safe,completed,full,,0,0,0,
+somo,B5_01_vul,completed,full,,0,0,0,
+somo,B5_02_safe,completed,full,,0,0,0,
+somo,B5_02_vul,completed,full,,0,0,0,
+somo,B5_03_safe,completed,full,,0,0,0,
+somo,B5_03_vul,completed,full,,0,0,0,
+somo,B5_04_safe,completed,full,,0,0,0,
+somo,B5_04_vul,completed,full,,0,0,0,
+somo,B5_05_safe,completed,full,,0,0,0,
+somo,B5_05_vul,completed,full,,0,0,0,
+somo,B61_01_safe,completed,full,,0,0,0,
+somo,B61_01_vul,completed,full,,0,0,0,
+somo,B61_02_safe,completed,full,,0,0,0,
+somo,B61_02_vul,completed,full,,0,0,0,
+somo,B62_01_safe,completed,full,,0,0,0,
+somo,B62_01_vul,completed,full,,0,0,0,
+somo,B62_02_safe,completed,full,,0,0,0,
+somo,B62_02_vul,completed,full,,0,0,0,
+somo,B63_01_safe,completed,full,,0,0,0,
+somo,B63_01_vul,completed,full,,0,0,0,
+somo,B63_02_safe,completed,full,,0,0,0,
+somo,B63_02_vul,completed,full,,0,0,0,
+somo,B7_01_safe,completed,full,,0,0,0,
+somo,B7_01_vul,completed,full,,0,0,0,
+somo,B7_02_safe,completed,full,,0,0,0,
+somo,B7_02_vul,completed,full,,0,0,0,
+somo,B7_03_safe,completed,full,,0,0,0,
+somo,B7_03_vul,completed,full,,0,0,0,
+somo,v1_arbitrary_to,completed,full,,0,0,0,
+somo,v1_dos_gas,completed,full,,0,0,0,
+somo,v1_forward_msg_data,completed,full,,0,0,0,
+somo,v1_function_visibility,completed,full,,0,0,0,
+somo,v1_incorrect_guard,completed,full,,0,0,0,
+somo,v1_missing_guard,completed,full,,1,1,0,bypassable-modifier
+somo,v1_missing_revert,completed,full,,0,0,0,
+somo,v1_re_inherit,completed,full,,0,0,0,
+somo,v1_re_initialized,completed,full,,0,0,0,
+somo,v1_replay,completed,full,,0,0,0,
+somo,v1_tx_as_sender,completed,full,,0,0,0,
+somo,v1_tx_authorization,completed,full,,0,0,0,
+somo,v1_uninitialized,completed,full,,0,0,0,
+somo,v1_variable_visibility,completed,full,,0,0,0,
+somo,v1_wrong_constructor,completed,full,,0,0,0,
+ccc,v1_tx_authorization,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,v1_function_visibility,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,v1_forward_msg_data,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,v1_replay,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,v1_tx_as_sender,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,v1_re_inherit,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,v1_missing_revert,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,v1_variable_visibility,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,v1_arbitrary_to,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,v1_uninitialized,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,v1_dos_gas,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,v1_incorrect_guard,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,v1_missing_guard,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,v1_re_initialized,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,v1_wrong_constructor,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B31_01_vul,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B21_04_vul,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,B42_02_vul,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B21_02_vul,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B42_01_safe,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,B11_09_safe,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B11_10_vul,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,B11_01_vul,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B5_01_vul,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,B5_03_vul,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,B11_03_vul,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B5_05_safe,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B12_03_vul,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B63_02_vul,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B32_04_safe,failed,,DOCKER_KILL_OOM,0,0,0,
+ccc,B44_01_safe,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B41_01_vul,timeout,,DOCKER_TIMEOUT,0,0,0,
+ccc,B42_02_safe,timeout,,DOCKER_TIMEOUT,0,0,0,
+mando,v1_tx_authorization,failed,,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - met,0,0,0,
+mando,v1_function_visibility,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_missing_revert,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_variable_visibility,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_arbitrary_to,failed,,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - met,0,0,0,
+mando,v1_forward_msg_data,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_uninitialized,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_replay,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_tx_as_sender,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_dos_gas,failed,,exception (ValueError: Failed to generate CFG for /sb/Example.sol),0,0,0,
+mando,v1_incorrect_guard,failed,,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - met,0,0,0,
+mando,v1_missing_guard,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_re_initialized,completed,full,,1,0,0,access_control;denial_of_service
+mando,v1_wrong_constructor,failed,,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - met,0,0,0,
+mando,v1_re_inherit,completed,full,,1,0,0,access_control;denial_of_service
+mando,B31_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_04_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B42_04_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B21_04_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_12_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/RewardsDistributor.sol),0,0,0,
+mando,B12_08_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B31_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_08_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B21_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B43_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B42_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B21_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B42_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B21_03_vul,failed,,exception (ValueError: Failed to generate CFG for /sb/Coupon.sol),0,0,0,
+mando,B42_03_vul,failed,,exception (ValueError: Failed to generate CFG for /sb/Bridge.sol),0,0,0,
+mando,B11_09_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B42_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B21_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B61_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_01_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/Cheque.sol),0,0,0,
+mando,B11_13_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_03_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_05_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B7_03_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B44_03_safe,completed,full,,1,0,0,access_control;denial_of_service
+mando,B62_02_vul,failed,,exception (ValueError: Failed to generate CFG for /sb/Aggregator.sol),0,0,0,
+mando,B11_13_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_07_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_08_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B22_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_06_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_12_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B7_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B7_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_05_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B62_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_04_vul,failed,,exception (ValueError: Failed to generate CFG for /sb/FeeVault.sol),0,0,0,
+mando,B11_10_vul,failed,,exception (ValueError: Failed to generate CFG for /sb/FlashBorrower.sol),0,0,0,
+mando,B12_04_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B63_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_14_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_11_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_05_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_04_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B7_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B62_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_05_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_14_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B44_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_03_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/StableToken.sol),0,0,0,
+mando,B41_01_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/RewardPool.sol),0,0,0,
+mando,B5_03_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B44_03_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_03_vul,failed,,exception (ValueError: Failed to generate CFG for /sb/StableToken.sol),0,0,0,
+mando,B44_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B44_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B22_03_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B41_03_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B42_04_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B32_03_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B22_03_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B44_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B41_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B22_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B62_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_04_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_06_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/Custody.sol),0,0,0,
+mando,B41_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B32_04_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B7_03_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B22_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_01_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/Treasury.sol),0,0,0,
+mando,B7_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_08_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B63_01_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/SwapRouter.sol),0,0,0,
+mando,B12_07_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_05_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B43_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_09_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B32_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B21_04_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B32_03_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B32_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B22_02_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/Token.sol),0,0,0,
+mando,B43_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B41_03_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B32_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B61_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_10_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_06_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B63_01_vul,failed,,exception (ValueError: Failed to generate CFG for /sb/SwapRouter.sol),0,0,0,
+mando,B42_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_03_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B21_03_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B63_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B31_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B21_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B32_04_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_06_vul,failed,,exception (ValueError: Failed to generate CFG for /sb/Custody.sol),0,0,0,
+mando,B43_02_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_07_vul,failed,,error parsing results: Expecting value: line 1 column 1 (char 0);exception (ValueError: Failed to generate CFG for /sb/M,0,0,0,
+mando,B61_02_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B42_03_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_07_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/UpgradeableProxy.sol),0,0,0,
+mando,B12_01_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B12_05_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B11_11_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/StakingPool.sol),0,0,0,
+mando,B12_04_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B5_03_safe,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B61_01_vul,failed,,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadErr,0,0,0,
+mando,B41_02_safe,failed,,exception (ValueError: Failed to generate CFG for /sb/UserVault.sol),0,0,0,

@@ -1,0 +1,28 @@
+\begin{table*}[t]
+\centering
+\caption{Analysis context and coverage. Constructor-only counts and no-runtime percentages refer to the inventory (the latter includes constructor-only sites). Typed and file columns report runtime pairs with candidate guard evidence on at least one observed chain in the respective analysis mode. Incomplete percentages are independent of evidence class and use the respective runtime or construction pair population.}
+\label{tab:phase-mode}
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l rr rrr rrr@{}}
+\toprule
+& \multicolumn{2}{c}{Site coverage} & \multicolumn{3}{c}{Runtime pairs} & \multicolumn{3}{c}{Construction pairs} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Operation & \shortstack{Constructor\\only} & \shortstack{No runtime\\(\%)} & \shortstack{Typed\\evidence (\%)} & \shortstack{File\\evidence (\%)} & \shortstack{Incomplete\\(\%)} & Pairs & \shortstack{Evidence\\(\%)} & \shortstack{Incomplete\\(\%)} \\
+\midrule
+State write & 727,466 & 28.32 & 64.52 & 54.51 & 5.93 & 815,751 & 4.81 & 77.07 \\
+Call with value & 124 & 31.18 & 64.15 & 70.52 & 22.51 & 234 & 0.85 & 38.03 \\
+transfer/send & 971 & 2.36 & 57.88 & 39.31 & 0.85 & 983 & 0.92 & 60.73 \\
+Role management & 2,968 & 31.86 & 52.03 & 89.73 & 0.25 & 3,309 & 1.60 & 75.61 \\
+selfdestruct & 25 & 6.37 & 83.43 & 91.29 & 1.58 & 26 & 3.85 & 0.00 \\
+Ownership & 22,271 & 34.32 & 76.18 & 98.04 & 0.08 & 22,474 & 0.53 & 9.39 \\
+Mint & 20,714 & 42.90 & 63.95 & 72.34 & 1.72 & 21,592 & 0.68 & 96.46 \\
+Burn & 18 & 33.02 & 57.09 & 51.49 & 1.98 & 30 & 13.33 & 100.00 \\
+Upgrade & 745 & 41.28 & 86.22 & 45.01 & 0.53 & 1,350 & 1.19 & 5.85 \\
+delegatecall & 207 & 81.98 & 20.41 & 8.32 & 0.20 & 449 & 6.24 & 3.56 \\
+Pause & 299 & 7.11 & 93.56 & 91.22 & 1.24 & 336 & 11.01 & 97.62 \\
+Unpause & 0 & 0.46 & 97.61 & 93.91 & 1.27 & 15 & 100.00 & 100.00 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

@@ -1,0 +1,645 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "withdraw",
+            "source_mapping": {
+              "start": 171,
+              "length": 159,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Example",
+                "source_mapping": {
+                  "start": 65,
+                  "length": 267,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "withdraw()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "address(msg.sender).call{value: address(this).balance}()",
+            "source_mapping": {
+              "start": 265,
+              "length": 58,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                14
+              ],
+              "starting_column": 9,
+              "ending_column": 67
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdraw",
+                "source_mapping": {
+                  "start": 171,
+                  "length": 159,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Example",
+                    "source_mapping": {
+                      "start": 65,
+                      "length": 267,
+                      "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "withdraw()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Example.withdraw() (tool_inputs/dlt/v1_tx_authorization/Example.sol#12-15) sends eth to arbitrary user\n\tDangerous calls:\n\t- address(msg.sender).call{value: address(this).balance}() (tool_inputs/dlt/v1_tx_authorization/Example.sol#14)\n",
+        "markdown": "[Example.withdraw()](tool_inputs/dlt/v1_tx_authorization/Example.sol#L12-L15) sends eth to arbitrary user\n\tDangerous calls:\n\t- [address(msg.sender).call{value: address(this).balance}()](tool_inputs/dlt/v1_tx_authorization/Example.sol#L14)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_tx_authorization/Example.sol#L12-L15",
+        "id": "a22c58af26060457680723e9041a2cf6f04c17715fc3b65e0be96f731bc7ceee",
+        "check": "arbitrary-send-eth",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "withdraw",
+            "source_mapping": {
+              "start": 171,
+              "length": 159,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Example",
+                "source_mapping": {
+                  "start": 65,
+                  "length": 267,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "withdraw()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "require(bool)(tx.origin == owner)",
+            "source_mapping": {
+              "start": 208,
+              "length": 27,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 9,
+              "ending_column": 36
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdraw",
+                "source_mapping": {
+                  "start": 171,
+                  "length": 159,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Example",
+                    "source_mapping": {
+                      "start": 65,
+                      "length": 267,
+                      "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "withdraw()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Example.withdraw() (tool_inputs/dlt/v1_tx_authorization/Example.sol#12-15) uses tx.origin for authorization: require(bool)(tx.origin == owner) (tool_inputs/dlt/v1_tx_authorization/Example.sol#13)\n",
+        "markdown": "[Example.withdraw()](tool_inputs/dlt/v1_tx_authorization/Example.sol#L12-L15) uses tx.origin for authorization: [require(bool)(tx.origin == owner)](tool_inputs/dlt/v1_tx_authorization/Example.sol#L13)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_tx_authorization/Example.sol#L12-L15",
+        "id": "bb57ca55d3cac927ff4526e3b6459e07b276f6ea720004f41fa654be1b6d45a5",
+        "check": "tx-origin",
+        "impact": "Medium",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-usage-of-txorigin"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "withdraw",
+            "source_mapping": {
+              "start": 171,
+              "length": 159,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Example",
+                "source_mapping": {
+                  "start": 65,
+                  "length": 267,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "withdraw()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "address(msg.sender).call{value: address(this).balance}()",
+            "source_mapping": {
+              "start": 265,
+              "length": 58,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                14
+              ],
+              "starting_column": 9,
+              "ending_column": 67
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdraw",
+                "source_mapping": {
+                  "start": 171,
+                  "length": 159,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Example",
+                    "source_mapping": {
+                      "start": 65,
+                      "length": 267,
+                      "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "withdraw()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Example.withdraw() (tool_inputs/dlt/v1_tx_authorization/Example.sol#12-15) ignores return value by address(msg.sender).call{value: address(this).balance}() (tool_inputs/dlt/v1_tx_authorization/Example.sol#14)\n",
+        "markdown": "[Example.withdraw()](tool_inputs/dlt/v1_tx_authorization/Example.sol#L12-L15) ignores return value by [address(msg.sender).call{value: address(this).balance}()](tool_inputs/dlt/v1_tx_authorization/Example.sol#L14)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_tx_authorization/Example.sol#L12-L15",
+        "id": "50af27688a426d75aa84225478b371192af5a4b7cd959521d45d9cf162af8bb2",
+        "check": "unchecked-lowlevel",
+        "impact": "Medium",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#unchecked-low-level-calls"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 39,
+              "length": 23,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (tool_inputs/dlt/v1_tx_authorization/Example.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](tool_inputs/dlt/v1_tx_authorization/Example.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_tx_authorization/Example.sol#L2",
+        "id": "b1547108736bb47749eba7ab45c5ff180a2014a8e88ee1433aa1d1b69b3ae2e9",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "withdraw",
+            "source_mapping": {
+              "start": 171,
+              "length": 159,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Example",
+                "source_mapping": {
+                  "start": 65,
+                  "length": 267,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "withdraw()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "address(msg.sender).call{value: address(this).balance}()",
+            "source_mapping": {
+              "start": 265,
+              "length": 58,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                14
+              ],
+              "starting_column": 9,
+              "ending_column": 67
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdraw",
+                "source_mapping": {
+                  "start": 171,
+                  "length": 159,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Example",
+                    "source_mapping": {
+                      "start": 65,
+                      "length": 267,
+                      "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "withdraw()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Low level call in Example.withdraw() (tool_inputs/dlt/v1_tx_authorization/Example.sol#12-15):\n\t- address(msg.sender).call{value: address(this).balance}() (tool_inputs/dlt/v1_tx_authorization/Example.sol#14)\n",
+        "markdown": "Low level call in [Example.withdraw()](tool_inputs/dlt/v1_tx_authorization/Example.sol#L12-L15):\n\t- [address(msg.sender).call{value: address(this).balance}()](tool_inputs/dlt/v1_tx_authorization/Example.sol#L14)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_tx_authorization/Example.sol#L12-L15",
+        "id": "d606a7158a2e5796dbaf3ff1110593352302563acd60df79f84997b0e7d5bd58",
+        "check": "low-level-calls",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "owner",
+            "source_mapping": {
+              "start": 88,
+              "length": 21,
+              "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                6
+              ],
+              "starting_column": 5,
+              "ending_column": 26
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Example",
+                "source_mapping": {
+                  "start": 65,
+                  "length": 267,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_authorization/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            }
+          }
+        ],
+        "description": "Example.owner (tool_inputs/dlt/v1_tx_authorization/Example.sol#6) should be immutable \n",
+        "markdown": "[Example.owner](tool_inputs/dlt/v1_tx_authorization/Example.sol#L6) should be immutable \n",
+        "first_markdown_element": "tool_inputs/dlt/v1_tx_authorization/Example.sol#L6",
+        "id": "f2a2a4619b0357f28eaea7ead8f811eb321b1ab63ac7522ec6276bec01823e67",
+        "check": "immutable-states",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+[23:44:39] Found 1 *.sol files in 0.00 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+WARNING  2026-12-15 23:44:39,816 wake.compiler.compiler: The     compiler.py:804
+         minimum supported version of Solidity is 0.6.2, unable                 
+         to compile the following files:                                        
+           Bank.sol: >=0.4.24 <=0.4.24                                          
+Compiling 0 files using 0 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   0% -:--:--
+           Compiled 0 files using 0 solc runs in 0.00 s         compiler.py:1402
+           Processed compilation results in 0.00 s              compiler.py:1667
+No detections found
+exit 0

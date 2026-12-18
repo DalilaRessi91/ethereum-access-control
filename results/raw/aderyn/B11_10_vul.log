@@ -1,0 +1,35 @@
+
+------------------------
+# Configuration
+------------------------
+Root - /tmp/B11_10_vul
+Source - /tmp/B11_10_vul
+Remappings - []
+EVM version - prague
+------------------------
+# Source Scope
+------------------------
+Include Filepaths Containing - [
+    "FlashBorrower.sol",
+]
+Exclude Filepaths Containing - No specific criteria.
+Auto Excluding Files - [
+    "lib",
+    "test",
+    "script",
+]
+------------------------
+# Compiling Abstract Syntax Trees
+------------------------
+Ingesting 1 compiled files [solc : v0.8.19]
+------------------------
+# Scanning Contracts
+------------------------
+Running 88 detectors
+Detectors run, printing report.
+Report printed to /out/B11_10_vul.json
+
+🐦 Aderyn finds bugs. You write safer code.
+⭐ Star us on GitHub if that sounds fair:
+https://github.com/Cyfrin/aderyn
+exit 0

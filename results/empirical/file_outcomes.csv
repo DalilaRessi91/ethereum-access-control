@@ -1,0 +1,6 @@
+mode,status,files
+file_fallback,compiler_diagnostic,4
+file_fallback,compiler_error,4
+file_fallback,ok,74244
+file_fallback,unresolved_import,331
+typed_unit,ok,107134

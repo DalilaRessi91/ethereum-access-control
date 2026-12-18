@@ -1,0 +1,50 @@
+[
+  {
+    "detector_name": "tx-origin",
+    "impact": "medium",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#phishing-attacks",
+    "detection": {
+      "message": "Unsafe usage of tx.origin",
+      "location": {
+        "path": "/tmp/wake/B21_03_vul/Coupon.sol",
+        "relative_path": "Coupon.sol",
+        "contract": "Coupon",
+        "source_start_line": 10,
+        "source_unit_name": "Coupon.sol",
+        "start_offset": 312,
+        "end_offset": 321,
+        "start_line": 13,
+        "start_col": 24,
+        "end_line": 13,
+        "end_col": 33,
+        "source": "    }\n\n    function mint(address to, uint256 amount) external {\n        require(admins[tx.origin], \"not admin\");\n        balanceOf[to] += amount;\n    }\n}"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "tx-origin",
+    "impact": "warning",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#account-abstraction",
+    "detection": {
+      "message": "Use of tx.origin may interfere with ERC-4337 account abstraction",
+      "location": {
+        "path": "/tmp/wake/B21_03_vul/Coupon.sol",
+        "relative_path": "Coupon.sol",
+        "contract": "Coupon",
+        "source_start_line": 10,
+        "source_unit_name": "Coupon.sol",
+        "start_offset": 312,
+        "end_offset": 321,
+        "start_line": 13,
+        "start_col": 24,
+        "end_line": 13,
+        "end_col": 33,
+        "source": "    }\n\n    function mint(address to, uint256 amount) external {\n        require(admins[tx.origin], \"not admin\");\n        balanceOf[to] += amount;\n    }\n}"
+      }
+    },
+    "suppressed": false
+  }
+]

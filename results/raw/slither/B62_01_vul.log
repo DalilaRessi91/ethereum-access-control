@@ -1,0 +1,36 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B62_01_vul/ModularWallet.sol' running (wd: /artifact)
+
+Detector: controlled-delegatecall
+ModularWallet.runModule(address,bytes) (tool_inputs/v2/B62_01_vul/ModularWallet.sol#19-22) uses delegatecall to a input-controlled function id
+	- (ok,None) = module.delegatecall(data) (tool_inputs/v2/B62_01_vul/ModularWallet.sol#20)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#controlled-delegatecall
+
+Detector: missing-zero-check
+ModularWallet.runModule(address,bytes).module (tool_inputs/v2/B62_01_vul/ModularWallet.sol#19) lacks a zero-check on :
+		- (ok,None) = module.delegatecall(data) (tool_inputs/v2/B62_01_vul/ModularWallet.sol#20)
+ModularWallet.withdraw(address,uint256).to (tool_inputs/v2/B62_01_vul/ModularWallet.sol#24) lacks a zero-check on :
+		- to.transfer(amount) (tool_inputs/v2/B62_01_vul/ModularWallet.sol#26)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B62_01_vul/ModularWallet.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: low-level-calls
+Low level call in ModularWallet.runModule(address,bytes) (tool_inputs/v2/B62_01_vul/ModularWallet.sol#19-22):
+	- (ok,None) = module.delegatecall(data) (tool_inputs/v2/B62_01_vul/ModularWallet.sol#20)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+
+Detector: immutable-states
+ModularWallet.owner (tool_inputs/v2/B62_01_vul/ModularWallet.sol#5) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/pairs/B62_01_vul/ModularWallet.sol analyzed (1 contracts with 102 detectors), 6 result(s) found
+exit 255

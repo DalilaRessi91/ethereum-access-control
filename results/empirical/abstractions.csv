@@ -1,0 +1,8 @@
+evidence,occurrences,files
+access-package import path,19540,18799
+matching direct base name,82650,78826
+named AC modifier,788740,88218
+named AC call,243447,67622
+import and base name,,15184
+"matching direct base name, file_fallback inputs",74244,58392
+"matching direct base name, typed_unit inputs",107134,20434

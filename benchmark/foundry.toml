@@ -1,0 +1,25 @@
+# Paired benchmark (62 vulnerable/safe pairs). Run: forge test
+[profile.default]
+src = "src/pairs"
+test = "test/pairs"
+libs = ["lib"]
+out = "out/pairs"
+cache_path = "cache/pairs"
+evm_version = "paris"
+auto_detect_solc = true
+optimizer = false
+remappings = ["@openzeppelin/=lib/openzeppelin-contracts/", "forge-std/=lib/forge-std/src/"]
+gas_limit = 9223372036854775807
+block_gas_limit = 9223372036854775807
+
+# Original DLT examples (15). Run: FOUNDRY_PROFILE=dlt forge test
+[profile.dlt]
+src = "src/dlt"
+test = "test/dlt"
+out = "out/dlt"
+cache_path = "cache/dlt"
+gas_limit = 30000000
+block_gas_limit = 30000000
+
+[lint]
+lint_on_build = false

@@ -1,0 +1,26 @@
+{
+ "candidate_pairs": 62,
+ "included_pairs": 60,
+ "leaves_covered_by_included_pairs": 15,
+ "tests_on_candidate_pairs": 248,
+ "tests_on_included_pairs": 240,
+ "legacy_pairs_solc_0_4_24": 4,
+ "pairs_fixed_in_one_or_two_lines": 47,
+ "execution_on_included_pairs": {
+  "smartcheck": {"complete": 18, "partial": 42},
+  "achecker": {"complete": 48, "failed": 12},
+  "slither": {"complete": 60}, "mythril": {"complete": 60}, "aderyn": {"complete": 60},
+  "semgrep": {"complete": 60}, "solhint": {"complete": 60}, "wake": {"complete": 60}, "somo": {"complete": 60}
+ },
+ "distinguished_by_at_least_one_tool": {"E": 24, "E+P": 31},
+ "b11_distinguished": {"pairs": 14, "E": 5},
+ "per_tool_totals_E_EP_n": {
+  "slither": {"E": 4, "n": 60}, "mythril": {"E": 6, "n": 60}, "aderyn": {"E": 7, "n": 60},
+  "semgrep": {"E": 0, "n": 60}, "solhint": {"E": 8, "n": 60}, "smartcheck": {"E": 6, "n": 18},
+  "wake": {"E": 8, "n": 60}, "somo": {"E": 1, "n": 60}, "achecker": {"E": 8, "n": 48}
+ },
+ "dlt_examples": {
+  "mando": {"completed": 10, "dlt_criterion": 10},
+  "solhint": {"dlt_criterion": 7, "exact": 2}
+ }
+}

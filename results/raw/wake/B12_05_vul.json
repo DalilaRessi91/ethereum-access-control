@@ -1,0 +1,26 @@
+[
+  {
+    "detector_name": "unchecked-return-value",
+    "impact": "warning",
+    "confidence": "high",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/unchecked-return-value",
+    "detection": {
+      "message": "Unchecked return value",
+      "location": {
+        "path": "/tmp/wake/B12_05_vul/Payroll.sol",
+        "relative_path": "Payroll.sol",
+        "contract": "Payroll",
+        "source_start_line": 15,
+        "source_unit_name": "Payroll.sol",
+        "start_offset": 383,
+        "end_offset": 403,
+        "start_line": 18,
+        "start_col": 9,
+        "end_line": 18,
+        "end_col": 29,
+        "source": "    }\n\n    function pay(address payable to, uint256 amount) external {\n        _isAdmin(msg.sender);\n        (bool ok, ) = to.call{value: amount}(\"\");\n        require(ok);\n    }"
+      }
+    },
+    "suppressed": false
+  }
+]

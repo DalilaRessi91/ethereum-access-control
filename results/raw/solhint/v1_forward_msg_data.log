@@ -1,0 +1,11 @@
+TypeError: Cannot read properties of null (reading 'accept')
+    at ASTBuilder.visit (/opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:3236:19)
+    at ASTBuilder.visitContractPart (/opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:38463:17)
+    at ContractPartContext.accept (/opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:35068:22)
+    at ASTBuilder.visit (/opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:3236:19)
+    at /opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:38477:58
+    at Array.map (<anonymous>)
+    at ASTBuilder.visitContractDefinition (/opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:38477:41)
+    at ContractDefinitionContext.accept (/opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:34951:22)
+    at ASTBuilder.visit (/opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:3236:19)
+    at /opt/tools/env/node/node_modules/@solidity-parser/parser/dist/index.cjs.js:38456:59

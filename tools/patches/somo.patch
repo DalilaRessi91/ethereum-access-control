@@ -1,0 +1,17 @@
+diff --git a/somo/solmoctor/utils/solc_switcher.py b/somo/solmoctor/utils/solc_switcher.py
+index 72c07c1..1664c68 100644
+--- a/somo/solmoctor/utils/solc_switcher.py
++++ b/somo/solmoctor/utils/solc_switcher.py
+@@ -10,6 +10,12 @@ class SolcSwitcher:
+ 
+     @staticmethod
+     def switch_solc(version):
++        # Patch: the solc list download returns HTTP 403, and switching the global
++        # version would alter the environment. Use installed compilers and select
++        # the version per process.
++        import os
++        os.environ["SOLC_VERSION"] = version
++        return
+         # some old versions of solc, e.g., 0.3.2 are not available.
+         if version not in get_available_versions().keys():
+             raise UnavailableSolcVersion(f"Solc version: `{version}` unavailable.")

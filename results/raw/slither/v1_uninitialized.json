@@ -1,0 +1,265 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "a",
+            "source_mapping": {
+              "start": 281,
+              "length": 9,
+              "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                14
+              ],
+              "starting_column": 23,
+              "ending_column": 32
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "setOwner",
+                "source_mapping": {
+                  "start": 263,
+                  "length": 169,
+                  "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Example",
+                    "source_mapping": {
+                      "start": 65,
+                      "length": 369,
+                      "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+                      "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "setOwner(address)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "owner = a",
+            "source_mapping": {
+              "start": 416,
+              "length": 9,
+              "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                16
+              ],
+              "starting_column": 9,
+              "ending_column": 18
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "setOwner",
+                "source_mapping": {
+                  "start": 263,
+                  "length": 169,
+                  "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Example",
+                    "source_mapping": {
+                      "start": 65,
+                      "length": 369,
+                      "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+                      "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "setOwner(address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Example.setOwner(address).a (tool_inputs/dlt/v1_uninitialized/Example.sol#14) lacks a zero-check on :\n\t\t- owner = a (tool_inputs/dlt/v1_uninitialized/Example.sol#16)\n",
+        "markdown": "[Example.setOwner(address).a](tool_inputs/dlt/v1_uninitialized/Example.sol#L14) lacks a zero-check on :\n\t\t- [owner = a](tool_inputs/dlt/v1_uninitialized/Example.sol#L16)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_uninitialized/Example.sol#L14",
+        "id": "517d495521ddf1703106cbeeabcf1c9c7f05eb92016c70175ccff7a3dd1ea241",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 39,
+              "length": 23,
+              "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (tool_inputs/dlt/v1_uninitialized/Example.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](tool_inputs/dlt/v1_uninitialized/Example.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_uninitialized/Example.sol#L2",
+        "id": "a00d3076f9cc2911e66ec1af43c5c6e73d0c2731d5e8968a906527670fc27add",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "supply",
+            "source_mapping": {
+              "start": 115,
+              "length": 19,
+              "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                7
+              ],
+              "starting_column": 5,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Example",
+                "source_mapping": {
+                  "start": 65,
+                  "length": 369,
+                  "filename_relative": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_uninitialized/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              }
+            }
+          }
+        ],
+        "description": "Example.supply (tool_inputs/dlt/v1_uninitialized/Example.sol#7) should be immutable \n",
+        "markdown": "[Example.supply](tool_inputs/dlt/v1_uninitialized/Example.sol#L7) should be immutable \n",
+        "first_markdown_element": "tool_inputs/dlt/v1_uninitialized/Example.sol#L7",
+        "id": "d32bc3a1d14bf559a5ae82024b3a8cca355cf8332a5906ad58c938bb17112758",
+        "check": "immutable-states",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable"
+      }
+    ]
+  }
+}

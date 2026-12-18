@@ -1,0 +1,370 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "owner_",
+            "source_mapping": {
+              "start": 160,
+              "length": 14,
+              "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "is_dependency": false,
+              "lines": [
+                8
+              ],
+              "starting_column": 25,
+              "ending_column": 39
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "initialize",
+                "source_mapping": {
+                  "start": 140,
+                  "length": 135,
+                  "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "RewardPool",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 394,
+                      "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "initialize(address)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "owner = owner_",
+            "source_mapping": {
+              "start": 254,
+              "length": 14,
+              "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "is_dependency": false,
+              "lines": [
+                11
+              ],
+              "starting_column": 9,
+              "ending_column": 23
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "initialize",
+                "source_mapping": {
+                  "start": 140,
+                  "length": 135,
+                  "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "RewardPool",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 394,
+                      "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "initialize(address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "RewardPool.initialize(address).owner_ (tool_inputs/pairs/B41_01_vul/RewardPool.sol#8) lacks a zero-check on :\n\t\t- owner = owner_ (tool_inputs/pairs/B41_01_vul/RewardPool.sol#11)\n",
+        "markdown": "[RewardPool.initialize(address).owner_](tool_inputs/pairs/B41_01_vul/RewardPool.sol#L8) lacks a zero-check on :\n\t\t- [owner = owner_](tool_inputs/pairs/B41_01_vul/RewardPool.sol#L11)\n",
+        "first_markdown_element": "tool_inputs/pairs/B41_01_vul/RewardPool.sol#L8",
+        "id": "584db89aec87406c4bc557e48a99be6ac1797cdfd1e41794a4437d618afc5116",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "to",
+            "source_mapping": {
+              "start": 331,
+              "length": 18,
+              "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "is_dependency": false,
+              "lines": [
+                16
+              ],
+              "starting_column": 20,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "sweep",
+                "source_mapping": {
+                  "start": 316,
+                  "length": 133,
+                  "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    16,
+                    17,
+                    18,
+                    19
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "RewardPool",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 394,
+                      "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "sweep(address)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "to.transfer(address(this).balance)",
+            "source_mapping": {
+              "start": 408,
+              "length": 34,
+              "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "is_dependency": false,
+              "lines": [
+                18
+              ],
+              "starting_column": 9,
+              "ending_column": 43
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "sweep",
+                "source_mapping": {
+                  "start": 316,
+                  "length": 133,
+                  "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    16,
+                    17,
+                    18,
+                    19
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "RewardPool",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 394,
+                      "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "sweep(address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "RewardPool.sweep(address).to (tool_inputs/pairs/B41_01_vul/RewardPool.sol#16) lacks a zero-check on :\n\t\t- to.transfer(address(this).balance) (tool_inputs/pairs/B41_01_vul/RewardPool.sol#18)\n",
+        "markdown": "[RewardPool.sweep(address).to](tool_inputs/pairs/B41_01_vul/RewardPool.sol#L16) lacks a zero-check on :\n\t\t- [to.transfer(address(this).balance)](tool_inputs/pairs/B41_01_vul/RewardPool.sol#L18)\n",
+        "first_markdown_element": "tool_inputs/pairs/B41_01_vul/RewardPool.sol#L16",
+        "id": "8d93a1d207dbe516da4bc5034db241184d1736442aaa41fbe09f005a696496c6",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "0.8.19",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "filename_short": "tool_inputs/pairs/B41_01_vul/RewardPool.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "0.8",
+                ".19"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- VerbatimInvalidDeduplication\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess.\nIt is used by:\n\t- 0.8.19 (tool_inputs/pairs/B41_01_vul/RewardPool.sol#2)\n",
+        "markdown": "Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- VerbatimInvalidDeduplication\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess.\nIt is used by:\n\t- [0.8.19](tool_inputs/pairs/B41_01_vul/RewardPool.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/pairs/B41_01_vul/RewardPool.sol#L2",
+        "id": "af041c3e569c9257a67460133814353c1d909a9f83775a0422913001bce04ca4",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      }
+    ]
+  }
+}

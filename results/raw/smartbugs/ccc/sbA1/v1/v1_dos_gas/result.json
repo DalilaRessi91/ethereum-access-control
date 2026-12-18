@@ -1,0 +1,22 @@
+{
+    "errors": [],
+    "fails": [
+        "DOCKER_TIMEOUT"
+    ],
+    "findings": [],
+    "infos": [
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.abs",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.encodePacked",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.log10",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.log256",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.push",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.supportsInterface",
+        "Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.toHexString",
+        "Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)"
+    ],
+    "parser": {
+        "id": "ccc",
+        "mode": "solidity",
+        "version": "2025/09/19"
+    }
+}

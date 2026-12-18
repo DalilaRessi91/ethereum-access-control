@@ -1,0 +1,40 @@
+[23:44:22] Found 1 *.sol files in 0.00 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+[23:44:23] Compiled 1 files using 1 solc runs in 0.23 s         compiler.py:1402
+           Processed compilation results in 0.04 s              compiler.py:1667
+           Wrote build artifacts in 0.01 s                      compiler.py:1803
+
+
+╭─ [LOW][HIGH] ERC-20 contract does not implement all functions/events. Missin─╮
+│   1 // SPDX-License-Identifier: MIT                                          │
+│   2 pragma solidity 0.8.19;                                                  │
+│   3                                                                          │
+│ ❱ 4 contract Token {                                                         │
+│   5     mapping(address => uint256) public balanceOf;                        │
+│   6     mapping(address => mapping(address => uint256)) public allowance;    │
+│   7                                                                          │
+╰─ Token.sol ──────────────────────────────────────────────────────────────────╯
+
+
+╭─ [MEDIUM][LOW] Unsafe usage of tx.origin [tx-origin] ────────────────────────╮
+│   10     }                                                                   │
+│   11                                                                         │
+│   12     function approve(address spender, uint256 amount) external returns  │
+│ ❱ 13         allowance[tx.origin][spender] = amount;                         │
+│   14         return true;                                                    │
+│   15     }                                                                   │
+│   16                                                                         │
+╰─ Token.sol ──────────────────────────────────────────────────────────────────╯
+
+
+╭─ [WARNING][LOW] Use of tx.origin may interfere with ERC-4337 account abstrac─╮
+│   10     }                                                                   │
+│   11                                                                         │
+│   12     function approve(address spender, uint256 amount) external returns  │
+│ ❱ 13         allowance[tx.origin][spender] = amount;                         │
+│   14         return true;                                                    │
+│   15     }                                                                   │
+│   16                                                                         │
+╰─ Token.sol ──────────────────────────────────────────────────────────────────╯
+exit 3

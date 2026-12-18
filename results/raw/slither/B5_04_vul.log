@@ -1,0 +1,26 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B5_04_vul/Payout.sol' running (wd: /artifact)
+
+Detector: missing-zero-check
+Payout.constructor(address).signer_ (tool_inputs/v2/B5_04_vul/Payout.sol#8) lacks a zero-check on :
+		- signer = signer_ (tool_inputs/v2/B5_04_vul/Payout.sol#9)
+Payout.withdraw(address,uint256,uint256,uint8,bytes32,bytes32).to (tool_inputs/v2/B5_04_vul/Payout.sol#12) lacks a zero-check on :
+		- to.transfer(amount) (tool_inputs/v2/B5_04_vul/Payout.sol#17)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B5_04_vul/Payout.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: immutable-states
+Payout.signer (tool_inputs/v2/B5_04_vul/Payout.sol#5) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/pairs/B5_04_vul/Payout.sol analyzed (1 contracts with 102 detectors), 4 result(s) found
+exit 255

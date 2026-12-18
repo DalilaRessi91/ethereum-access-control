@@ -1,0 +1,341 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_owner",
+            "source_mapping": {
+              "start": 143,
+              "length": 14,
+              "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "is_dependency": false,
+              "lines": [
+                8
+              ],
+              "starting_column": 24,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "MyContrac",
+                "source_mapping": {
+                  "start": 124,
+                  "length": 105,
+                  "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "MyContract",
+                    "source_mapping": {
+                      "start": 66,
+                      "length": 165,
+                      "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "MyContrac(address)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "owner = _owner",
+            "source_mapping": {
+              "start": 208,
+              "length": 14,
+              "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "is_dependency": false,
+              "lines": [
+                9
+              ],
+              "starting_column": 9,
+              "ending_column": 23
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "MyContrac",
+                "source_mapping": {
+                  "start": 124,
+                  "length": 105,
+                  "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "MyContract",
+                    "source_mapping": {
+                      "start": 66,
+                      "length": 165,
+                      "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "MyContrac(address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "MyContract.MyContrac(address)._owner (tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#8) lacks a zero-check on :\n\t\t- owner = _owner (tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#9)\n",
+        "markdown": "[MyContract.MyContrac(address)._owner](tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L8) lacks a zero-check on :\n\t\t- [owner = _owner](tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L9)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L8",
+        "id": "3a321def761f5307d7e25c5717d8f7fabc93bb53b652531a57506e7cdc97f839",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.4.22",
+            "source_mapping": {
+              "start": 39,
+              "length": 24,
+              "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 25
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.4",
+                ".22"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.4.22 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- OneOfTwoConstructorsSkipped.\nIt is used by:\n\t- ^0.4.22 (tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#2)\n",
+        "markdown": "Version constraint ^0.4.22 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- ImplicitConstructorCallvalueCheck\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- SignedArrayStorageCopy\n\t- ABIEncoderV2StorageArrayWithMultiSlotElement\n\t- DynamicConstructorArgumentsClippedABIV2\n\t- UninitializedFunctionPointerInConstructor_0.4.x\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ABIEncoderV2PackedStorage_0.4.x\n\t- ExpExponentCleanup\n\t- EventStructWrongData\n\t- OneOfTwoConstructorsSkipped.\nIt is used by:\n\t- [^0.4.22](tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L2",
+        "id": "6c935f5e997eea879218dcd8e806adf9540325696c52dc428d859ea0863508cd",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [],
+        "description": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "markdown": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+        "first_markdown_element": "",
+        "id": "c7d638b1e771d6abd47c965e1dc1d602dca6481f45f5718f0f579b9cf306ec28",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_owner",
+            "source_mapping": {
+              "start": 143,
+              "length": 14,
+              "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "is_dependency": false,
+              "lines": [
+                8
+              ],
+              "starting_column": 24,
+              "ending_column": 38
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "MyContrac",
+                "source_mapping": {
+                  "start": 124,
+                  "length": 105,
+                  "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "MyContract",
+                    "source_mapping": {
+                      "start": 66,
+                      "length": 165,
+                      "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "MyContrac(address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter MyContract.MyContrac(address)._owner (tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#8) is not in mixedCase\n",
+        "markdown": "Parameter [MyContract.MyContrac(address)._owner](tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L8) is not in mixedCase\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L8",
+        "id": "30a7a26b781caec070e3133db5c8612f6d4122c5839cfc115f74d8d89fbc6884",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "MyContrac",
+            "source_mapping": {
+              "start": 124,
+              "length": 105,
+              "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+              "is_dependency": false,
+              "lines": [
+                8,
+                9,
+                10
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "MyContract",
+                "source_mapping": {
+                  "start": 66,
+                  "length": 165,
+                  "filename_relative": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "filename_short": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "MyContrac(address)"
+            },
+            "additional_fields": {
+              "target": "function",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Function MyContract.MyContrac(address) (tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#8-10) is not in mixedCase\n",
+        "markdown": "Function [MyContract.MyContrac(address)](tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L8-L10) is not in mixedCase\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_wrong_constructor/MyContract.sol#L8-L10",
+        "id": "5acab885f41f20b3014159c43ba2c00ddfd663bf312a15bc9e0a77fcf90ebdb4",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions"
+      }
+    ]
+  }
+}

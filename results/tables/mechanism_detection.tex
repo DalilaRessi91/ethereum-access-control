@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering
+\caption{Paired discrimination by vulnerability type. Each cell reports pairs distinguished with exact correspondence (E), pairs distinguished with exact or partial correspondence (E+P), and completely analyzed pairs. A dash denotes no complete analysis. The last two columns count pairs distinguished by at least one tool.}
+\label{tab:mechanism-detection}
+\small
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l r ccccccccc cc@{}}
+\toprule
+Leaf & Pairs & Slither & Mythril & Aderyn & Semgrep & Solhint & SmartCheck & Wake & SoMo & AChecker & $\geq$1 (E) & $\geq$1 (E+P) \\
+\midrule
+B.1.1 & 14 & 2/2/14 & 1/1/14 & 2/2/14 & 0/0/14 & 0/0/14 & -- & 1/1/14 & 0/0/14 & 3/3/6 & 5 & 5 \\
+B.1.2 & 8 & 0/1/8 & 0/2/8 & 0/1/8 & 0/0/8 & 0/0/8 & 0/0/5 & 0/0/8 & 0/0/8 & 0/0/7 & 0 & 2 \\
+B.2.1 & 4 & 2/2/4 & 3/3/4 & 3/3/4 & 0/0/4 & 4/4/4 & 2/2/2 & 4/4/4 & 0/0/4 & 0/0/4 & 4 & 4 \\
+B.2.2 & 3 & 0/1/3 & 0/0/3 & 0/1/3 & 0/0/3 & 3/3/3 & 2/2/2 & 3/3/3 & 0/0/3 & 0/0/3 & 3 & 3 \\
+B.3.1 & 1 & 0/0/1 & 0/0/1 & 0/0/1 & 0/0/1 & 0/0/1 & -- & 0/0/1 & 0/0/1 & 0/0/1 & 0 & 0 \\
+B.3.2 & 4 & 0/0/4 & 0/1/4 & 0/0/4 & 0/0/4 & 1/1/4 & 1/1/2 & 0/1/4 & 0/0/4 & 1/1/4 & 2 & 3 \\
+B.4.1 & 3 & 0/0/3 & 0/1/3 & 0/0/3 & 0/0/3 & 0/0/3 & 0/0/1 & 0/0/3 & 0/0/3 & 2/2/3 & 2 & 3 \\
+B.4.2 & 4 & 0/0/4 & 0/0/4 & 1/1/4 & 0/0/4 & 0/0/4 & 0/0/1 & 0/0/4 & 0/0/4 & 0/0/3 & 1 & 1 \\
+B.4.3 & 2 & 0/0/2 & 0/0/2 & 0/0/2 & 0/0/2 & 0/0/2 & -- & 0/0/2 & 1/1/2 & 0/0/2 & 1 & 1 \\
+B.4.4 & 3 & 0/0/3 & 0/3/3 & 0/0/3 & 0/0/3 & 0/0/3 & 0/0/3 & 0/0/3 & 0/0/3 & 2/3/3 & 2 & 3 \\
+B.5 & 5 & 0/0/5 & 0/0/5 & 1/1/5 & 0/0/5 & 0/0/5 & 0/0/1 & 0/0/5 & 0/0/5 & 0/0/4 & 1 & 1 \\
+B.6.1 & 2 & 0/0/2 & 0/0/2 & 0/1/2 & 0/0/2 & 0/0/2 & -- & 0/0/2 & 0/0/2 & 0/0/2 & 0 & 1 \\
+B.6.2 & 2 & 0/0/2 & 2/2/2 & 0/0/2 & 0/0/2 & 0/0/2 & -- & 0/0/2 & 0/0/2 & 0/0/2 & 2 & 2 \\
+B.6.3 & 2 & 0/0/2 & 0/0/2 & 0/0/2 & 0/0/2 & 0/0/2 & -- & 0/0/2 & 0/0/2 & 0/0/2 & 0 & 0 \\
+B.7 & 3 & 0/1/3 & 0/0/3 & 0/0/3 & 0/0/3 & 0/0/3 & 1/1/1 & 0/0/3 & 0/0/3 & 0/0/2 & 1 & 2 \\
+\midrule
+Total & 60 & 4/7/60 & 6/13/60 & 7/10/60 & 0/0/60 & 8/8/60 & 6/6/18 & 8/9/60 & 1/1/60 & 8/9/48 & 24 & 31 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

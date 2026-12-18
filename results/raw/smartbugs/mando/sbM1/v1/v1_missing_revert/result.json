@@ -1,0 +1,52 @@
+{
+    "errors": [],
+    "fails": [],
+    "findings": [
+        {
+            "filename": "v1/v1_missing_revert/Example.sol",
+            "name": "access_control"
+        },
+        {
+            "filename": "v1/v1_missing_revert/Example.sol",
+            "line": 12,
+            "line_end": 15,
+            "name": "arithmetic"
+        },
+        {
+            "filename": "v1/v1_missing_revert/Example.sol",
+            "line": 7,
+            "line_end": 12,
+            "name": "denial_of_service"
+        },
+        {
+            "filename": "v1/v1_missing_revert/Example.sol",
+            "line": 7,
+            "line_end": 15,
+            "name": "front_running"
+        },
+        {
+            "filename": "v1/v1_missing_revert/Example.sol",
+            "line": 7,
+            "line_end": 15,
+            "name": "reentrancy"
+        },
+        {
+            "filename": "v1/v1_missing_revert/Example.sol",
+            "line": 7,
+            "line_end": 10,
+            "name": "time_manipulation"
+        },
+        {
+            "filename": "v1/v1_missing_revert/Example.sol",
+            "name": "unchecked_low_level_calls"
+        }
+    ],
+    "infos": [
+        "OK"
+    ],
+    "parser": {
+        "id": "mando",
+        "mode": "solidity",
+        "version": "2023/08/01"
+    }
+}

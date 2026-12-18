@@ -1,0 +1,74 @@
+[
+  {
+    "detector_name": "incorrect-interface",
+    "impact": "low",
+    "confidence": "high",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/incorrect-interface#missing-functions-events",
+    "detection": {
+      "message": "ERC-20 contract does not implement all functions/events. Missing: event Transfer(address,address,uint256), event Approval(address,address,uint256), function totalSupply(), function transfer(address,uint256)",
+      "location": {
+        "path": "/tmp/wake/B22_02_vul/Token.sol",
+        "relative_path": "Token.sol",
+        "contract": "Token",
+        "source_start_line": 1,
+        "source_unit_name": "Token.sol",
+        "start_offset": 57,
+        "end_offset": 669,
+        "start_line": 4,
+        "start_col": 1,
+        "end_line": 23,
+        "end_col": 2,
+        "source": "// SPDX-License-Identifier: MIT\npragma solidity 0.8.19;\n\ncontract Token {\n    mapping(address => uint256) public balanceOf;\n    mapping(address => mapping(address => uint256)) public allowance;"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "tx-origin",
+    "impact": "medium",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#phishing-attacks",
+    "detection": {
+      "message": "Unsafe usage of tx.origin",
+      "location": {
+        "path": "/tmp/wake/B22_02_vul/Token.sol",
+        "relative_path": "Token.sol",
+        "contract": "Token",
+        "source_start_line": 10,
+        "source_unit_name": "Token.sol",
+        "start_offset": 374,
+        "end_offset": 383,
+        "start_line": 13,
+        "start_col": 19,
+        "end_line": 13,
+        "end_col": 28,
+        "source": "    }\n\n    function approve(address spender, uint256 amount) external returns (bool) {\n        allowance[tx.origin][spender] = amount;\n        return true;\n    }"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "tx-origin",
+    "impact": "warning",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#account-abstraction",
+    "detection": {
+      "message": "Use of tx.origin may interfere with ERC-4337 account abstraction",
+      "location": {
+        "path": "/tmp/wake/B22_02_vul/Token.sol",
+        "relative_path": "Token.sol",
+        "contract": "Token",
+        "source_start_line": 10,
+        "source_unit_name": "Token.sol",
+        "start_offset": 374,
+        "end_offset": 383,
+        "start_line": 13,
+        "start_col": 19,
+        "end_line": 13,
+        "end_col": 28,
+        "source": "    }\n\n    function approve(address spender, uint256 amount) external returns (bool) {\n        allowance[tx.origin][spender] = amount;\n        return true;\n    }"
+      }
+    },
+    "suppressed": false
+  }
+]

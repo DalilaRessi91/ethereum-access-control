@@ -1,0 +1,29 @@
+[23:44:15] Found 1 *.sol files in 0.00 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+           Compiled 1 files using 1 solc runs in 0.24 s         compiler.py:1402
+           Processed compilation results in 0.03 s              compiler.py:1667
+           Wrote build artifacts in 0.00 s                      compiler.py:1803
+
+
+╭─ [MEDIUM][LOW] Unsafe usage of tx.origin [tx-origin] ───────────────╮
+│   13     receive() external payable {}                              │
+│   14                                                                │
+│   15     function setBeneficiary(address newBeneficiary) external { │
+│ ❱ 16         require(msg.sender == owner || tx.origin == owner);    │
+│   17         beneficiary = newBeneficiary;                          │
+│   18     }                                                          │
+│   19                                                                │
+╰─ Splitter.sol ──────────────────────────────────────────────────────╯
+
+
+╭─ [WARNING][LOW] Use of tx.origin may interfere with ERC-4337 account abstrac─╮
+│   13     receive() external payable {}                                       │
+│   14                                                                         │
+│   15     function setBeneficiary(address newBeneficiary) external {          │
+│ ❱ 16         require(msg.sender == owner || tx.origin == owner);             │
+│   17         beneficiary = newBeneficiary;                                   │
+│   18     }                                                                   │
+│   19                                                                         │
+╰─ Splitter.sol ───────────────────────────────────────────────────────────────╯
+exit 3

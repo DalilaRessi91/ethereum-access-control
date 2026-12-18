@@ -1,0 +1,205 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_owner",
+            "source_mapping": {
+              "start": 132,
+              "length": 14,
+              "filename_relative": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                8
+              ],
+              "starting_column": 17,
+              "ending_column": 31
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "constructor",
+                "source_mapping": {
+                  "start": 120,
+                  "length": 59,
+                  "filename_relative": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_missing_guard/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Example",
+                    "source_mapping": {
+                      "start": 65,
+                      "length": 348,
+                      "filename_relative": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_missing_guard/Example.sol",
+                      "filename_short": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "constructor(address)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "owner = _owner",
+            "source_mapping": {
+              "start": 158,
+              "length": 14,
+              "filename_relative": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                9
+              ],
+              "starting_column": 9,
+              "ending_column": 23
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "constructor",
+                "source_mapping": {
+                  "start": 120,
+                  "length": 59,
+                  "filename_relative": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_missing_guard/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    8,
+                    9,
+                    10
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Example",
+                    "source_mapping": {
+                      "start": 65,
+                      "length": 348,
+                      "filename_relative": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+                      "filename_absolute": "/artifact/tool_inputs/dlt/v1_missing_guard/Example.sol",
+                      "filename_short": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 0
+                    }
+                  },
+                  "signature": "constructor(address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Example.constructor(address)._owner (tool_inputs/dlt/v1_missing_guard/Example.sol#8) lacks a zero-check on :\n\t\t- owner = _owner (tool_inputs/dlt/v1_missing_guard/Example.sol#9)\n",
+        "markdown": "[Example.constructor(address)._owner](tool_inputs/dlt/v1_missing_guard/Example.sol#L8) lacks a zero-check on :\n\t\t- [owner = _owner](tool_inputs/dlt/v1_missing_guard/Example.sol#L9)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_missing_guard/Example.sol#L8",
+        "id": "60b511d271d45c39f6ddc624f8c48027c3ed73649d90383550a018ff9523f99b",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 39,
+              "length": 23,
+              "filename_relative": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_missing_guard/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (tool_inputs/dlt/v1_missing_guard/Example.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](tool_inputs/dlt/v1_missing_guard/Example.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_missing_guard/Example.sol#L2",
+        "id": "8858572f2cbbb55868a6513704821ed1aef639ac2afa14538f9ff7975a29e0e4",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      }
+    ]
+  }
+}

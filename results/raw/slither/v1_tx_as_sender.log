@@ -1,0 +1,28 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v1/v1_tx_as_sender/Example.sol' running (wd: /artifact)
+
+Detector: locked-ether
+Contract locking ether found:
+	Contract Example (tool_inputs/v1/v1_tx_as_sender/Example.sol#4-21) has payable functions:
+	 - Example.constructor(uint256) (tool_inputs/v1/v1_tx_as_sender/Example.sol#7-9)
+	But does not have a function to withdraw the ether
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#contracts-that-lock-ether
+
+Detector: solc-version
+Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess
+	- AbiReencodingHeadOverflowWithStaticArrayCleanup
+	- DirtyBytesArrayToStorage
+	- DataLocationChangeInInternalOverride
+	- NestedCalldataArrayAbiReencodingSizeValidation
+	- SignedImmutables
+	- ABIDecodeTwoDimensionalArrayMemory
+	- KeccakCaching.
+It is used by:
+	- ^0.8.0 (tool_inputs/v1/v1_tx_as_sender/Example.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+/artifact/tool_inputs/dlt/v1_tx_as_sender/Example.sol analyzed (1 contracts with 102 detectors), 2 result(s) found
+exit 255

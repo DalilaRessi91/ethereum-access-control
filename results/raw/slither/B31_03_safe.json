@@ -1,0 +1,181 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "play",
+            "source_mapping": {
+              "start": 108,
+              "length": 204,
+              "filename_relative": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B31_03_safe/Jackpot.sol",
+              "filename_short": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+              "is_dependency": false,
+              "lines": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Jackpot",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 257,
+                  "filename_relative": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B31_03_safe/Jackpot.sol",
+                  "filename_short": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "play()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "address(msg.sender).transfer(address(this).balance)",
+            "source_mapping": {
+              "start": 244,
+              "length": 51,
+              "filename_relative": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B31_03_safe/Jackpot.sol",
+              "filename_short": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+              "is_dependency": false,
+              "lines": [
+                11
+              ],
+              "starting_column": 13,
+              "ending_column": 64
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "play",
+                "source_mapping": {
+                  "start": 108,
+                  "length": 204,
+                  "filename_relative": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B31_03_safe/Jackpot.sol",
+                  "filename_short": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Jackpot",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 257,
+                      "filename_relative": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B31_03_safe/Jackpot.sol",
+                      "filename_short": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "play()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Jackpot.play() (tool_inputs/v2/B31_03_safe/Jackpot.sol#7-13) sends eth to arbitrary user\n\tDangerous calls:\n\t- address(msg.sender).transfer(address(this).balance) (tool_inputs/v2/B31_03_safe/Jackpot.sol#11)\n",
+        "markdown": "[Jackpot.play()](tool_inputs/v2/B31_03_safe/Jackpot.sol#L7-L13) sends eth to arbitrary user\n\tDangerous calls:\n\t- [address(msg.sender).transfer(address(this).balance)](tool_inputs/v2/B31_03_safe/Jackpot.sol#L11)\n",
+        "first_markdown_element": "tool_inputs/v2/B31_03_safe/Jackpot.sol#L7-L13",
+        "id": "845e08e575d9d35e0a1de805cca5ceedd2565610f93d595d022d112518408542",
+        "check": "arbitrary-send-eth",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "0.8.19",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B31_03_safe/Jackpot.sol",
+              "filename_short": "tool_inputs/v2/B31_03_safe/Jackpot.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "0.8",
+                ".19"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- VerbatimInvalidDeduplication\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess.\nIt is used by:\n\t- 0.8.19 (tool_inputs/v2/B31_03_safe/Jackpot.sol#2)\n",
+        "markdown": "Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- VerbatimInvalidDeduplication\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess.\nIt is used by:\n\t- [0.8.19](tool_inputs/v2/B31_03_safe/Jackpot.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/v2/B31_03_safe/Jackpot.sol#L2",
+        "id": "e5f8bfbb419a4fc9a1a09b25c3cb52f87e6016703b3e0174b255918e3e4f759b",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+Solidity version 0.8.19 detected, skipping SOLC_BIN export
+DGL backend not selected or invalid.  Assuming PyTorch for now.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/local/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/app/sco/inference.py", line 17, in <module>
+    from .common.utils import check_gpu, get_node_ids, get_binary_mask, \
+  File "/app/sco/common/utils.py", line 5, in <module>
+    from ..sco_models.model_mando import MANDONodeClassifier as NodeClassifier
+  File "/app/sco/sco_models/model_mando.py", line 4, in <module>
+    import dgl
+  File "/usr/local/lib/python3.8/site-packages/dgl/__init__.py", line 13, in <module>
+    from .backend import load_backend, backend_name
+  File "/usr/local/lib/python3.8/site-packages/dgl/backend/__init__.py", line 95, in <module>
+    load_backend(get_preferred_backend())
+  File "/usr/local/lib/python3.8/site-packages/dgl/backend/__init__.py", line 91, in get_preferred_backend
+    set_default_backend('pytorch')
+  File "/usr/local/lib/python3.8/site-packages/dgl/backend/set_default_backend.py", line 8, in set_default_backend
+    os.makedirs(default_dir)
+  File "/usr/local/lib/python3.8/os.py", line 223, in makedirs
+    mkdir(name, mode)
+OSError: [Errno 28] No space left on device: '/root/.dgl'
+[2026-12-16 08:39:38.634420] MANDO Initializing

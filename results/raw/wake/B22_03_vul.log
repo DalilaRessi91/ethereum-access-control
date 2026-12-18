@@ -1,0 +1,29 @@
+[01:31:50] Found 1 *.sol files in 0.02 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+[01:31:51] Compiled 1 files using 1 solc runs in 0.41 s         compiler.py:1402
+           Processed compilation results in 0.04 s              compiler.py:1667
+           Wrote build artifacts in 0.02 s                      compiler.py:1803
+
+
+╭─ [MEDIUM][LOW] Unsafe usage of tx.origin [tx-origin] ──╮
+│    5     mapping(address => uint256) public balanceOf; │
+│    6                                                   │
+│    7     function deposit() external payable {         │
+│ ❱  8         balanceOf[tx.origin] += msg.value;        │
+│    9     }                                             │
+│   10                                                   │
+│   11     function withdraw(uint256 amount) external {  │
+╰─ SavingsPool.sol ──────────────────────────────────────╯
+
+
+╭─ [WARNING][LOW] Use of tx.origin may interfere with ERC-4337 account abstrac─╮
+│    5     mapping(address => uint256) public balanceOf;                       │
+│    6                                                                         │
+│    7     function deposit() external payable {                               │
+│ ❱  8         balanceOf[tx.origin] += msg.value;                              │
+│    9     }                                                                   │
+│   10                                                                         │
+│   11     function withdraw(uint256 amount) external {                        │
+╰─ SavingsPool.sol ────────────────────────────────────────────────────────────╯
+exit 3

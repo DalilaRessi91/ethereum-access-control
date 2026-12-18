@@ -1,0 +1,91 @@
+[23:45:55] Found 1 *.sol files in 0.01 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+[23:45:56] Compiled 1 files using 1 solc runs in 0.28 s         compiler.py:1402
+           Processed compilation results in 0.03 s              compiler.py:1667
+           Wrote build artifacts in 0.01 s                      compiler.py:1803
+
+
+╭─ [HIGH][MEDIUM] Possible reentrancy in `SwapRouter.swap(contract IERC20,uint─╮
+│   20     }                                                                   │
+│   21                                                                         │
+│   22     function swap(IERC20 tokenIn, uint256 amountIn, address dex, bytes  │
+│ ❱ 23         tokenIn.transferFrom(msg.sender, address(this), amountIn);      │
+│   24         tokenIn.approve(dex, amountIn);                                 │
+│   25         (bool ok, ) = dex.call(data);                                   │
+│   26         require(ok);                                                    │
+╰─ SwapRouter.sol ─────────────────────────────────────────────────────────────╯
+└── ╭─ Exploitable from `SwapRouter.swap(contract IERC20,uint256,address,bytes─╮
+    │   20     }                                                               │
+    │   21                                                                     │
+    │   22     function swap(IERC20 tokenIn, uint256 amountIn, address dex, by │
+    │ ❱ 23         tokenIn.transferFrom(msg.sender, address(this), amountIn);  │
+    │   24         tokenIn.approve(dex, amountIn);                             │
+    │   25         (bool ok, ) = dex.call(data);                               │
+    │   26         require(ok);                                                │
+    ╰─ SwapRouter.sol ─────────────────────────────────────────────────────────╯
+
+
+╭─ [HIGH][MEDIUM] Unchecked return value [unchecked-return-value] ─────────────╮
+│   20     }                                                                   │
+│   21                                                                         │
+│   22     function swap(IERC20 tokenIn, uint256 amountIn, address dex, bytes  │
+│ ❱ 23         tokenIn.transferFrom(msg.sender, address(this), amountIn);      │
+│   24         tokenIn.approve(dex, amountIn);                                 │
+│   25         (bool ok, ) = dex.call(data);                                   │
+│   26         require(ok);                                                    │
+╰─ SwapRouter.sol ─────────────────────────────────────────────────────────────╯
+
+
+╭─ [MEDIUM][HIGH] Unsafe variant of ERC-20 call [unsafe-erc20-call] ───────────╮
+│   20     }                                                                   │
+│   21                                                                         │
+│   22     function swap(IERC20 tokenIn, uint256 amountIn, address dex, bytes  │
+│ ❱ 23         tokenIn.transferFrom(msg.sender, address(this), amountIn);      │
+│   24         tokenIn.approve(dex, amountIn);                                 │
+│   25         (bool ok, ) = dex.call(data);                                   │
+│   26         require(ok);                                                    │
+╰─ SwapRouter.sol ─────────────────────────────────────────────────────────────╯
+
+
+╭─ [HIGH][MEDIUM] Possible reentrancy in `SwapRouter.swap(contract IERC20,uint─╮
+│   21                                                                         │
+│   22     function swap(IERC20 tokenIn, uint256 amountIn, address dex, bytes  │
+│   23         tokenIn.transferFrom(msg.sender, address(this), amountIn);      │
+│ ❱ 24         tokenIn.approve(dex, amountIn);                                 │
+│   25         (bool ok, ) = dex.call(data);                                   │
+│   26         require(ok);                                                    │
+│   27     }                                                                   │
+╰─ SwapRouter.sol ─────────────────────────────────────────────────────────────╯
+└── ╭─ Exploitable from `SwapRouter.swap(contract IERC20,uint256,address,bytes─╮
+    │   21                                                                     │
+    │   22     function swap(IERC20 tokenIn, uint256 amountIn, address dex, by │
+    │   23         tokenIn.transferFrom(msg.sender, address(this), amountIn);  │
+    │ ❱ 24         tokenIn.approve(dex, amountIn);                             │
+    │   25         (bool ok, ) = dex.call(data);                               │
+    │   26         require(ok);                                                │
+    │   27     }                                                               │
+    ╰─ SwapRouter.sol ─────────────────────────────────────────────────────────╯
+
+
+╭─ [MEDIUM][HIGH] Unsafe variant of ERC-20 call [unsafe-erc20-call] ───────────╮
+│   21                                                                         │
+│   22     function swap(IERC20 tokenIn, uint256 amountIn, address dex, bytes  │
+│   23         tokenIn.transferFrom(msg.sender, address(this), amountIn);      │
+│ ❱ 24         tokenIn.approve(dex, amountIn);                                 │
+│   25         (bool ok, ) = dex.call(data);                                   │
+│   26         require(ok);                                                    │
+│   27     }                                                                   │
+╰─ SwapRouter.sol ─────────────────────────────────────────────────────────────╯
+
+
+╭─ [WARNING][HIGH] Unchecked return value [unchecked-return-value] ────────────╮
+│   21                                                                         │
+│   22     function swap(IERC20 tokenIn, uint256 amountIn, address dex, bytes  │
+│   23         tokenIn.transferFrom(msg.sender, address(this), amountIn);      │
+│ ❱ 24         tokenIn.approve(dex, amountIn);                                 │
+│   25         (bool ok, ) = dex.call(data);                                   │
+│   26         require(ok);                                                    │
+│   27     }                                                                   │
+╰─ SwapRouter.sol ─────────────────────────────────────────────────────────────╯
+exit 3

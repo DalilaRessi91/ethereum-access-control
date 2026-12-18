@@ -1,0 +1,61 @@
+{
+    "debug": {
+        "sb_bin_log": []
+    },
+    "docker": {
+        "command": null,
+        "detach": true,
+        "entrypoint": "'/sb/bin/do_solidity.sh' '/sb/Bank.sol' '900' '/sb/bin' '1'",
+        "image": "smartbugs/cpg-contract-checker:imc-24",
+        "mem_limit": "2g",
+        "network": "none",
+        "user": 0,
+        "volumes": {
+            "/var/folders/wm/j8718kpn1fxf8b0tct1fkykr0000gn/T/tmp5uusqwy8": {
+                "bind": "/sb",
+                "mode": "rw"
+            }
+        }
+    },
+    "filename": "v2/B32_04_safe/Bank.sol",
+    "platform": {
+        "cpu": "Apple M3",
+        "host": "secret_6ea1",
+        "machine": "arm64",
+        "python": "3.12.2.final.0 (64 bit)",
+        "release": "23.6.0",
+        "smartbugs": "2.2.0",
+        "system": "Darwin",
+        "user": "secret_3061",
+        "version": "Darwin Kernel Version 23.6.0: Fri Jul  5 17:56:39 PDT 2024; root:xnu-10063.141.1~2/RELEASE_ARM64_T8122"
+    },
+    "result": {
+        "duration": 115.5376341342926,
+        "exit_code": 137,
+        "logs": "result.log",
+        "output": null,
+        "start": 1797375776.257848
+    },
+    "runid": "sbA",
+    "solc": null,
+    "tool": {
+        "bin": "scripts",
+        "command": null,
+        "cpu_quota": null,
+        "entrypoint": "'$BIN/do_solidity.sh' '$FILENAME' '$TIMEOUT' '$BIN' '$MAIN'",
+        "env": null,
+        "envsecret": null,
+        "id": "ccc",
+        "image": "smartbugs/cpg-contract-checker:imc-24",
+        "info": "CPG Contract Checker (CCC) analyses potentially incomplete Solidity source code to detect vulnerabilities according to the DASP Top 10. Developed by Fraunhofer AISEC.",
+        "mem_limit": null,
+        "mode": "solidity",
+        "name": "CCC",
+        "network": null,
+        "origin": "https://github.com/Fraunhofer-AISEC/cpg-contract-checker",
+        "output": null,
+        "parser": "parser.py",
+        "solc": null,
+        "version": "#c531ae3 (imc-24)"
+    }
+}

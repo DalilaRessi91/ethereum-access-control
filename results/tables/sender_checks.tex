@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Comparison of sender-equality recognition on 181,378 hash-matched files. Occurrences and affected files are reported separately.}
+\label{tab:sender-checks}
+\begin{tabular}{lrrrr}
+\toprule
+& \multicolumn{2}{c}{Regex} & \multicolumn{2}{c}{AST} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Construct & Occurrences & Files & Occurrences & Files \\
+\midrule
+require & 38,349 & 19,818 & 42,820 & 22,283 \\
+if & 4,632 & 3,990 & 4,776 & 4,055 \\
+assert & 149 & 142 & 149 & 142 \\
+Any & -- & 22,282 & -- & 24,678 \\
+\bottomrule
+\end{tabular}
+\end{table}

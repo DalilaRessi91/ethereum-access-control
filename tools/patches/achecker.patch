@@ -1,0 +1,16 @@
+diff --git a/bin/achecker.py b/bin/achecker.py
+index 0f15d3e..7b3c7b2 100644
+--- a/bin/achecker.py
++++ b/bin/achecker.py
+@@ -389,7 +389,10 @@ def main():
+         rsrc = resource.RLIMIT_VMEM
+     except:
+         rsrc = resource.RLIMIT_AS
+-    resource.setrlimit(rsrc, (mem_limit, mem_limit)) 
++    try:
++        resource.setrlimit(rsrc, (mem_limit, mem_limit))  # patch: RLIMIT_AS is unsupported on macOS
++    except ValueError:
++        pass
+    
+     #symbolic_validation= True if args.sv else False
+     symbolic_validation= True

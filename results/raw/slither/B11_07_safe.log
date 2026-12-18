@@ -1,0 +1,37 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol' running (wd: /artifact)
+
+Detector: locked-ether
+Contract locking ether found:
+	Contract UpgradeableProxy (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#115-139) has payable functions:
+	 - UpgradeableProxy.fallback() (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#126-136)
+	 - UpgradeableProxy.receive() (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#138)
+	But does not have a function to withdraw the ether
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#contracts-that-lock-ether
+
+Detector: missing-zero-check
+UpgradeableProxy.constructor(address).impl (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#118) lacks a zero-check on :
+		- implementation = impl (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#119)
+UpgradeableProxy.upgradeTo(address).newImplementation (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#122) lacks a zero-check on :
+		- implementation = newImplementation (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#123)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: assembly
+UpgradeableProxy.fallback() (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#126-136) uses assembly
+	- INLINE ASM (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#128-135)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#assembly-usage
+
+Detector: dead-code
+Context._contextSuffixLength() (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#27-29) is never used and should be removed
+Context._msgData() (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#23-25) is never used and should be removed
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dead-code
+
+Detector: solc-version
+Version constraint =0.8.19^0.8.0 is too complex.
+It is used by:
+	- =0.8.19^0.8.0 (tool_inputs/v2/B11_07_safe/UpgradeableProxy.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+/artifact/tool_inputs/pairs/B11_07_safe/UpgradeableProxy.sol analyzed (3 contracts with 102 detectors), 7 result(s) found
+exit 255

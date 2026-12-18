@@ -1,0 +1,15 @@
+{
+    "errors": [],
+    "fails": [
+        "exception (ValueError: Failed to generate CFG for /sb/Example.sol)"
+    ],
+    "findings": [],
+    "infos": [
+        "Failed to generate CFG for /sb/Example.sol"
+    ],
+    "parser": {
+        "id": "mando",
+        "mode": "solidity",
+        "version": "2023/08/01"
+    }
+}

@@ -1,0 +1,22 @@
+Solidity version 0.8.19 detected, skipping SOLC_BIN export
+[2026-12-16 10:52:53.708416] MANDO Initializing
+Setting the default backend to "pytorch". You can change it in the ~/.dgl/config.json file or export the DGLBACKEND environment variable.  Valid options are: pytorch, mxnet, tensorflow (all lowercase)
+[2026-12-16 10:53:29.238306] INFO: __main__: Setting execution timeout to 3000 seconds
+[2026-12-16 10:53:29.239292] INFO: __main__: Analyzing only for bug types: ['access_control', 'arithmetic', 'denial_of_service', 'front_running', 'reentrancy', 'time_manipulation', 'unchecked_low_level_calls']
+[2026-12-16 10:53:29.447020] DEBUG: sco.common.process_graphs.control_flow_graph_generator: Invalid compilation: 
+Invalid solc compilation Error: Source file requires different compiler version (current compiler is 0.8.6+commit.11564f7e.Linux.g++) - note that nightly builds are considered to be strictly less than the released version
+ --> /sb/Cheque.sol:2:1:
+  |
+2 | pragma solidity 0.8.19;
+  | ^^^^^^^^^^^^^^^^^^^^^^^
+
+
+[2026-12-16 10:53:29.447323] ERROR: __main__: An error occurred: Failed to generate CFG for /sb/Cheque.sol
+DGL backend not selected or invalid.  Assuming PyTorch for now.
+Using backend: pytorch
+Traceback (most recent call last):
+  File "/app/sco/inference.py", line 84, in main
+    raise ValueError(f"Failed to generate CFG for {sm_path}")
+ValueError: Failed to generate CFG for /sb/Cheque.sol
+Result: {"messages": "Failed to generate CFG for /sb/Cheque.sol"}
+[2026-12-16 10:53:29.448766] INFO: __main__: [2026-12-16 10:53:29.448732] Results written to output.json

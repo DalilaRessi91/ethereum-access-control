@@ -1,0 +1,26 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B11_04_safe/FeeVault.sol' running (wd: /artifact)
+
+Detector: missing-zero-check
+FeeVault.constructor(address).recipient (tool_inputs/v2/B11_04_safe/FeeVault.sol#14) lacks a zero-check on :
+		- feeRecipient = recipient (tool_inputs/v2/B11_04_safe/FeeVault.sol#16)
+FeeVault.setFeeRecipient(address).recipient (tool_inputs/v2/B11_04_safe/FeeVault.sol#23) lacks a zero-check on :
+		- feeRecipient = recipient (tool_inputs/v2/B11_04_safe/FeeVault.sol#24)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B11_04_safe/FeeVault.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: immutable-states
+FeeVault.owner (tool_inputs/v2/B11_04_safe/FeeVault.sol#5) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/pairs/B11_04_safe/FeeVault.sol analyzed (1 contracts with 102 detectors), 4 result(s) found
+exit 255

@@ -1,0 +1,27 @@
+[23:45:45] Found 1 *.sol files in 0.01 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+[23:45:46] Compiled 1 files using 1 solc runs in 0.33 s         compiler.py:1402
+           Processed compilation results in 0.09 s              compiler.py:1667
+           Wrote build artifacts in 0.01 s                      compiler.py:1803
+
+
+╭─ [MEDIUM][MEDIUM] Possibly unsafe delegatecall in `ModularWallet.runModule(a─╮
+│   17     }                                                                   │
+│   18                                                                         │
+│   19     function runModule(address module, bytes calldata data) external {  │
+│ ❱ 20         (bool ok, ) = module.delegatecall(data);                        │
+│   21         require(ok);                                                    │
+│   22     }                                                                   │
+│   23                                                                         │
+╰─ ModularWallet.sol ──────────────────────────────────────────────────────────╯
+└── ╭─ Exploitable from `ModularWallet.runModule(address,bytes)` ──────────────╮
+    │   17     }                                                               │
+    │   18                                                                     │
+    │   19     function runModule(address module, bytes calldata data) externa │
+    │ ❱ 20         (bool ok, ) = module.delegatecall(data);                    │
+    │   21         require(ok);                                                │
+    │   22     }                                                               │
+    │   23                                                                     │
+    ╰─ ModularWallet.sol ──────────────────────────────────────────────────────╯
+exit 3

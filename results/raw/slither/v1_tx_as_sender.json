@@ -1,0 +1,147 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "contract",
+            "name": "Example",
+            "source_mapping": {
+              "start": 64,
+              "length": 484,
+              "filename_relative": "tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21
+              ],
+              "starting_column": 1,
+              "ending_column": 0
+            }
+          },
+          {
+            "type": "function",
+            "name": "constructor",
+            "source_mapping": {
+              "start": 137,
+              "length": 93,
+              "filename_relative": "tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                7,
+                8,
+                9
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Example",
+                "source_mapping": {
+                  "start": 64,
+                  "length": 484,
+                  "filename_relative": "tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+                  "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+                  "filename_short": "tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 0
+                }
+              },
+              "signature": "constructor(uint256)"
+            }
+          }
+        ],
+        "description": "Contract locking ether found:\n\tContract Example (tool_inputs/dlt/v1_tx_as_sender/Example.sol#4-21) has payable functions:\n\t - Example.constructor(uint256) (tool_inputs/dlt/v1_tx_as_sender/Example.sol#7-9)\n\tBut does not have a function to withdraw the ether\n",
+        "markdown": "Contract locking ether found:\n\tContract [Example](tool_inputs/dlt/v1_tx_as_sender/Example.sol#L4-L21) has payable functions:\n\t - [Example.constructor(uint256)](tool_inputs/dlt/v1_tx_as_sender/Example.sol#L7-L9)\n\tBut does not have a function to withdraw the ether\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_tx_as_sender/Example.sol#L4-L21",
+        "id": "e1635b7520a442380a73ea7ad6c17e7c83fa3fc348c21b1d52df22be3821fc5e",
+        "check": "locked-ether",
+        "impact": "Medium",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#contracts-that-lock-ether"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 39,
+              "length": 23,
+              "filename_relative": "tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "filename_absolute": "/artifact/tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "filename_short": "tool_inputs/dlt/v1_tx_as_sender/Example.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (tool_inputs/dlt/v1_tx_as_sender/Example.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](tool_inputs/dlt/v1_tx_as_sender/Example.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/dlt/v1_tx_as_sender/Example.sol#L2",
+        "id": "6013bc22ddac256dc719cd8ed0b1a1d780af4aed156bb33ec911e2801d31407d",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      }
+    ]
+  }
+}

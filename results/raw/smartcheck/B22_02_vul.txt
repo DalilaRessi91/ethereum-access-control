@@ -1,0 +1,33 @@
+/artifact/tool_inputs/pairs/B22_02_vul/Token.sol
+jar:file:/opt/tools/env/node/node_modules/@smartdec/smartcheck/jdeploy-bundle/smartcheck-2.0-jar-with-dependencies.jar!/solidity-rules.xmlruleId: SOLIDITY_ERC20_APPROVE
+patternId: af782c
+severity: 2
+line: 12
+column: 4
+content: functionapprove(addressspender,uint256amount)externalreturns(bool){allowance[tx.origin][spender]=amount;returntrue;}
+
+ruleId: SOLIDITY_ERC20_TRANSFER_SHOULD_THROW
+patternId: 550a42
+severity: 1
+line: 17
+column: 4
+content: functiontransferFrom(addressfrom,addressto,uint256amount)externalreturns(bool){allowance[from][msg.sender]-=amount;balanceOf[from]-=amount;balanceOf[to]+=amount;returntrue;}
+
+ruleId: SOLIDITY_TX_ORIGIN
+patternId: 12e802
+severity: 2
+line: 13
+column: 18
+content: tx.origin
+
+ruleId: SOLIDITY_VISIBILITY
+patternId: 910067
+severity: 1
+line: 8
+column: 4
+content: constructor(uint256supply){balanceOf[msg.sender]=supply;}
+
+SOLIDITY_VISIBILITY :1
+SOLIDITY_ERC20_TRANSFER_SHOULD_THROW :1
+SOLIDITY_TX_ORIGIN :1
+SOLIDITY_ERC20_APPROVE :1

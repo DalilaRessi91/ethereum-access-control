@@ -1,0 +1,45 @@
+[
+  {
+    "detector_name": "balance-relied-on",
+    "impact": "warning",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/balance-relied-on",
+    "detection": {
+      "message": "Use of address.balance",
+      "location": {
+        "path": "/tmp/wake/B7_02_safe/RevenueShare.sol",
+        "relative_path": "RevenueShare.sol",
+        "contract": "RevenueShare",
+        "source_start_line": 24,
+        "source_unit_name": "RevenueShare.sol",
+        "start_offset": 704,
+        "end_offset": 725,
+        "start_line": 27,
+        "start_col": 25,
+        "end_line": 27,
+        "end_col": 46,
+        "source": "\n    function distribute() external {\n        require(msg.sender == owner);\n        uint256 share = address(this).balance / (payees.length + 1);\n        snapshotShare = share;\n        snapshotId += 1;\n        payable(owner).transfer(share);"
+      },
+      "subdetections": [
+        {
+          "message": "In state variable assignment here",
+          "location": {
+            "path": "/tmp/wake/B7_02_safe/RevenueShare.sol",
+            "relative_path": "RevenueShare.sol",
+            "contract": "RevenueShare",
+            "source_start_line": 25,
+            "source_unit_name": "RevenueShare.sol",
+            "start_offset": 757,
+            "end_offset": 778,
+            "start_line": 28,
+            "start_col": 9,
+            "end_line": 28,
+            "end_col": 30,
+            "source": "    function distribute() external {\n        require(msg.sender == owner);\n        uint256 share = address(this).balance / (payees.length + 1);\n        snapshotShare = share;\n        snapshotId += 1;\n        payable(owner).transfer(share);\n    }"
+          }
+        }
+      ]
+    },
+    "suppressed": false
+  }
+]

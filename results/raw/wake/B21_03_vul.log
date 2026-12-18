@@ -1,0 +1,29 @@
+[23:44:12] Found 1 *.sol files in 0.00 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+           Compiled 1 files using 1 solc runs in 0.22 s         compiler.py:1402
+           Processed compilation results in 0.04 s              compiler.py:1667
+           Wrote build artifacts in 0.01 s                      compiler.py:1803
+
+
+╭─ [MEDIUM][LOW] Unsafe usage of tx.origin [tx-origin] ─────────╮
+│   10     }                                                    │
+│   11                                                          │
+│   12     function mint(address to, uint256 amount) external { │
+│ ❱ 13         require(admins[tx.origin], "not admin");         │
+│   14         balanceOf[to] += amount;                         │
+│   15     }                                                    │
+│   16 }                                                        │
+╰─ Coupon.sol ──────────────────────────────────────────────────╯
+
+
+╭─ [WARNING][LOW] Use of tx.origin may interfere with ERC-4337 account abstrac─╮
+│   10     }                                                                   │
+│   11                                                                         │
+│   12     function mint(address to, uint256 amount) external {                │
+│ ❱ 13         require(admins[tx.origin], "not admin");                        │
+│   14         balanceOf[to] += amount;                                        │
+│   15     }                                                                   │
+│   16 }                                                                       │
+╰─ Coupon.sol ─────────────────────────────────────────────────────────────────╯
+exit 3

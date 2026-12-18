@@ -1,0 +1,45 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B43_01_vul/Vault.sol' running (wd: /artifact)
+
+Detector: missing-zero-check
+OwnableBase.__OwnableBase_init(address).owner_ (tool_inputs/v2/B43_01_vul/Vault.sol#417) lacks a zero-check on :
+		- owner = owner_ (tool_inputs/v2/B43_01_vul/Vault.sol#418)
+Vault.withdraw(address).to (tool_inputs/v2/B43_01_vul/Vault.sol#437) lacks a zero-check on :
+		- to.transfer(address(this).balance) (tool_inputs/v2/B43_01_vul/Vault.sol#438)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: assembly
+Address._revert(bytes,string) (tool_inputs/v2/B43_01_vul/Vault.sol#233-245) uses assembly
+	- INLINE ASM (tool_inputs/v2/B43_01_vul/Vault.sol#238-241)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#assembly-usage
+
+Detector: dead-code
+Initializable._disableInitializers() (tool_inputs/v2/B43_01_vul/Vault.sol#389-395) is never used and should be removed
+Initializable._getInitializedVersion() (tool_inputs/v2/B43_01_vul/Vault.sol#400-402) is never used and should be removed
+Initializable._isInitializing() (tool_inputs/v2/B43_01_vul/Vault.sol#407-409) is never used and should be removed
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dead-code
+
+Detector: solc-version
+Version constraint =0.8.19^0.8.1^0.8.2 is too complex.
+It is used by:
+	- =0.8.19^0.8.1^0.8.2 (tool_inputs/v2/B43_01_vul/Vault.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: low-level-calls
+Low level call in Address.sendValue(address,uint256) (tool_inputs/v2/B43_01_vul/Vault.sol#66-71):
+	- (success,None) = recipient.call{value: amount}() (tool_inputs/v2/B43_01_vul/Vault.sol#69)
+Low level call in Address.functionCallWithValue(address,bytes,uint256,string) (tool_inputs/v2/B43_01_vul/Vault.sol#130-139):
+	- (success,returndata) = target.call{value: value}(data) (tool_inputs/v2/B43_01_vul/Vault.sol#137)
+Low level call in Address.functionStaticCall(address,bytes,string) (tool_inputs/v2/B43_01_vul/Vault.sol#157-164):
+	- (success,returndata) = target.staticcall(data) (tool_inputs/v2/B43_01_vul/Vault.sol#162)
+Low level call in Address.functionDelegateCall(address,bytes,string) (tool_inputs/v2/B43_01_vul/Vault.sol#182-189):
+	- (success,returndata) = target.delegatecall(data) (tool_inputs/v2/B43_01_vul/Vault.sol#187)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+
+Detector: naming-convention
+Function OwnableBase.__OwnableBase_init(address) (tool_inputs/v2/B43_01_vul/Vault.sol#417-419) is not in mixedCase
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions
+/artifact/tool_inputs/pairs/B43_01_vul/Vault.sol analyzed (4 contracts with 102 detectors), 12 result(s) found
+exit 255

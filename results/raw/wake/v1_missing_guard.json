@@ -1,0 +1,26 @@
+[
+  {
+    "detector_name": "unused-modifier",
+    "impact": "info",
+    "confidence": "high",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/unused-modifier",
+    "detection": {
+      "message": "Unused modifier",
+      "location": {
+        "path": "/tmp/wake/v1_missing_guard/Example.sol",
+        "relative_path": "Example.sol",
+        "contract": "Example",
+        "source_start_line": 9,
+        "source_unit_name": "Example.sol",
+        "start_offset": 185,
+        "end_offset": 262,
+        "start_line": 12,
+        "start_col": 5,
+        "end_line": 15,
+        "end_col": 6,
+        "source": "        owner = _owner;\n    }\n\n    modifier onlyOwner() {\n        require(msg.sender == owner);\n        _;\n    }"
+      }
+    },
+    "suppressed": false
+  }
+]

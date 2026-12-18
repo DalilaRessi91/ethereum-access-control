@@ -1,0 +1,26 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B12_06_vul/Custody.sol' running (wd: /artifact)
+
+Detector: arbitrary-send-eth
+Custody.withdraw(address,address,uint256) (tool_inputs/v2/B12_06_vul/Custody.sol#11-15) sends eth to arbitrary user
+	Dangerous calls:
+	- to.transfer(amount) (tool_inputs/v2/B12_06_vul/Custody.sol#14)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations
+
+Detector: missing-zero-check
+Custody.withdraw(address,address,uint256).to (tool_inputs/v2/B12_06_vul/Custody.sol#11) lacks a zero-check on :
+		- to.transfer(amount) (tool_inputs/v2/B12_06_vul/Custody.sol#14)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B12_06_vul/Custody.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+/artifact/tool_inputs/pairs/B12_06_vul/Custody.sol analyzed (1 contracts with 102 detectors), 3 result(s) found
+exit 255

@@ -1,0 +1,11 @@
+crytic-compile==0.2.2
+decorator==4.4.2
+networkx==2.5.1
+packaging==26.3
+prettytable==3.18.0
+pycryptodome==4.8.0
+pysha3==1.0.2
+slither-analyzer==0.8.2
+solc-select==1.0.4
+wcwidth==0.9.6
+z3-solver==4.11.2.0

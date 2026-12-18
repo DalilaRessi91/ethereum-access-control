@@ -1,0 +1,32 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B63_01_safe/SwapRouter.sol' running (wd: /artifact)
+
+Detector: unchecked-transfer
+SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/v2/B63_01_safe/SwapRouter.sol#22-28) ignores return value by tokenIn.transferFrom(msg.sender,address(this),amountIn) (tool_inputs/v2/B63_01_safe/SwapRouter.sol#24)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#unchecked-transfer
+
+Detector: unused-return
+SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/v2/B63_01_safe/SwapRouter.sol#22-28) ignores return value by tokenIn.approve(dex,amountIn) (tool_inputs/v2/B63_01_safe/SwapRouter.sol#25)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#unused-return
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B63_01_safe/SwapRouter.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: low-level-calls
+Low level call in SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/v2/B63_01_safe/SwapRouter.sol#22-28):
+	- (ok,None) = dex.call(data) (tool_inputs/v2/B63_01_safe/SwapRouter.sol#26)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+
+Detector: immutable-states
+SwapRouter.owner (tool_inputs/v2/B63_01_safe/SwapRouter.sol#10) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/pairs/B63_01_safe/SwapRouter.sol analyzed (2 contracts with 102 detectors), 5 result(s) found
+exit 255

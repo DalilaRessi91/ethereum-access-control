@@ -1,0 +1,41 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B61_01_safe/Wallet.sol' running (wd: /artifact)
+
+Detector: controlled-delegatecall
+Wallet.fallback() (tool_inputs/v2/B61_01_safe/Wallet.sol#29-32) uses delegatecall to a input-controlled function id
+	- (ok,None) = walletLibrary.delegatecall(msg.data) (tool_inputs/v2/B61_01_safe/Wallet.sol#30)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#controlled-delegatecall
+
+Detector: missing-zero-check
+WalletLibrary.initWallet(address).owner_ (tool_inputs/v2/B61_01_safe/Wallet.sol#7) lacks a zero-check on :
+		- owner = owner_ (tool_inputs/v2/B61_01_safe/Wallet.sol#9)
+WalletLibrary.withdraw(address,uint256).to (tool_inputs/v2/B61_01_safe/Wallet.sol#12) lacks a zero-check on :
+		- to.transfer(amount) (tool_inputs/v2/B61_01_safe/Wallet.sol#14)
+Wallet.constructor(address,address).lib (tool_inputs/v2/B61_01_safe/Wallet.sol#22) lacks a zero-check on :
+		- walletLibrary = lib (tool_inputs/v2/B61_01_safe/Wallet.sol#23)
+Wallet.constructor(address,address).owner_ (tool_inputs/v2/B61_01_safe/Wallet.sol#22) lacks a zero-check on :
+		- owner = owner_ (tool_inputs/v2/B61_01_safe/Wallet.sol#24)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B61_01_safe/Wallet.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: low-level-calls
+Low level call in Wallet.fallback() (tool_inputs/v2/B61_01_safe/Wallet.sol#29-32):
+	- (ok,None) = walletLibrary.delegatecall(msg.data) (tool_inputs/v2/B61_01_safe/Wallet.sol#30)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+
+Detector: immutable-states
+Wallet.owner (tool_inputs/v2/B61_01_safe/Wallet.sol#19) should be immutable 
+Wallet.walletLibrary (tool_inputs/v2/B61_01_safe/Wallet.sol#20) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/pairs/B61_01_safe/Wallet.sol analyzed (2 contracts with 102 detectors), 9 result(s) found
+exit 255

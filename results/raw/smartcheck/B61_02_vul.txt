@@ -1,0 +1,51 @@
+/artifact/tool_inputs/pairs/B61_02_vul/MetaToken.sol
+jar:file:/opt/tools/env/node/node_modules/@smartdec/smartcheck/jdeploy-bundle/smartcheck-2.0-jar-with-dependencies.jar!/solidity-rules.xmlline 5:29 extraneous input 'trustedForwarder' expecting {';', '='}
+line 30:40 extraneous input 'data' expecting {',', ')'}
+ruleId: SOLIDITY_EXTRA_GAS_IN_LOOPS
+patternId: d3j11j
+severity: 1
+line: 31
+column: 8
+content: for(uint256i=0;i<data.length;i++){(boolok,)=address(this).delegatecall(data[i]);require(ok);}
+
+ruleId: SOLIDITY_GAS_LIMIT_IN_LOOPS
+patternId: f6f853
+severity: 2
+line: 31
+column: 8
+content: for(uint256i=0;i<data.length;i++){(boolok,)=address(this).delegatecall(data[i]);require(ok);}
+
+ruleId: SOLIDITY_SHOULD_NOT_BE_VIEW
+patternId: 189abf
+severity: 1
+line: 13
+column: 4
+content: function_msgSender()internalviewreturns(addresssender){if(msg.sender==trustedForwarder&&msg.data.length>=20){assembly{sender:=shr(96,calldataload(sub(calldatasize(),20)))}}else{sender=msg.sender;}}
+
+ruleId: SOLIDITY_UNCHECKED_CALL
+patternId: f39eed
+severity: 3
+line: 32
+column: 40
+content: delegatecall(data[i])
+
+ruleId: SOLIDITY_USING_INLINE_ASSEMBLY
+patternId: 109cd5
+severity: 1
+line: 15
+column: 12
+content: assembly{sender:=shr(96,calldataload(sub(calldatasize(),20)))}
+
+ruleId: SOLIDITY_VISIBILITY
+patternId: 910067
+severity: 1
+line: 8
+column: 4
+content: constructor(addressforwarder,uint256supply){trustedForwarder=forwarder;balanceOf[msg.sender]=supply;}
+
+SOLIDITY_VISIBILITY :1
+SOLIDITY_EXTRA_GAS_IN_LOOPS :1
+SOLIDITY_GAS_LIMIT_IN_LOOPS :1
+SOLIDITY_USING_INLINE_ASSEMBLY :1
+SOLIDITY_UNCHECKED_CALL :1
+SOLIDITY_SHOULD_NOT_BE_VIEW :1

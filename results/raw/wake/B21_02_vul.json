@@ -1,0 +1,50 @@
+[
+  {
+    "detector_name": "tx-origin",
+    "impact": "medium",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#phishing-attacks",
+    "detection": {
+      "message": "Unsafe usage of tx.origin",
+      "location": {
+        "path": "/tmp/wake/B21_02_vul/Governed.sol",
+        "relative_path": "Governed.sol",
+        "contract": "Governed",
+        "source_start_line": 6,
+        "source_unit_name": "Governed.sol",
+        "start_offset": 174,
+        "end_offset": 183,
+        "start_line": 9,
+        "start_col": 17,
+        "end_line": 9,
+        "end_col": 26,
+        "source": "    uint256 public quorum;\n\n    modifier onlyOwner() {\n        require(tx.origin == owner, \"not owner\");\n        _;\n    }"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "tx-origin",
+    "impact": "warning",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#account-abstraction",
+    "detection": {
+      "message": "Use of tx.origin may interfere with ERC-4337 account abstraction",
+      "location": {
+        "path": "/tmp/wake/B21_02_vul/Governed.sol",
+        "relative_path": "Governed.sol",
+        "contract": "Governed",
+        "source_start_line": 6,
+        "source_unit_name": "Governed.sol",
+        "start_offset": 174,
+        "end_offset": 183,
+        "start_line": 9,
+        "start_col": 17,
+        "end_line": 9,
+        "end_col": 26,
+        "source": "    uint256 public quorum;\n\n    modifier onlyOwner() {\n        require(tx.origin == owner, \"not owner\");\n        _;\n    }"
+      }
+    },
+    "suppressed": false
+  }
+]

@@ -1,0 +1,61 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v1/v1_dos_gas/Example.sol' running (wd: /artifact)
+
+Detector: incorrect-exp
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) has bitwise-xor operator ^ instead of the exponentiation operator **: 
+	 - inverse = (3 * denominator) ^ 2 (tool_inputs/v1/v1_dos_gas/Example.sol#259)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-exponentiation
+
+Detector: divide-before-multiply
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (tool_inputs/v1/v1_dos_gas/Example.sol#244)
+	- inverse = (3 * denominator) ^ 2 (tool_inputs/v1/v1_dos_gas/Example.sol#259)
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (tool_inputs/v1/v1_dos_gas/Example.sol#244)
+	- inverse *= 2 - denominator * inverse (tool_inputs/v1/v1_dos_gas/Example.sol#263)
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (tool_inputs/v1/v1_dos_gas/Example.sol#244)
+	- inverse *= 2 - denominator * inverse (tool_inputs/v1/v1_dos_gas/Example.sol#264)
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (tool_inputs/v1/v1_dos_gas/Example.sol#244)
+	- inverse *= 2 - denominator * inverse (tool_inputs/v1/v1_dos_gas/Example.sol#265)
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (tool_inputs/v1/v1_dos_gas/Example.sol#244)
+	- inverse *= 2 - denominator * inverse (tool_inputs/v1/v1_dos_gas/Example.sol#266)
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (tool_inputs/v1/v1_dos_gas/Example.sol#244)
+	- inverse *= 2 - denominator * inverse (tool_inputs/v1/v1_dos_gas/Example.sol#267)
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (tool_inputs/v1/v1_dos_gas/Example.sol#244)
+	- inverse *= 2 - denominator * inverse (tool_inputs/v1/v1_dos_gas/Example.sol#268)
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) performs a multiplication on the result of a division:
+	- prod0 = prod0 / twos (tool_inputs/v1/v1_dos_gas/Example.sol#247)
+	- result = prod0 * inverse (tool_inputs/v1/v1_dos_gas/Example.sol#274)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#divide-before-multiply
+
+Detector: assembly
+Math.mulDiv(uint256,uint256,uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#198-277) uses assembly
+	- INLINE ASM (tool_inputs/v1/v1_dos_gas/Example.sol#205-209)
+	- INLINE ASM (tool_inputs/v1/v1_dos_gas/Example.sol#228-235)
+	- INLINE ASM (tool_inputs/v1/v1_dos_gas/Example.sol#242-251)
+Strings.toString(uint256) (tool_inputs/v1/v1_dos_gas/Example.sol#568-588) uses assembly
+	- INLINE ASM (tool_inputs/v1/v1_dos_gas/Example.sol#574-576)
+	- INLINE ASM (tool_inputs/v1/v1_dos_gas/Example.sol#580-582)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#assembly-usage
+
+Detector: dead-code
+AccessControl._setRoleAdmin(bytes32,bytes32) (tool_inputs/v1/v1_dos_gas/Example.sol#844-848) is never used and should be removed
+AccessControl._setupRole(bytes32,address) (tool_inputs/v1/v1_dos_gas/Example.sol#835-837) is never used and should be removed
+Context._contextSuffixLength() (tool_inputs/v1/v1_dos_gas/Example.sol#27-29) is never used and should be removed
+Context._msgData() (tool_inputs/v1/v1_dos_gas/Example.sol#23-25) is never used and should be removed
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dead-code
+
+Detector: solc-version
+Version constraint ^0.8.0^0.8.20 is too complex.
+It is used by:
+	- ^0.8.0^0.8.20 (tool_inputs/v1/v1_dos_gas/Example.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+/artifact/tool_inputs/dlt/v1_dos_gas/Example.sol analyzed (9 contracts with 102 detectors), 16 result(s) found
+exit 255

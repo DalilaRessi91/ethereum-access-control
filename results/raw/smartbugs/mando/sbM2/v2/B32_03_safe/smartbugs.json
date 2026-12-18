@@ -1,0 +1,63 @@
+{
+    "debug": {
+        "sb_bin_log": [
+            "/app/inference.sh /sb/Proxy.sol -b access_control,arithmetic,denial_of_service,front_running,reentrancy,time_manipulation,unchecked_low_level_calls -t 3000"
+        ]
+    },
+    "docker": {
+        "command": null,
+        "detach": true,
+        "entrypoint": "'/sb/bin/do_solidity.sh' '/sb/Proxy.sol' '3000' '/sb/bin' '1'",
+        "image": "smartbugs/mando:0.1",
+        "mem_limit": "5g",
+        "network": "none",
+        "user": 0,
+        "volumes": {
+            "/var/folders/wm/j8718kpn1fxf8b0tct1fkykr0000gn/T/tmpmc6wosgk": {
+                "bind": "/sb",
+                "mode": "rw"
+            }
+        }
+    },
+    "filename": "v2/B32_03_safe/Proxy.sol",
+    "platform": {
+        "cpu": "Apple M3",
+        "host": "secret_6ea1",
+        "machine": "arm64",
+        "python": "3.12.2.final.0 (64 bit)",
+        "release": "23.6.0",
+        "smartbugs": "2.2.0",
+        "system": "Darwin",
+        "user": "secret_3061",
+        "version": "Darwin Kernel Version 23.6.0: Fri Jul  5 17:56:39 PDT 2024; root:xnu-10063.141.1~2/RELEASE_ARM64_T8122"
+    },
+    "result": {
+        "duration": 1.879870891571045,
+        "exit_code": 1,
+        "logs": "result.log",
+        "output": null,
+        "start": 1797410469.404489
+    },
+    "runid": "sbM2",
+    "solc": "0.8.19",
+    "tool": {
+        "bin": "scripts",
+        "command": null,
+        "cpu_quota": null,
+        "entrypoint": "'$BIN/do_solidity.sh' '$FILENAME' '$TIMEOUT' '$BIN' '$MAIN'",
+        "env": null,
+        "envsecret": null,
+        "id": "mando",
+        "image": "smartbugs/mando:0.1",
+        "info": "The MANDO project is an open-source research initiative that endeavors to acquire an understanding of the structures of diverse smart contract graphs. The project's primary objective is to detect vulnerabilities in the source code and bytecode of smart contracts, both at the coarse-grained contract-level and fine-grained line-level, with a high degree of accuracy. The core engines of the MANDO project are constructed on the foundation of state-of-the-art heterogeneous deep graph learning methodologies.",
+        "mem_limit": null,
+        "mode": "solidity",
+        "name": "Mando",
+        "network": null,
+        "origin": "https://github.com/stephan-klein/ge-sc-machine, forked from https://github.com/MANDO-Project/ge-sc-machine.git",
+        "output": "/app/output.json",
+        "parser": "parser.py",
+        "solc": true,
+        "version": "0.1"
+    }
+}

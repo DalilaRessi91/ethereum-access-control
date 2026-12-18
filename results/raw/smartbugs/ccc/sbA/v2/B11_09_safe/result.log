@@ -1,0 +1,16 @@
+Directories in use:
+home:         /var/lib/neo4j
+config:       /etc/neo4j
+logs:         /var/log/neo4j
+plugins:      /var/lib/neo4j/plugins
+import:       /var/lib/neo4j/import
+data:         /var/lib/neo4j/data
+certificates: /var/lib/neo4j/certificates
+licenses:     /var/lib/neo4j/licenses
+run:          /var/lib/neo4j/run
+Starting Neo4j.
+Started neo4j (pid:61). It is available at http://localhost:7474
+There may be a short delay until the server is ready.
+/sb/Wallet.sol
+23:34:18.505 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.frontends.Handler - /sb/Wallet.sol:2:1: Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)
+23:34:26.448 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Wallet.sol:15:9: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.transfer. Falling back to the default (current) scope

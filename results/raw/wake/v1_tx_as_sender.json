@@ -1,0 +1,50 @@
+[
+  {
+    "detector_name": "tx-origin",
+    "impact": "medium",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#phishing-attacks",
+    "detection": {
+      "message": "Unsafe usage of tx.origin",
+      "location": {
+        "path": "/tmp/wake/v1_tx_as_sender/Example.sol",
+        "relative_path": "Example.sol",
+        "contract": "Example",
+        "source_start_line": 9,
+        "source_unit_name": "Example.sol",
+        "start_offset": 311,
+        "end_offset": 320,
+        "start_line": 12,
+        "start_col": 19,
+        "end_line": 12,
+        "end_col": 28,
+        "source": "    }\n\n    function transferTo(address to, uint256 amount) public {\n        _transfer(tx.origin, to, amount);\n    }\n\n    function _transfer(address from, address to, uint256 amount) internal {"
+      }
+    },
+    "suppressed": false
+  },
+  {
+    "detector_name": "tx-origin",
+    "impact": "warning",
+    "confidence": "low",
+    "uri": "https://ack3.ai/wake/docs/5.0.0/static-analysis/detectors/tx-origin#account-abstraction",
+    "detection": {
+      "message": "Use of tx.origin may interfere with ERC-4337 account abstraction",
+      "location": {
+        "path": "/tmp/wake/v1_tx_as_sender/Example.sol",
+        "relative_path": "Example.sol",
+        "contract": "Example",
+        "source_start_line": 9,
+        "source_unit_name": "Example.sol",
+        "start_offset": 311,
+        "end_offset": 320,
+        "start_line": 12,
+        "start_col": 19,
+        "end_line": 12,
+        "end_col": 28,
+        "source": "    }\n\n    function transferTo(address to, uint256 amount) public {\n        _transfer(tx.origin, to, amount);\n    }\n\n    function _transfer(address from, address to, uint256 amount) internal {"
+      }
+    },
+    "suppressed": false
+  }
+]

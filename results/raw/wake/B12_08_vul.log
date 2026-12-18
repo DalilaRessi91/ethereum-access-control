@@ -1,0 +1,8 @@
+[00:08:02] Found 1 *.sol files in 0.01 s                           detect.py:728
+           Failed to load previous build artifacts               compiler.py:911
+Compiling 1 files using 1 solc runs ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+[00:08:03] Compiled 1 files using 1 solc runs in 0.70 s         compiler.py:1402
+           Processed compilation results in 0.07 s              compiler.py:1667
+           Wrote build artifacts in 0.02 s                      compiler.py:1803
+No detections found
+exit 0

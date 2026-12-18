@@ -1,0 +1,35 @@
+
+------------------------
+# Configuration
+------------------------
+Root - /tmp/B12_05_vul
+Source - /tmp/B12_05_vul
+Remappings - []
+EVM version - prague
+------------------------
+# Source Scope
+------------------------
+Include Filepaths Containing - [
+    "Payroll.sol",
+]
+Exclude Filepaths Containing - No specific criteria.
+Auto Excluding Files - [
+    "lib",
+    "test",
+    "script",
+]
+------------------------
+# Compiling Abstract Syntax Trees
+------------------------
+Ingesting 1 compiled files [solc : v0.8.19]
+------------------------
+# Scanning Contracts
+------------------------
+Running 88 detectors
+Detectors run, printing report.
+Report printed to /out/B12_05_vul.json
+
+🛡️ Together we make Solidity safer.
+✨ Support open-source security — star Aderyn:
+https://github.com/Cyfrin/aderyn
+exit 0

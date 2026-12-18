@@ -1,0 +1,36 @@
+Directories in use:
+home:         /var/lib/neo4j
+config:       /etc/neo4j
+logs:         /var/log/neo4j
+plugins:      /var/lib/neo4j/plugins
+import:       /var/lib/neo4j/import
+data:         /var/lib/neo4j/data
+certificates: /var/lib/neo4j/certificates
+licenses:     /var/lib/neo4j/licenses
+run:          /var/lib/neo4j/run
+Starting Neo4j.
+Started neo4j (pid:59). It is available at http://localhost:7474
+There may be a short delay until the server is ready.
+/sb/Example.sol
+23:34:29.868 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.frontends.Handler - /sb/Example.sol:2:1: Parsing of type class SolidityParser$PragmaDirectiveContext is not supported (yet)
+23:34:56.144 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:570:30: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.log10. Falling back to the default (current) scope
+23:34:56.187 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:594:71: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.abs. Falling back to the default (current) scope
+23:34:56.194 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:594:23: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.encodePacked. Falling back to the default (current) scope
+23:34:56.195 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:594:71: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.abs. Falling back to the default (current) scope
+23:34:56.198 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:594:71: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.abs. Falling back to the default (current) scope
+23:34:56.200 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:602:39: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.log256. Falling back to the default (current) scope
+23:34:56.291 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:602:39: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.log256. Falling back to the default (current) scope
+23:34:56.428 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:708:67: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.supportsInterface. Falling back to the default (current) scope
+23:34:56.566 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:745:25: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.toHexString. Falling back to the default (current) scope
+23:34:56.568 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:743:25: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.toHexString. Falling back to the default (current) scope
+23:34:56.575 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:741:21: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.encodePacked. Falling back to the default (current) scope
+23:34:56.838 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:745:25: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.toHexString. Falling back to the default (current) scope
+23:34:56.841 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:743:25: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.toHexString. Falling back to the default (current) scope
+23:34:56.848 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:741:21: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.encodePacked. Falling back to the default (current) scope
+23:34:56.850 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:743:25: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.toHexString. Falling back to the default (current) scope
+23:34:56.850 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:745:25: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.toHexString. Falling back to the default (current) scope
+23:34:57.252 [ForkJoinPool.commonPool-worker-1] ERROR de.fraunhofer.aisec.cpg.ScopeManager - /sb/Example.sol:897:9: Could not find the scope UNKNOWN needed to resolve the call UNKNOWN.push. Falling back to the default (current) scope
+Running checks
+AccessControlSelfdestructCheck took 39868 ms
+CallReturnCheck took 28849 ms
+AccessControlLogicCheck took 18502 ms

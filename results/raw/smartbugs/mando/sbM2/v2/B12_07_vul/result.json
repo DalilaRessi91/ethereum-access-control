@@ -1,0 +1,16 @@
+{
+    "errors": [
+        "EXIT_CODE_1"
+    ],
+    "fails": [
+        "error parsing results: Expecting value: line 1 column 1 (char 0)",
+        "exception (ValueError: Failed to generate CFG for /sb/Marketplace.sol)"
+    ],
+    "findings": [],
+    "infos": [],
+    "parser": {
+        "id": "mando",
+        "mode": "solidity",
+        "version": "2023/08/01"
+    }
+}

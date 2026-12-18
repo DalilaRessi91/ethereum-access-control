@@ -1,0 +1,26 @@
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /artifact)
+'forge config --json' running
+'forge build --build-info --deny never tool_inputs/v2/B41_01_safe/RewardPool.sol' running (wd: /artifact)
+
+Detector: missing-zero-check
+RewardPool.constructor(address).owner_ (tool_inputs/v2/B41_01_safe/RewardPool.sol#7) lacks a zero-check on :
+		- owner = owner_ (tool_inputs/v2/B41_01_safe/RewardPool.sol#8)
+RewardPool.sweep(address).to (tool_inputs/v2/B41_01_safe/RewardPool.sol#13) lacks a zero-check on :
+		- to.transfer(address(this).balance) (tool_inputs/v2/B41_01_safe/RewardPool.sol#15)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+
+Detector: solc-version
+Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- 0.8.19 (tool_inputs/v2/B41_01_safe/RewardPool.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+
+Detector: immutable-states
+RewardPool.owner (tool_inputs/v2/B41_01_safe/RewardPool.sol#5) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+/artifact/tool_inputs/pairs/B41_01_safe/RewardPool.sol analyzed (1 contracts with 102 detectors), 4 result(s) found
+exit 255

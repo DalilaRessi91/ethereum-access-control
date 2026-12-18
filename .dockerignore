@@ -1,0 +1,9 @@
+benchmark/lib
+benchmark/out
+benchmark/cache
+results
+tool_inputs
+empirical/reference/sol_file_list.txt
+empirical/*.sqlite
+llm
+.git

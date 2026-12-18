@@ -1,0 +1,283 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "to",
+            "source_mapping": {
+              "start": 240,
+              "length": 18,
+              "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "is_dependency": false,
+              "lines": [
+                12
+              ],
+              "starting_column": 21,
+              "ending_column": 39
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "redeem",
+                "source_mapping": {
+                  "start": 224,
+                  "length": 522,
+                  "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Voucher",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 691,
+                      "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                      "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "redeem(address,uint256,bytes)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "to.transfer(amount)",
+            "source_mapping": {
+              "start": 720,
+              "length": 19,
+              "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "is_dependency": false,
+              "lines": [
+                19
+              ],
+              "starting_column": 9,
+              "ending_column": 28
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "redeem",
+                "source_mapping": {
+                  "start": 224,
+                  "length": 522,
+                  "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Voucher",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 691,
+                      "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                      "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                      "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "redeem(address,uint256,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Voucher.redeem(address,uint256,bytes).to (tool_inputs/pairs/B5_05_vul/Voucher.sol#12) lacks a zero-check on :\n\t\t- to.transfer(amount) (tool_inputs/pairs/B5_05_vul/Voucher.sol#19)\n",
+        "markdown": "[Voucher.redeem(address,uint256,bytes).to](tool_inputs/pairs/B5_05_vul/Voucher.sol#L12) lacks a zero-check on :\n\t\t- [to.transfer(amount)](tool_inputs/pairs/B5_05_vul/Voucher.sol#L19)\n",
+        "first_markdown_element": "tool_inputs/pairs/B5_05_vul/Voucher.sol#L12",
+        "id": "94d9cee6f36529c4308ea4011ea8a7e41c1ec5b804fce079eaa6b637eefad920",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "0.8.19",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "0.8",
+                ".19"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- VerbatimInvalidDeduplication\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess.\nIt is used by:\n\t- 0.8.19 (tool_inputs/pairs/B5_05_vul/Voucher.sol#2)\n",
+        "markdown": "Version constraint 0.8.19 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- VerbatimInvalidDeduplication\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess.\nIt is used by:\n\t- [0.8.19](tool_inputs/pairs/B5_05_vul/Voucher.sol#L2)\n",
+        "first_markdown_element": "tool_inputs/pairs/B5_05_vul/Voucher.sol#L2",
+        "id": "dc932945c85ace8e02962069bc320cd97d5ade54e020bd05aa5c06a38f496eef",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "signer",
+            "source_mapping": {
+              "start": 80,
+              "length": 21,
+              "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+              "is_dependency": false,
+              "lines": [
+                5
+              ],
+              "starting_column": 5,
+              "ending_column": 26
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Voucher",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 691,
+                  "filename_relative": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "filename_absolute": "/artifact/tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "filename_short": "tool_inputs/pairs/B5_05_vul/Voucher.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              }
+            }
+          }
+        ],
+        "description": "Voucher.signer (tool_inputs/pairs/B5_05_vul/Voucher.sol#5) should be immutable \n",
+        "markdown": "[Voucher.signer](tool_inputs/pairs/B5_05_vul/Voucher.sol#L5) should be immutable \n",
+        "first_markdown_element": "tool_inputs/pairs/B5_05_vul/Voucher.sol#L5",
+        "id": "6a7131cf6ef95be3cbe1e7f784105c38bacbbf1b95404eb3f1a3e4292f342415",
+        "check": "immutable-states",
+        "impact": "Optimization",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable"
+      }
+    ]
+  }
+}

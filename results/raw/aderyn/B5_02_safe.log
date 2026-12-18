@@ -1,0 +1,35 @@
+
+------------------------
+# Configuration
+------------------------
+Root - /tmp/B5_02_safe
+Source - /tmp/B5_02_safe
+Remappings - []
+EVM version - prague
+------------------------
+# Source Scope
+------------------------
+Include Filepaths Containing - [
+    "PermitToken.sol",
+]
+Exclude Filepaths Containing - No specific criteria.
+Auto Excluding Files - [
+    "lib",
+    "test",
+    "script",
+]
+------------------------
+# Compiling Abstract Syntax Trees
+------------------------
+Ingesting 1 compiled files [solc : v0.8.19]
+------------------------
+# Scanning Contracts
+------------------------
+Running 88 detectors
+Detectors run, printing report.
+Report printed to /out/B5_02_safe.json
+
+🛡️ Together we make Solidity safer.
+✨ Support open-source security — star Aderyn:
+https://github.com/Cyfrin/aderyn
+exit 0
