@@ -16,6 +16,10 @@ contract Pool is Base {
     uint256 public fee;
     bool internal poolInitialized;
 
+    constructor(address owner_, uint256 fee_) {
+        initialize(owner_, fee_);
+    }
+
     function initialize(address owner_, uint256 fee_) public {
         require(!poolInitialized, "initialized");
         poolInitialized = true;

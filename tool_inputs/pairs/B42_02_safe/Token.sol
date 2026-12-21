@@ -6,7 +6,11 @@ contract Token {
     address public minter;
     mapping(address => uint256) public balanceOf;
 
-    function init(address minter_, uint256 supply) external {
+    constructor(address minter_, uint256 supply) {
+        init(minter_, supply);
+    }
+
+    function init(address minter_, uint256 supply) public {
         require(!initialized, "already initialized");
         initialized = true;
         minter = minter_;

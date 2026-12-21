@@ -4,7 +4,11 @@ pragma solidity 0.8.19;
 contract Treasury {
     address public owner;
 
-    function initialize(address owner_) external {
+    constructor(address owner_) {
+        initialize(owner_);
+    }
+
+    function initialize(address owner_) public {
         require(owner == address(0), "initialized");
         owner = owner_;
     }

@@ -79,7 +79,7 @@ MAIN_V1 = {
  "tx_origin/tx_authorization.sol": "Example", "visibility/function_visibility.sol": "Example",
  "visibility/variable_visibility.sol": "SecretStore",
 }
-MAIN_OVERRIDE = {"B41_02": "UserVault", "B61_01": "Wallet"}
+MAIN_OVERRIDE = {}
 
 if __name__ == "__main__":
     rows = []
@@ -93,6 +93,12 @@ if __name__ == "__main__":
             cid = f'{m["case_id"]}_{kind}'
             ok = emit("pairs", cid, "benchmark/" + m[kind + "_file"], main, "default")
             rows.append(("pairs", cid, kind, main, "benchmark/" + m[kind + "_file"], ok))
+        if m.get("shared_file"):  # compositional case: the contract shared by both systems is a separate input
+            src = open(os.path.join(BENCH, m["shared_file"])).read()
+            smain = re.search(r"^contract\s+(\w+)", src, re.M).group(1)
+            cid = f'{m["case_id"]}_proxy'
+            ok = emit("pairs", cid, "benchmark/" + m["shared_file"], smain, "default")
+            rows.append(("pairs", cid, "shared", smain, "benchmark/" + m["shared_file"], ok))
     if CHECK:
         print(len(rows), "inputs;", len(MISMATCH), "files differ from the current sources and artifacts")
         for m in MISMATCH:

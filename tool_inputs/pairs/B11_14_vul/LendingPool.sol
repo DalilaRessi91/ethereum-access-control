@@ -213,7 +213,7 @@ abstract contract Pausable is Context {
     }
 }
 
-// src/v2/B1_1/B11_14_vul.sol
+// src/pairs/B1_1/B11_14_vul.sol
 
 contract LendingPool is Ownable, Pausable {
     mapping(address => uint256) public deposits;
@@ -222,8 +222,8 @@ contract LendingPool is Ownable, Pausable {
         deposits[_msgSender()] += msg.value;
     }
 
-    function borrow(uint256 amount) external whenNotPaused {
-        require(amount <= address(this).balance / 10);
+    function withdraw(uint256 amount) external whenNotPaused {
+        deposits[_msgSender()] -= amount;
         payable(_msgSender()).transfer(amount);
     }
 

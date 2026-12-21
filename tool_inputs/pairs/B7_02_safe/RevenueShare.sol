@@ -5,7 +5,7 @@ contract RevenueShare {
     address public owner;
     address[] public payees;
     mapping(address => bool) public registered;
-    mapping(address => uint256) public owed;
+    mapping(address => uint256) public joinedAt;
     uint256 public snapshotShare;
     uint256 public snapshotId;
     mapping(address => uint256) public claimedSnapshot;
@@ -19,6 +19,7 @@ contract RevenueShare {
     function register() external {
         require(!registered[msg.sender]);
         registered[msg.sender] = true;
+        joinedAt[msg.sender] = snapshotId;
         payees.push(msg.sender);
     }
 
@@ -31,7 +32,7 @@ contract RevenueShare {
     }
 
     function claim() external {
-        require(registered[msg.sender] && claimedSnapshot[msg.sender] < snapshotId);
+        require(registered[msg.sender] && joinedAt[msg.sender] < snapshotId && claimedSnapshot[msg.sender] < snapshotId);
         claimedSnapshot[msg.sender] = snapshotId;
         payable(msg.sender).transfer(snapshotShare);
     }

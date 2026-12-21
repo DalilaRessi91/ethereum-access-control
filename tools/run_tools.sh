@@ -8,7 +8,9 @@ IN=$ROOT/tool_inputs; RAW=$ROOT/results/raw
 TOOLS=${*:-slither semgrep solhint smartcheck mythril aderyn wake somo achecker}
 lim() { local s=$1; shift; perl -e 'alarm shift; exec @ARGV' "$s" "$@"; }   # time limit in seconds
 solc_of() { if grep -q "pragma solidity 0.4\|pragma solidity ^0.4" "$1"; then echo 0.4.24; elif grep -q "\^0.8.20" "$1"; then echo 0.8.20; else echo 0.8.19; fi; }
-inputs() { ls -d "$IN"/dlt/* "$IN"/pairs/*; }
+# SHARD=k/n runs only every n-th input starting from the k-th (k = 0..n-1), to split a slow tool over containers.
+shard() { if [ -n "${SHARD:-}" ]; then awk -v k="${SHARD%/*}" -v n="${SHARD#*/}" '(NR-1) % n == k'; else cat; fi; }
+inputs() { ls -d "$IN"/dlt/* "$IN"/pairs/* | shard; }
 
 for tool in $TOOLS; do
   O=$RAW/$tool; mkdir -p "$O"
@@ -34,7 +36,7 @@ for tool in $TOOLS; do
       printf '{"ContractName": "%s", "CompilerVersion": "%s"}' "$(basename "$f" .sol)" "$v" > "$O/$id.setting.json"
       (cd "$E/SoMo" && PATH="$E/somo/bin:$PATH" lim 900 "$E/somo/bin/python" somo -c "$f" -s "$O/$id.setting.json" > "$O/$id.txt" 2>&1; echo "exit $?" >> "$O/$id.txt"); done ;;
   achecker) # runtime bytecode; 900 s per input, inputs that time out are retried once with 2700 s
-      for d in "$IN"/dlt_bin/* "$IN"/pairs_bin/*; do id=$(basename "$d"); f=$(ls "$d"/*.rt.hex 2>/dev/null) || continue
+      for d in $(ls -d "$IN"/dlt_bin/* "$IN"/pairs_bin/* | shard); do id=$(basename "$d"); f=$(ls "$d"/*.rt.hex 2>/dev/null) || continue
         if [ ! -f "$O/$id.txt" ] || { grep -q "^exit 142" "$O/$id.txt" && [ ! -f "$O/$id.retried" ]; }; then
           s=900; [ -f "$O/$id.txt" ] && { s=2700; touch "$O/$id.retried"; }
           (cd "$E/AChecker" && lim $s "$E/achecker/bin/python" bin/achecker.py -f "$f" -b -m 4 > "$O/$id.txt" 2>&1; echo "exit $?" >> "$O/$id.txt"); fi; done ;;

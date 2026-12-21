@@ -409,7 +409,7 @@ abstract contract Initializable {
     }
 }
 
-// src/v2/B4_3/B43_01_safe.sol
+// src/pairs/B4_3/B43_01_safe.sol
 
 contract OwnableBase is Initializable {
     address public owner;
@@ -427,7 +427,11 @@ contract OwnableBase is Initializable {
 contract Vault is OwnableBase {
     uint256 public cap;
 
-    function initialize(address owner_, uint256 cap_) external initializer {
+    constructor(address owner_, uint256 cap_) {
+        initialize(owner_, cap_);
+    }
+
+    function initialize(address owner_, uint256 cap_) public initializer {
         __OwnableBase_init(owner_);
         cap = cap_;
     }
