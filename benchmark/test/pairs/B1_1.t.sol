@@ -214,8 +214,9 @@ contract B1_1bTest is ACTest {
 
     // 12 generic parameter write: the reward rate drives payouts
     function _a12(address payable t) internal returns (bool) {
+        vm.deal(attacker, 1 ether);
         vm.startPrank(attacker);
-        bool ok = _call(t, abi.encodeWithSignature("stake()"));
+        (bool ok,) = t.call{value: 1 ether}(abi.encodeWithSignature("stake()"));
         vm.roll(block.number + 1);
         ok = ok && _call(t, abi.encodeWithSignature("setRewardPerBlock(uint256)", 5 ether)) && _call(t, abi.encodeWithSignature("claim()"));
         vm.stopPrank();
@@ -246,9 +247,9 @@ contract B1_1bTest is ACTest {
         vm.deal(bob, 10 ether); vm.prank(bob); V14(t).deposit{value: 10 ether}();
         vm.prank(alice); V14(t).pause();
         vm.startPrank(attacker);
-        bool ok = _call(t, abi.encodeWithSignature("unpause()")) && _call(t, abi.encodeWithSignature("borrow(uint256)", 1 ether));
+        bool ok = _call(t, abi.encodeWithSignature("unpause()"));
         vm.stopPrank();
-        return ok && attacker.balance == 1 ether;
+        return ok && !V14(t).paused();   // the emergency stop is lifted by an unauthorized caller
     }
     function test_B11_14_exploit_vul() public { vm.prank(alice); assertTrue(_a14(address(new V14()))); }
     function test_B11_14_exploit_safe() public { vm.prank(alice); assertFalse(_a14(address(new S14()))); }

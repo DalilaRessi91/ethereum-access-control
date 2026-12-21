@@ -5,7 +5,11 @@ contract Treasury {
     address public owner;
     bool private initialized;
 
-    function initialize(address owner_) external {
+    constructor(address owner_) {
+        initialize(owner_);
+    }
+
+    function initialize(address owner_) public {
         require(!initialized, "initialized");
         initialized = true;
         owner = owner_;

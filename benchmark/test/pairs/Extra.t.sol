@@ -63,4 +63,25 @@ contract ExtraTest is ACTest {
     }
     function test_B7_03_legit_vul() public { vm.prank(alice); V703 v = new V703(); vm.deal(bob, 1 ether); vm.prank(bob); v.deposit{value: 1 ether}(); vm.prank(bob); v.requestWithdrawal(1 ether); vm.prank(alice); v.processQueue(); assertEq(bob.balance, 1 ether); }
     function test_B7_03_legit_safe() public { vm.prank(alice); S703 s = new S703(); vm.deal(bob, 1 ether); vm.prank(bob); s.deposit{value: 1 ether}(); vm.prank(bob); s.requestWithdrawal(1 ether); vm.prank(alice); s.processQueue(10); assertEq(bob.balance, 1 ether); }
+    function test_B7_03_revertingrecipient_safe() public {
+        vm.prank(alice); S703 s = new S703();
+        RevertingRequester r = new RevertingRequester(); vm.deal(address(r), 1 ether); r.request(address(s));
+        vm.deal(bob, 1 ether); vm.prank(bob); s.deposit{value: 1 ether}(); vm.prank(bob); s.requestWithdrawal(1 ether);
+        vm.prank(alice); s.processQueue(10);
+        assertEq(bob.balance, 1 ether);
+        assertEq(s.deposits(address(r)), 1 ether); // the failed payment is credited back
+    }
+}
+
+contract RevertingRequester {
+    function request(address q) external {
+        WithdrawalQueueLike(q).deposit{value: 1 ether}();
+        WithdrawalQueueLike(q).requestWithdrawal(1 ether);
+    }
+    receive() external payable { revert(); }
+}
+
+interface WithdrawalQueueLike {
+    function deposit() external payable;
+    function requestWithdrawal(uint256 amount) external;
 }

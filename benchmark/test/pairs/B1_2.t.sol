@@ -12,8 +12,8 @@ import {Ownable2 as V04} from "../../src/pairs/B1_2/B12_04_vul.sol";
 import {Ownable2 as S04} from "../../src/pairs/B1_2/B12_04_safe.sol";
 import {Payroll as V05} from "../../src/pairs/B1_2/B12_05_vul.sol";
 import {Payroll as S05} from "../../src/pairs/B1_2/B12_05_safe.sol";
-import {Custody as V06} from "../../src/pairs/B1_2/B12_06_vul.sol";
-import {Custody as S06} from "../../src/pairs/B1_2/B12_06_safe.sol";
+import {Custody as V06} from "../../src/pairs/B1_1/B11_38_vul.sol";
+import {Custody as S06} from "../../src/pairs/B1_1/B11_38_safe.sol";
 import {Marketplace as V07} from "../../src/pairs/B1_2/B12_07_vul.sol";
 import {Marketplace as S07} from "../../src/pairs/B1_2/B12_07_safe.sol";
 
@@ -62,14 +62,14 @@ contract B1_2Test is ACTest {
     function test_B12_05_legit_vul() public { vm.prank(alice); V05 v = new V05{value: 2 ether}(); _l05(address(v)); }
     function test_B12_05_legit_safe() public { vm.prank(alice); S05 s = new S05{value: 2 ether}(); _l05(address(s)); }
 
-    // 06 identity taken from a caller-supplied parameter
+    // B11_38 (B.1.1): no check binds the debited account to the caller
     function _setup06(address t) internal { vm.deal(bob, 3 ether); vm.prank(bob); V06(t).deposit{value: 3 ether}(); }
     function _a06(address t) internal returns (bool) { _setup06(t); vm.prank(attacker); return _call(t, abi.encodeWithSignature("withdraw(address,address,uint256)", bob, attacker, 3 ether)) && attacker.balance == 3 ether; }
     function _l06(address t) internal { _setup06(t); vm.prank(bob); V06(t).withdraw(bob, payable(bob), 1 ether); assertEq(bob.balance, 1 ether); }
-    function test_B12_06_exploit_vul() public { assertTrue(_a06(address(new V06()))); }
-    function test_B12_06_exploit_safe() public { assertFalse(_a06(address(new S06()))); }
-    function test_B12_06_legit_vul() public { _l06(address(new V06())); }
-    function test_B12_06_legit_safe() public { _l06(address(new S06())); }
+    function test_B11_38_exploit_vul() public { assertTrue(_a06(address(new V06()))); }
+    function test_B11_38_exploit_safe() public { assertFalse(_a06(address(new S06()))); }
+    function test_B11_38_legit_vul() public { _l06(address(new V06())); }
+    function test_B11_38_legit_safe() public { _l06(address(new S06())); }
 
     // 07 guard checks a role anyone can obtain
     function _a07(address t) internal returns (bool) {

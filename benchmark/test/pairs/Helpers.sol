@@ -17,7 +17,7 @@ contract MockPool {
     function flash(address recipient, uint256 amount, bytes calldata data) external {
         uint256 before = token.balanceOf(address(this));
         token.transfer(recipient, amount);
-        IFlashCallback(recipient).flashCallback(1, data);
+        IFlashCallback(msg.sender).flashCallback(1, data); // calls back the initiator, as Uniswap V3 does
         require(token.balanceOf(address(this)) >= before + 1, "not repaid");
     }
 }

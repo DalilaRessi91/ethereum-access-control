@@ -1,11 +1,11 @@
-# Paired benchmark (62 vulnerable/safe pairs). Run: forge test
+# Paired benchmark (117 vulnerable/safe pairs; 4 superseded pairs kept in src and tests). Run: forge test
 [profile.default]
 src = "src/pairs"
 test = "test/pairs"
 libs = ["lib"]
 out = "out/pairs"
 cache_path = "cache/pairs"
-evm_version = "paris"
+evm_version = "paris"   # compile target; `make test` runs the PoCs on the Prague hard fork
 auto_detect_solc = true
 optimizer = false
 remappings = ["@openzeppelin/=lib/openzeppelin-contracts/", "forge-std/=lib/forge-std/src/"]

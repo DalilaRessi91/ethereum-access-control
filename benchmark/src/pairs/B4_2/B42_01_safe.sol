@@ -6,7 +6,11 @@ contract Staking {
     uint256 public rewardRate;
     bool private initialized;
 
-    function initialize(address owner_, uint256 rate) external {
+    constructor(address owner_, uint256 rate) {
+        initialize(owner_, rate);
+    }
+
+    function initialize(address owner_, uint256 rate) public {
         require(!initialized);
         initialized = true;
         owner = owner_;

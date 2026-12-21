@@ -2,8 +2,9 @@
 pragma solidity 0.8.19;
 
 import "./Helpers.sol";
-import {Wallet as V6101W, WalletLibrary as V6101L} from "../../src/pairs/B6_1/B61_01_vul.sol";
-import {Wallet as S6101W, WalletLibrary as S6101L} from "../../src/pairs/B6_1/B61_01_safe.sol";
+import {Wallet as W6101} from "../../src/pairs/B6_1/B61_01_proxy.sol";
+import {WalletLibrary as V6101L} from "../../src/pairs/B6_1/B61_01_vul.sol";
+import {WalletLibrary as S6101L} from "../../src/pairs/B6_1/B61_01_safe.sol";
 import {MetaToken as V6102} from "../../src/pairs/B6_1/B61_02_vul.sol";
 import {MetaToken as S6102} from "../../src/pairs/B6_1/B61_02_safe.sol";
 import {ModularWallet as V6201} from "../../src/pairs/B6_2/B62_01_vul.sol";
@@ -37,11 +38,13 @@ contract TokenThief {
 contract B6B7Test is ACTest {
     function _call(address t, bytes memory d) internal returns (bool ok) { (ok,) = t.call(d); }
 
-    // ---- B.6.1-01 Parity-style forwarding to an unprotected library initializer ----
+    // ---- B.6.1-01 Parity-style system: the same wallet forwards any call data by delegatecall ----
+    // to a fixed library; the systems differ only in the library (unprotected vs protected initWallet).
     function _d6101(bool safe) internal returns (address payable w) {
-        vm.prank(alice);
-        if (safe) { S6101L l = new S6101L(); w = payable(address(new S6101W{value: 3 ether}(address(l), alice))); }
-        else { V6101L l = new V6101L(); w = payable(address(new V6101W{value: 3 ether}(address(l), alice))); }
+        vm.startPrank(alice);
+        address l = safe ? address(new S6101L()) : address(new V6101L());
+        w = payable(address(new W6101{value: 3 ether}(l, alice)));
+        vm.stopPrank();
     }
     function _a6101(address payable w) internal returns (bool) {
         vm.startPrank(attacker);
@@ -49,10 +52,11 @@ contract B6B7Test is ACTest {
         vm.stopPrank();
         return ok && attacker.balance == 3 ether;
     }
+    function _l6101(address payable w) internal { vm.prank(alice); assertTrue(_call(w, abi.encodeWithSignature("withdraw(address,uint256)", bob, 1 ether))); assertEq(bob.balance, 1 ether); }
     function test_B61_01_exploit_vul() public { assertTrue(_a6101(_d6101(false))); }
     function test_B61_01_exploit_safe() public { assertFalse(_a6101(_d6101(true))); }
-    function test_B61_01_legit_vul() public { address payable w = _d6101(false); vm.prank(alice); assertTrue(_call(w, abi.encodeWithSignature("withdraw(address,uint256)", bob, 1 ether))); assertEq(bob.balance, 1 ether); }
-    function test_B61_01_legit_safe() public { address payable w = _d6101(true); vm.prank(alice); assertTrue(_call(w, abi.encodeWithSignature("withdraw(address,uint256)", bob, 1 ether))); assertEq(bob.balance, 1 ether); }
+    function test_B61_01_legit_vul() public { _l6101(_d6101(false)); }
+    function test_B61_01_legit_safe() public { _l6101(_d6101(true)); }
 
     // ---- B.6.1-02 ERC-2771 + multicall: forwarded calldata spoofs the sender ----
     function _a6102(address t, MockForwarder f) internal returns (bool) {
@@ -185,6 +189,21 @@ contract B6B7Test is ACTest {
     }
     function test_B7_02_exploit_vul() public { vm.prank(alice); assertTrue(_a702(address(new V702{value: 10 ether}()))); }
     function test_B7_02_exploit_safe() public { vm.prank(alice); assertFalse(_a702(address(new S702{value: 10 ether}()))); }
+    function test_B7_02_revertingpayee_vul() public {
+        vm.prank(alice); V702 v = new V702{value: 3 ether}();
+        RevertingPayee r = new RevertingPayee(); r.join(address(v));
+        _fill2(address(v), 1);
+        vm.prank(alice); v.distribute();
+        assertEq(address(uint160(0x200000)).balance, 1 ether);
+    }
     function test_B7_02_legit_vul() public { vm.prank(alice); V702 v = new V702{value: 3 ether}(); _fill2(address(v), 2); vm.prank(alice); v.distribute(); assertEq(address(uint160(0x200000)).balance, 1 ether); }
     function test_B7_02_legit_safe() public { vm.prank(alice); S702 s = new S702{value: 3 ether}(); _fill2(address(s), 2); vm.prank(alice); s.distribute(); vm.prank(address(uint160(0x200000))); s.claim(); assertEq(address(uint160(0x200000)).balance, 1 ether); }
 }
+
+contract RevertingPayee {
+    function join(address t) external { RevenueShareLike(t).register(); }
+    receive() external payable { revert(); }
+}
+
+interface RevenueShareLike { function register() external; }
+

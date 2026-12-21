@@ -6,7 +6,11 @@ contract Bridge {
     uint256 public threshold;
     mapping(address => uint256) public credited;
 
-    function configure(address[] calldata relayers_, uint256 threshold_) external {
+    constructor(address[] memory relayers_, uint256 threshold_) {
+        configure(relayers_, threshold_);
+    }
+
+    function configure(address[] memory relayers_, uint256 threshold_) public {
         for (uint256 i = 0; i < relayers_.length; i++) {
             relayers[relayers_[i]] = true;
         }
