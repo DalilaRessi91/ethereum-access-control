@@ -1,6 +1,6 @@
 # Scoring specification frozen on 2026-12-21. Verify: shasum -a 256 -c FROZEN.sha256
 3266a194fda2ddfb0a78cdb3f8e542590a6f0c75ba7ce8a2a7c3f7b917d69f5a  rule_properties.csv
-d3d922f913973ddf9f231267086b60e8cc47af6d64b13984d8be44b63548b5e1  case_spec.csv
+3f8fafb7c7d2502ca0f93ee47b1f7345bbd431db6f56464ad76a57c616069f1a  case_spec.csv
 33e0aede9adbb908b308a9cc153f0280f17b0a33c96cde83bcc3fcd443cb079e  form_mismatch.csv
-4aa90f34a139426bc73709ffde6971edfaaede02585c51a0ac0b557188864172  build_spec.py
+78bf6af11c80d8c092e5299013f51a28c1bb382c53e4c94d9de942aeb7f0d7f4  build_spec.py
 ddbeb17fc2e02c9dd734af4c0afdae85a0eb1ba604d4b271afbd08ddbd13fda8  ../score.py

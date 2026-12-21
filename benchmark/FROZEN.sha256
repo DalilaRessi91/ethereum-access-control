@@ -1,5 +1,5 @@
 # Benchmark frozen on 2026-12-21: 140 manifest rows (137 in the primary evaluation; 20 pairs added from the detector rules). Verify: shasum -a 256 -c FROZEN.sha256
-60ab57e0126cbca42bc8d4178d02f0a5427047b4192c47be310876233b0d2b63  manifest.csv
+2ef3d5511182b88f1ee5b7d7fee2387bd69686c24b10bb8f86e4f9c104bd25ce  manifest.csv
 369208fe0cd5934cd3e5341a38bdad4beaab980b7364558843d891bea69ea80b  src/pairs/B1_1/B11_02_vul.sol
 42209cbd14f5b6f4e0835dcafa2815fdc1ac6f09c524fb4064ba7444a649226e  src/pairs/B1_1/B11_02_safe.sol
 255a95ed9209330b9f406be1025647ac2a5ca95cf0ac7c5e5b1374b9f072171c  src/pairs/B1_1/B11_03_vul.sol

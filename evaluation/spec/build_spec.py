@@ -84,5 +84,5 @@ for r in M:
                     defect_functions=';'.join(dict.fromkeys(loc)), defect_variables=VARS.get(r['case_id'], ''),
                     exact_properties=';'.join(sorted(E)), description=r['description']))
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'case_spec.csv'), 'w', newline='') as fh:
-    w = csv.DictWriter(fh, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+    w = csv.DictWriter(fh, fieldnames=list(out[0]), lineterminator='\n'); w.writeheader(); w.writerows(out)
 print(len(out), 'cases;', sum(1 for o in out if not o['exact_properties']), 'with no Exact property (no rule targets them)')
