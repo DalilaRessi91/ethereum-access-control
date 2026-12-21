@@ -1,0 +1,437 @@
+tool,rule,title,doc,severity
+slither,abiencoderv2-array,Storage abiencoderv2 array,`solc` versions `0.4.7`-`0.5.9` contain a [compiler bug](https://blog.ethereum.org/2019/06/25/solidity-storage-array-bugs) leading to incorrect ABI encoder usage.,High
+slither,arbitrary-send-erc20,transferFrom uses arbitrary `from`,Detect when `msg.sender` is not used as `from` in transferFrom.,High
+slither,array-by-reference,Modifying storage array by value,Detect arrays passed to a function that expects reference to a storage array,High
+slither,encode-packed-collision,ABI encodePacked Collision,Detect collision due to dynamic type usages in `abi.encodePacked`,High
+slither,incorrect-shift,The order of parameters in a shift instruction is incorrect.,Detect if the values in a shift operation are reversed,High
+slither,msg-value-in-nonpayable,msg.value used in functions unreachable from payable entry points,"
+Detects functions that read `msg.value` but cannot be reached from any payable
+public or external entry point. In such cases, `msg.value` is always zero or
+execution always reverts.",High
+slither,multiple-constructors,Multiple constructor schemes,Detect multiple constructor definitions in the same contract (using new and old schemes).,High
+slither,name-reused,Contract's name reused,"If a codebase has two contracts the similar names, the compilation artifacts
+will not contain one of the contracts with the duplicate name.",High
+slither,protected-vars,Detected unprotected variables,Detect unprotected variable that are marked protected,High
+slither,public-mappings-nested,Public mappings with nested variables,"Prior to Solidity 0.5, a public mapping with nested structures returned [incorrect values](https://github.com/ethereum/solidity/issues/5520).",High
+slither,rtlo,Right-To-Left-Override control character is used,An attacker can manipulate the logic of the contract by using a right-to-left-override character (`U+202E)`.,High
+slither,shadowing-state,State variables shadowing,Detection of state variables shadowed.,High
+slither,suicidal,Functions allowing anyone to destruct the contract,Unprotected call to a function executing `selfdestruct`/`suicide`.,High
+slither,uninitialized-state,Uninitialized state variables,Uninitialized state variables.,High
+slither,uninitialized-storage,Uninitialized storage variables,"An uninitialized storage variable will act as a reference to the first state variable, and can override a critical variable.",High
+slither,unprotected-upgrade,Unprotected upgradeable contract,Detects logic contract that can be destructed.,High
+slither,arbitrary-send-erc20-permit,transferFrom uses arbitrary from with permit,Detect when `msg.sender` is not used as `from` in transferFrom and permit is used.,High
+slither,arbitrary-send-eth,Functions that send Ether to arbitrary destinations,Unprotected call to a function sending Ether to an arbitrary address.,High
+slither,controlled-array-length,Tainted array length assignment,Detects the direct assignment of an array's length.,High
+slither,controlled-delegatecall,Controlled delegatecall destination,`Delegatecall` or `callcode` to an address controlled by the user.,High
+slither,delegatecall-loop,Payable functions using `delegatecall` inside a loop,Detect the use of `delegatecall` inside a loop in a payable function.,High
+slither,incorrect-exp,Incorrect exponentiation,Detect use of bitwise `xor ^` instead of exponential `**`,High
+slither,incorrect-return,If a `return` is incorrectly used in assembly mode.,Detect if `return` in an assembly block halts unexpectedly the execution.,High
+slither,msg-value-loop,msg.value inside a loop,Detect the use of `msg.value` inside a loop.,High
+slither,reentrancy-balance,Reentrancy vulnerabilities leading to outdated balance checks,"
+Detects reentrancy vulnerabilities where a balance is saved (e.g., `balanceOf`) before an external call,
+and the same balance is checked again after the call. An attacker could manipulate the balance during the reentrant call,
+causing the post-call check to use an outdated value.",High
+slither,reentrancy-eth,Reentrancy vulnerabilities (theft of ethers),"
+Detection of the [reentrancy bug](https://github.com/trailofbits/not-so-smart-contracts/tree/master/reentrancy).
+Do not report reentrancies that don't involve Ether (see `reentrancy-no-eth`)",High
+slither,return-leave,If a `return` is used instead of a `leave`.,Detect if a `return` is used where a `leave` should be used.,High
+slither,storage-array,Signed storage integer array compiler bug,"`solc` versions `0.4.7`-`0.5.9` contain [a compiler bug](https://blog.ethereum.org/2019/06/25/solidity-storage-array-bugs)
+leading to incorrect values in signed integer arrays.",High
+slither,unchecked-transfer,Unchecked tokens transfer,The return value of an external transfer/transferFrom call is not checked,High
+slither,weak-prng,Weak PRNG,"Weak PRNG due to a modulo on `block.timestamp`, `now` or `blockhash`. These can be influenced by miners to some extent so they should be avoided.",High
+slither,domain-separator-collision,Detects ERC20 tokens that have a function whose signature collides with EIP-2612's DOMAIN_SEPARATOR(),"An ERC20 token has a function whose signature collides with EIP-2612's DOMAIN_SEPARATOR(), causing unanticipated behavior for contracts using `permit` functionality.",Medium
+slither,enum-conversion,Detect dangerous enum conversion,Detect out-of-range `enum` conversion (`solc` < `0.4.5`).,Medium
+slither,erc20-interface,Incorrect ERC20 interfaces,"Incorrect return values for `ERC20` functions. A contract compiled with Solidity > 0.4.22 interacting with these functions will fail to execute them, as the return value is missing.",Medium
+slither,erc721-interface,Incorrect ERC721 interfaces,"Incorrect return values for `ERC721` functions. A contract compiled with solidity > 0.4.22 interacting with these functions will fail to execute them, as the return value is missing.",Medium
+slither,incorrect-equality,Dangerous strict equalities,Use of strict equalities that can be easily manipulated by an attacker.,Medium
+slither,locked-ether,Contracts that lock ether,"Contract with a `payable` function, but without a withdrawal capacity.",Medium
+slither,mapping-deletion,Deletion on mapping containing a structure,A deletion in a structure containing a mapping will not delete the mapping (see the [Solidity documentation](https://solidity.readthedocs.io/en/latest/types.html##delete)). The remaining data may be used to compromise the contract.,Medium
+slither,pyth-deprecated-functions,Detect Pyth deprecated functions,Detect when a Pyth deprecated function is used,Medium
+slither,pyth-unchecked-confidence,Detect when the confidence level of a Pyth price is not checked,Detect when the confidence level of a Pyth price is not checked,Medium
+slither,pyth-unchecked-publishtime,Detect when the publishTime of a Pyth price is not checked,Detect when the publishTime of a Pyth price is not checked,Medium
+slither,shadowing-abstract,State variables shadowing from abstract contracts,Detection of state variables shadowed from abstract contracts.,Medium
+slither,tautological-compare,"Comparing a variable to itself always returns true or false, depending on comparison","A variable compared to itself is probably an error as it will always return `true` for `==`, `>=`, `<=` and always `false` for `<`, `>` and `!=`.",Medium
+slither,tautology,Tautology or contradiction,Detects expressions that are tautologies or contradictions.,Medium
+slither,write-after-write,Unused write,Detects variables that are written but never read and written again.,Medium
+slither,boolean-cst,Misuse of Boolean constant,Detects the misuse of a Boolean constant.,Medium
+slither,chronicle-unchecked-price,Detect when Chronicle price is not checked.,Chronicle oracle is used and the price returned is not checked to be valid. For more information https://docs.chroniclelabs.org/Resources/FAQ/Oracles#how-do-i-check-if-an-oracle-becomes-inactive-gets-deprecated.,Medium
+slither,constant-function-asm,Constant functions using assembly code,"
+Functions declared as `constant`/`pure`/`view` using assembly code.
+
+`constant`/`pure`/`view` was not enforced prior to Solidity 0.5.
+Starting from Solidity 0.5, a call to a `constant`/`pure`/`view` function uses the `STATICCALL` opcode, which reverts in case of state modification.
+
+As a result, a ",Medium
+slither,constant-function-state,Constant functions changing the state,"
+Functions declared as `constant`/`pure`/`view` change the state.
+
+`constant`/`pure`/`view` was not enforced prior to Solidity 0.5.
+Starting from Solidity 0.5, a call to a `constant`/`pure`/`view` function uses the `STATICCALL` opcode, which reverts in case of state modification.
+
+As a result, a cal",Medium
+slither,divide-before-multiply,Imprecise arithmetic operations order,"Solidity's integer division truncates. Thus, performing division before multiplication can lead to precision loss.",Medium
+slither,gelato-unprotected-randomness,Call to _requestRandomness within an unprotected function,Detect calls to `_requestRandomness` within an unprotected function.,Medium
+slither,out-of-order-retryable,Out-of-order retryable transactions,Out-of-order retryable transactions,Medium
+slither,reentrancy-no-eth,Reentrancy vulnerabilities (no theft of ethers),"
+Detection of the [reentrancy bug](https://github.com/trailofbits/not-so-smart-contracts/tree/master/reentrancy).
+Do not report reentrancies that involve Ether (see `reentrancy-eth`).",Medium
+slither,reused-constructor,Reused base constructor,Detects if the same base constructor is called with arguments from two different locations in the same inheritance hierarchy.,Medium
+slither,tx-origin,Dangerous usage of `tx.origin`,`tx.origin`-based protection can be abused by a malicious contract if a legitimate user interacts with the malicious contract.,Medium
+slither,unchecked-lowlevel,Unchecked low-level calls,The return value of a low-level call is not checked.,Medium
+slither,unchecked-send,Unchecked send,The return value of a `send` is not checked.,Medium
+slither,uninitialized-local,Uninitialized local variables,Uninitialized local variables.,Medium
+slither,unused-return,Unused return values,The return value of an external call is not stored in a local or state variable.,Medium
+slither,chainlink-feed-registry,Detect when chainlink feed registry is used,Detect when Chainlink Feed Registry is used. At the moment is only available on Ethereum Mainnet.,Low
+slither,incorrect-modifier,Modifiers that can return the default value,"If a modifier does not execute `_` or revert, the execution of the function will return the default value, which can be misleading for the caller.",Low
+slither,optimism-deprecation,Detect when deprecated Optimism predeploy or function is used.,Detect when deprecated Optimism predeploy or function is used.,Low
+slither,shadowing-builtin,Built-in symbol shadowing,"Detection of shadowing built-in symbols using local variables, state variables, functions, modifiers, or events.",Low
+slither,shadowing-local,Local variables shadowing,Detection of shadowing using local variables.,Low
+slither,uninitialized-fptr-cst,Uninitialized function pointer calls in constructors,solc versions `0.4.5`-`0.4.26` and `0.5.0`-`0.5.8` contain a compiler bug leading to unexpected behavior when calling uninitialized function pointers in constructors.,Low
+slither,variable-scope,Local variables used prior their declaration,"Detects the possible usage of a variable before the declaration is stepped over (either because it is later declared, or declared in another scope).",Low
+slither,void-cst,Constructor called not implemented,Detect the call to a constructor that is not implemented,Low
+slither,calls-loop,Multiple calls in a loop,Calls inside a loop might lead to a denial-of-service attack.,Low
+slither,events-access,Missing Events Access Control,Detect missing events for critical access control parameters,Low
+slither,events-maths,Missing Events Arithmetic,Detect missing events for critical arithmetic parameters.,Low
+slither,incorrect-unary,Dangerous unary expressions,Unary expressions such as `x=+1` probably typos.,Low
+slither,missing-zero-check,Missing Zero Address Validation,Detect missing zero address validation.,Low
+slither,reentrancy-benign,Benign reentrancy vulnerabilities,"
+Detection of the [reentrancy bug](https://github.com/trailofbits/not-so-smart-contracts/tree/master/reentrancy).
+Only report reentrancy that acts as a double call (see `reentrancy-eth`, `reentrancy-no-eth`).",Low
+slither,reentrancy-events,Reentrancy vulnerabilities leading to out-of-order Events,"
+Detects [reentrancies](https://github.com/trailofbits/not-so-smart-contracts/tree/master/reentrancy) that allow manipulation of the order or value of events.",Low
+slither,return-bomb,A low level callee may consume all callers gas unexpectedly.,A low level callee may consume all callers gas unexpectedly.,Low
+slither,timestamp,Dangerous usage of `block.timestamp`,Dangerous usage of `block.timestamp`. `block.timestamp` can be manipulated by miners.,Low
+slither,assembly,Assembly usage,The use of assembly is error-prone and should be avoided.,Informational
+slither,assert-state-change,Assert state change,Incorrect use of `assert()`. See Solidity best [practices](https://solidity.readthedocs.io/en/latest/control-structures.html#id4).,Informational
+slither,boolean-equal,Comparison to boolean constant,Detects the comparison to boolean constants.,Informational
+slither,cyclomatic-complexity,Detects functions with high (> 11) cyclomatic complexity,Detects functions with high (> 11) cyclomatic complexity.,Informational
+slither,deprecated-standards,Deprecated Solidity Standards,Detect the usage of deprecated standards.,Informational
+slither,erc20-indexed,Un-indexed ERC20 event parameters,Detects whether events defined by the `ERC20` specification that should have some parameters as `indexed` are missing the `indexed` keyword.,Informational
+slither,function-init-state,Function initializing state variables,"Detects the immediate initialization of state variables through function calls that are not pure/constant, or that use non-constant state variable.",Informational
+slither,incorrect-using-for,Detects using-for statement usage when no function from a given library matches a given type,"In Solidity, it is possible to use libraries for certain types, by the `using-for` statement (`using <library> for <type>`). However, the Solidity compiler doesn't check whether a given library has at least one function matching a given type. If it doesn't, such a statement has no effect and may be ",Informational
+slither,low-level-calls,Low level calls,The use of low-level calls is error-prone. Low-level calls do not check for [code existence](https://solidity.readthedocs.io/en/v0.4.25/control-structures.html#error-handling-assert-require-revert-and-exceptions) or call success.,Informational
+slither,missing-inheritance,Missing inheritance,Detect missing inheritance.,Informational
+slither,naming-convention,Conformity to Solidity naming conventions,"
+Solidity defines a [naming convention](https://solidity.readthedocs.io/en/v0.4.25/style-guide.html#naming-conventions) that should be followed.
+#### Rule exceptions
+- Allow constant variable name/symbol/decimals to be lowercase (`ERC20`).
+- Allow `_` at the beginning of the `mixed_case` match for p",Informational
+slither,pragma,If different pragma directives are used,Detect whether different Solidity versions are used.,Informational
+slither,redundant-statements,Redundant statements,Detect the usage of redundant statements that have no effect.,Informational
+slither,solc-version,Incorrect Solidity version,"
+`solc` frequently releases new compiler versions. Using an old version prevents access to new Solidity security checks.
+We also recommend avoiding complex `pragma` statement.",Informational
+slither,unimplemented-functions,Unimplemented functions,Detect functions that are not implemented on derived-most contracts.,Informational
+slither,unindexed-event-address,Events with address parameters but no indexed parameters,Detects events that have address-type parameters but no indexed parameters. Indexing event parameters enables efficient off-chain filtering.,Informational
+slither,unused-state,Unused state variables,Unused state variable.,Informational
+slither,costly-loop,Costly operations in a loop,"Costly operations inside a loop might waste gas, so optimizations are justified.",Informational
+slither,dead-code,Functions that are not used,Functions that are not used.,Informational
+slither,reentrancy-unlimited-gas,Reentrancy vulnerabilities through send and transfer,"
+Detection of the [reentrancy bug](https://github.com/trailofbits/not-so-smart-contracts/tree/master/reentrancy).
+Only report reentrancy that is based on `transfer` or `send`.",Informational
+slither,too-many-digits,Conformance to numeric notation best practices,"
+Literals with many digits are difficult to read and review. Use scientific notation or suffixes to make the code more readable.
+",Informational
+slither,cache-array-length,Detects `for` loops that use `length` member of some storage array in their loop condition and don't modify it.,Detects `for` loops that use `length` member of some storage array in their loop condition and don't modify it. ,Optimization
+slither,constable-states,State variables that could be declared constant,State variables that are not updated following deployment should be declared constant to save gas.,Optimization
+slither,external-function,Public function that could be declared external,"`public` functions that are never called by the contract should be declared `external`, and its immutable parameters should be located in `calldata` to save gas.",Optimization
+slither,immutable-states,State variables that could be declared immutable,State variables that are not updated following deployment should be declared immutable to save gas.,Optimization
+slither,var-read-using-this,Contract reads its own variable using `this`,"The contract reads its own variable using `this`, adding overhead of an unnecessary STATICCALL.",Optimization
+mythril,AccidentallyKillable,Contract can be accidentally killed by anyone,,
+mythril,ArbitraryJump,Caller can redirect execution to arbitrary bytecode locations,,
+mythril,ArbitraryStorage,Caller can write to arbitrary storage locations,,
+mythril,ArbitraryDelegateCall,Delegatecall to a user-specified address,,
+mythril,EtherThief,Any sender can withdraw ETH from the contract account,,
+mythril,Exceptions,Assertion violation,,
+mythril,ExternalCalls,External call to another contract,,
+mythril,IntegerArithmetics,Integer overflow or underflow,,
+mythril,MultipleSends,Multiple external calls in the same transaction,,
+mythril,PredictableVariables,Control flow depends on a predictable environment variable,,
+mythril,RequirementsViolation,Requirement Violation,,
+mythril,StateChangeAfterCall,State change after an external call,,
+mythril,TransactionOrderDependence,Transaction Order Dependence,,
+mythril,TxOrigin,Control flow depends on tx.origin,,
+mythril,UncheckedRetval,Return value of an external call is not checked,,
+mythril,UnexpectedEther,Unexpected Ether Balance,,
+mythril,UserAssertions,A user-defined assertion has been triggered,,
+aderyn,assert-state-change,State change in `assert()` statement,,Low
+aderyn,block-timestamp-deadline,Using `block.timestamp` for swap deadline offers no protection,,Low
+aderyn,boolean-equality,Boolean equality is not required,,Low
+aderyn,builtin-symbol-shadowing,Builtin Symbol Shadowing,,Low
+aderyn,centralization-risk,Centralization Risk,,Low
+aderyn,constant-function-contains-assembly,Constant Function Contains Assembly,,Low
+aderyn,costly-loop,Costly operations inside loop,,Low
+aderyn,dead-code,Dead Code,,Low
+aderyn,delegatecall-in-loop,`delegatecall` in loop,,Low
+aderyn,deprecated-oz-function,Deprecated OpenZeppelin Function,,Low
+aderyn,division-before-multiplication,Incorrect Order of Division and Multiplication,,Low
+aderyn,ecrecover,`ecrecover` Signature Malleability,,Low
+aderyn,empty-block,Empty Block,,Low
+aderyn,empty-require-revert,Empty `require()` / `revert()` Statement,,Low
+aderyn,function-initializing-state,Function Used to Initialize State Variable,,Low
+aderyn,function-pointer-in-constructor,Function Pointer in Constructor,,Low
+aderyn,inconsistent-type-names,Inconsistent uint256/uint (or) int256/int types,,Low
+aderyn,incorrect-use-of-modifier,Incorrect Use Of Modifier,,Low
+aderyn,internal-function-used-once,Internal Function Used Only Once,,Low
+aderyn,large-numeric-literal,Large Numeric Literal,,Low
+aderyn,literal-instead-of-constant,Literal Instead of Constant,,Low
+aderyn,local-variable-shadowing,Local Variable Shadows State Variable,,Low
+aderyn,missing-inheritance,Missing Inheritance,,Low
+aderyn,modifier-used-only-once,Modifier Invoked Only Once,,Low
+aderyn,multiple-placeholders,Multiple Placeholders in Modifier,,Low
+aderyn,non-reentrant-not-first,`nonReentrant` is Not the First Modifier,,Low
+aderyn,push-zero-opcode,PUSH0 Opcode,,Low
+aderyn,redundant-statement,Redundant Statement,,Low
+aderyn,require-revert-in-loop,Loop Contains `require`/`revert`,,Low
+aderyn,return-bomb,Return Bomb,,Low
+aderyn,solmate-safe-transfer-lib,Solmate's SafeTransferLib,,Low
+aderyn,state-change-without-event,State Change Without Event,,Low
+aderyn,state-no-address-check,Address State Variable Set Without Checks,,Low
+aderyn,state-variable-could-be-constant,State Variable Could Be Constant,,Low
+aderyn,state-variable-could-be-immutable,State Variable Could Be Immutable,,Low
+aderyn,state-variable-init-order,State variable's initial value relies on constructor of another contract.,,Low
+aderyn,state-variable-read-external,State Variable is Read as External,,Low
+aderyn,storage-array-length-not-cached,Storage Array Length not Cached,,Low
+aderyn,todo,Contract has TODO Comments,,Low
+aderyn,unchecked-return,Unchecked Return,,Low
+aderyn,uninitialized-local-variable,Uninitialized Local Variable,,Low
+aderyn,unsafe-erc20-operation,Unsafe ERC20 Operation,,Low
+aderyn,unsafe-oz-erc721-mint,Unsafe `ERC721::_mint()`,,Low
+aderyn,unspecific-solidity-pragma,Unspecific Solidity Pragma,,Low
+aderyn,unused-error,Unused Error,,Low
+aderyn,unused-import,Unused Import,,Low
+aderyn,unused-public-function,Public Function Not Used Internally,,Low
+aderyn,unused-state-variable,Unused State Variable,,Low
+aderyn,void-constructor,Void constructor,,Low
+aderyn,abi-encode-packed-hash-collision,`abi.encodePacked()` Hash Collision,,High
+aderyn,arbitrary-transfer-from,Arbitrary `from` Passed to `transferFrom`,,High
+aderyn,constant-function-changes-state,Constant functions changes state,,High
+aderyn,contract-locks-ether,Contract locks Ether without a withdraw function,,High
+aderyn,dangerous-unary-operator,Dangerous unary operator,,High
+aderyn,delegate-call-unchecked-address,`delegatecall` to an Arbitrary Address,,High
+aderyn,delete-nested-mapping,Deletion from a nested mapping,,High
+aderyn,dynamic-array-length-assignment,Direct assignment of array length,,High
+aderyn,enumerable-loop-removal,EnumerableSet.remove Corrupts Order,,High
+aderyn,eth-send-unchecked-address,ETH transferred without address checks,,High
+aderyn,experimental-encoder,Experimental ABI Encoder,,High
+aderyn,function-selector-collision,Function Selector Collision,,High
+aderyn,incorrect-caret-operator,Incorrect use of caret operator,,High
+aderyn,incorrect-erc20-interface,Incorrect ERC20 interface,,High
+aderyn,incorrect-erc721-interface,Incorrect ERC721 interface,,High
+aderyn,incorrect-shift-order,Incorrect Assembly Shift Parameter Order,,High
+aderyn,misused-boolean,Misused boolean with logical operators,,High
+aderyn,msg-value-in-loop,Loop contains `msg.value`,,High
+aderyn,multiple-constructors,Contract Has Multiple Constructors,,High
+aderyn,nested-struct-in-mapping,Nested Structs in Mappings pre-0.5.0,,High
+aderyn,out-of-order-retryable,Out of Order Retryable Transaction,,High
+aderyn,pre-declared-local-variable-usage,Usage of variable before declaration,,High
+aderyn,reentrancy-state-change,Reentrancy: State change after external call,,High
+aderyn,reused-contract-name,Contract Name Reused in Different Files,,High
+aderyn,rtlo,RTLO character detected in file: \u{202e},,High
+aderyn,selfdestruct,`selfdestruct` is Deprecated,,High
+aderyn,signed-integer-storage-array,Signed integer array in storage (solc `<0.5.10`),,High
+aderyn,state-variable-shadowing,Shadowed State Variable,,High
+aderyn,storage-array-memory-edit,Storage Array Edited with Memory,,High
+aderyn,strict-equality-contract-balance,Dangerous strict equality checks on contract balances,,High
+aderyn,tautological-compare,Tautological comparison,,High
+aderyn,tautology-or-contradiction,Tautology or Contradiction in comparison,,High
+aderyn,tx-origin-used-for-auth,Use of `tx.origin` for authentication,,High
+aderyn,unchecked-low-level-call,Unchecked Low level calls,,High
+aderyn,unchecked-send,Unchecked `bool success` value for ETH send,,High
+aderyn,unprotected-initializer,Unprotected initializer,,High
+aderyn,unsafe-casting,Unsafe Casting of integers,,High
+aderyn,weak-randomness,Weak Randomness,,High
+aderyn,yul-return,Yul block contains `return`,,High
+semgrep,solana-insecure-account-closing,Writing the CLOSED_ACCOUNT_DISCRIMINATOR to a closed account is crucial,semgrep-rules/rust/solana-insecure-account-closing.yaml,
+semgrep,solana-arbitrary-program-call,An attacker may be able to invoke arbitrary programs without address validations,semgrep-rules/rust/solana-arbitrary-program-call.yaml,
+semgrep,view-fn-writes,View function $FN should not write to the state,semgrep-rules/cairo/view-fn-writes.yaml,
+semgrep,view-fn-mutable-state,View function $FN should not be able to modify state,semgrep-rules/cairo/view-fn-mutable-state.yaml,
+semgrep,tx-origin-authentication,Using `account_contract_address` for authentication is insecure. Use `get_caller_address` or an appropriate method for verifying users.,semgrep-rules/cairo/tx-origin-authentication.yaml,
+semgrep,lack-of-error-message,Error message is missing in the assert statement,semgrep-rules/cairo/lack-of-error-message.yaml,
+semgrep,zero-division,Possible division by zero in $FN,semgrep-rules/cairo/zero-division.yaml,
+semgrep,proxy-storage-collision,Proxy declares a state var that may override a storage slot of the implementation,semgrep-rules/solidity/security/proxy-storage-collision.yaml,
+semgrep,erc20-public-burn,Anyone can burn tokens of other accounts,semgrep-rules/solidity/security/erc20-public-burn.yaml,
+semgrep,balancer-readonly-reentrancy-getrate,$VAR.getRate() call on a Balancer pool is not protected from the read-only reentrancy.,semgrep-rules/solidity/security/balancer-readonly-reentrancy-getrate.yaml,
+semgrep,erc777-reentrancy,ERC777 tokensReceived() reentrancy,semgrep-rules/solidity/security/erc777-reentrancy.yaml,
+semgrep,unrestricted-transferownership,Unrestricted transferOwnership,semgrep-rules/solidity/security/unrestricted-transferownership.yaml,
+semgrep,erc20-public-transfer,Custom ERC20 implementation exposes _transfer() as public,semgrep-rules/solidity/security/erc20-public-transfer.yaml,
+semgrep,openzeppelin-ecdsa-recover-malleable,Potential signature malleability in $F,semgrep-rules/solidity/security/openzeppelin-ecdsa-recover-malleable.yaml,
+semgrep,olympus-dao-staking-incorrect-call-order,The order of calling the transferFrom() and rebase() functions is incorrect in Olympus DAO forks,semgrep-rules/solidity/security/olympus-dao-staking-incorrect-call-order.yaml,
+semgrep,erc721-reentrancy,ERC721 onERC721Received() reentrancy,semgrep-rules/solidity/security/erc721-reentrancy.yaml,
+semgrep,oracle-uses-curve-spot-price,Oracle uses the get_p() Curve pool function which can be manipulated via flashloan to calculate the asset price,semgrep-rules/solidity/security/oracle-uses-curve-spot-price.yaml,
+semgrep,erc677-reentrancy,ERC677 callAfterTransfer() reentrancy,semgrep-rules/solidity/security/erc677-reentrancy.yaml,
+semgrep,thirdweb-vulnerability,|,semgrep-rules/solidity/security/thirdweb-vulnerability.yaml,
+semgrep,no-slippage-check,No slippage check in a Uniswap v2/v3 trade,semgrep-rules/solidity/security/no-slippage-check.yaml,
+semgrep,basic-arithmetic-underflow,Possible arithmetic underflow,semgrep-rules/solidity/security/basic-arithmetic-underflow.yaml,
+semgrep,oracle-price-update-not-restricted,Oracle price data can be submitted by anyone,semgrep-rules/solidity/security/oracle-price-update-not-restricted.yaml,
+semgrep,compound-borrowfresh-reentrancy,Function borrowFresh() in Compound performs state update after doTransferOut(),semgrep-rules/solidity/security/compound-borrowfresh-reentrancy.yaml,
+semgrep,public-transfer-fees-supporting-tax-tokens,public _transferFeesSupportingTaxTokens() without any modificators,semgrep-rules/solidity/security/public-transfer-fees-supporting-tax-tokens.yaml,
+semgrep,gearbox-tokens-path-confusion,UniswapV3 adapter implemented incorrect extraction of path parameters,semgrep-rules/solidity/security/gearbox-tokens-path-confusion.yaml,
+semgrep,redacted-cartel-custom-approval-bug,transferFrom() can steal allowance of other accounts,semgrep-rules/solidity/security/redacted-cartel-custom-approval-bug.yaml,
+semgrep,erc721-arbitrary-transferfrom,Custom ERC721 implementation lacks access control checks in _transfer(),semgrep-rules/solidity/security/erc721-arbitrary-transferfrom.yaml,
+semgrep,missing-assignment,Meaningless statement that does not change any values could be a sign of missed security checks or other important changes.,semgrep-rules/solidity/security/missing-assignment.yaml,
+semgrep,balancer-readonly-reentrancy-getpooltokens,$VAULT.getPoolTokens() call on a Balancer pool is not protected from the read-only reentrancy.,semgrep-rules/solidity/security/balancer-readonly-reentrancy-getpooltokens.yaml,
+semgrep,compound-precision-loss,In Compound forks if there is a market with totalSupply = 0 and collateralFactor != 0 a precision loss attack is possible if redeemAmount is taken from the arguments of redeemFresh(),semgrep-rules/solidity/security/compound-precision-loss.yaml,
+semgrep,incorrect-use-of-blockhash,blockhash(block.number) and blockhash(block.number + N) always returns 0.,semgrep-rules/solidity/security/incorrect-use-of-blockhash.yaml,
+semgrep,curve-readonly-reentrancy,$POOL.get_virtual_price() call on a Curve pool is not protected from the read-only reentrancy.,semgrep-rules/solidity/security/curve-readonly-reentrancy.yaml,
+semgrep,sense-missing-oracle-access-control,Oracle update is not restricted in $F(),semgrep-rules/solidity/security/sense-missing-oracle-access-control.yaml,
+semgrep,encode-packed-collision,abi.encodePacked hash collision with variable length arguments in $F(),semgrep-rules/solidity/security/encode-packed-collision.yaml,
+semgrep,uniswap-callback-not-protected,Uniswap callback is not protected,semgrep-rules/solidity/security/uniswap-callback-not-protected.yaml,
+semgrep,keeper-network-oracle-manipulation,|,semgrep-rules/solidity/security/keeper-network-oracle-manipulation.yaml,
+semgrep,tecra-coin-burnfrom-bug,"Parameter ""from"" is checked at incorrect position in ""_allowances"" mapping",semgrep-rules/solidity/security/tecra-coin-burnfrom-bug.yaml,
+semgrep,bad-transferfrom-access-control,An attacker may perform transferFrom() with arbitrary addresses,semgrep-rules/solidity/security/bad-transferfrom-access-control.yaml,
+semgrep,delegatecall-to-arbitrary-address,An attacker may perform delegatecall() to an arbitrary address.,semgrep-rules/solidity/security/delegatecall-to-arbitrary-address.yaml,
+semgrep,arbitrary-low-level-call,An attacker may perform call() to an arbitrary address with controlled calldata,semgrep-rules/solidity/security/arbitrary-low-level-call.yaml,
+semgrep,exact-balance-check,Testing the balance of an account as a basis for some action has risks,semgrep-rules/solidity/security/exact-balance-check.yaml,
+semgrep,superfluid-ctx-injection,A specially crafted calldata may be used to impersonate other accounts,semgrep-rules/solidity/security/superfluid-ctx-injection.yaml,
+semgrep,compound-sweeptoken-not-restricted,Function sweepToken is allowed to be called by anyone,semgrep-rules/solidity/security/compound-sweeptoken-not-restricted.yaml,
+semgrep,accessible-selfdestruct,Contract can be destructed by anyone in $FUNC,semgrep-rules/solidity/security/accessible-selfdestruct.yaml,
+semgrep,no-bidi-characters,The code must not contain any of Unicode Direction Control Characters,semgrep-rules/solidity/security/no-bidi-characters.yaml,
+semgrep,uniswap-v4-callback-not-protected,Uniswap v4 callback $CALLBACK is not protected with onlyPoolManager modifier,semgrep-rules/solidity/security/uniswap-v4-callback-not-protected.yaml,
+semgrep,basic-oracle-manipulation,Price oracle can be manipulated via flashloan,semgrep-rules/solidity/security/basic-oracle-manipulation.yaml,
+semgrep,msg-value-multicall,$F with constant msg.value can be called multiple times,semgrep-rules/solidity/security/msg-value-multicall.yaml,
+semgrep,rigoblock-missing-access-control,setMultipleAllowances() is missing onlyOwner modifier,semgrep-rules/solidity/security/rigoblock-missing-access-control.yaml,
+semgrep,unnecessary-checked-arithmetic-in-loop,|,semgrep-rules/solidity/performance/unnecessary-checked-arithmetic-in-loop.yaml,
+semgrep,non-payable-constructor,Consider making costructor payable to save gas.,semgrep-rules/solidity/performance/non-payable-constructor.yaml,
+semgrep,use-prefix-increment-not-postfix,|,semgrep-rules/solidity/performance/use-prefix-increment-not-postfix.yaml,
+semgrep,use-short-revert-string,|,semgrep-rules/solidity/performance/use-short-revert-string.yaml,
+semgrep,init-variables-with-default-value,|,semgrep-rules/solidity/performance/init-variables-with-default-value.yaml,
+semgrep,array-length-outside-loop,Caching the array length outside a loop saves reading it on each,semgrep-rules/solidity/performance/array-length-outside-loop.yaml,
+semgrep,use-multiple-require,|,semgrep-rules/solidity/performance/use-multiple-require.yaml,
+semgrep,use-prefix-decrement-not-postfix,|,semgrep-rules/solidity/performance/use-prefix-decrement-not-postfix.yaml,
+semgrep,use-nested-if,|,semgrep-rules/solidity/performance/use-nested-if.yaml,
+semgrep,state-variable-read-in-a-loop,Replace state variable reads and writes within loops with local variable reads and writes.,semgrep-rules/solidity/performance/state-variable-read-in-a-loop.yaml,
+semgrep,non-optimal-variables-swap,"Consider swapping variables using `($VAR1, $VAR2) = ($VAR2, $VAR1)` to save gas",semgrep-rules/solidity/performance/non-optimal-variables-swap.yaml,
+semgrep,use-custom-error-not-require,|,semgrep-rules/solidity/performance/use-custom-error-not-require.yaml,
+semgrep,inefficient-state-variable-increment,|,semgrep-rules/solidity/performance/inefficient-state-variable-increment.yaml,
+semgrep,use-ownable2step,|,semgrep-rules/solidity/best-practice/use-ownable2step.yaml,
+semgrep,use-abi-encodecall-instead-of-encodewithselector,To guarantee arguments type safety it is recommended to use `abi.encodeCall` instead of `abi.encodeWithSelector`.,semgrep-rules/solidity/best-practice/use-abi-encodecall-instead-of-encodewithselector.yaml,
+solhint,gas-struct-packing,Suggest to re-arrange struct packing order when it is inefficient,gas-consumption,
+solhint,gas-custom-errors,Enforces the use of Custom Errors over Require with strings error and Revert statements,gas-consumption,
+solhint,gas-increment-by-one,"Suggest increments by one, like this ++i instead of other type",gas-consumption,
+solhint,gas-length-in-loops,Suggest replacing object.length in a loop condition to avoid calculation on each lap,gas-consumption,
+solhint,gas-calldata-parameters,Suggest calldata keyword on function arguments when read only,gas-consumption,
+solhint,gas-named-return-values,Enforce the return values of a function to be named,gas-consumption,
+solhint,gas-multitoken1155,ERC1155 is a cheaper non-fungible token than ERC721,gas-consumption,
+solhint,gas-indexed-events,"Suggest indexed arguments on events for uint, bool and address",gas-consumption,
+solhint,gas-strict-inequalities,Suggest Strict Inequalities over non Strict ones,gas-consumption,
+solhint,gas-small-strings,Keep strings smaller than 32 bytes. Promote the use of custom errors,gas-consumption,
+solhint,visibility-modifier-order,Visibility modifier must be first in list of modifiers.,order,
+solhint,imports-order,"Order the imports of the contract to follow a certain hierarchy (read ""Notes section"")",order,
+solhint,ordering,"Check order of elements in file and inside each contract, according to the style guide",order,
+solhint,imports-on-top,Import statements must be on top.,order,
+solhint,not-rely-on-block-hash,"Do not rely on ""block.blockhash"". Miners can influence its value.",security,
+solhint,check-send-result,"Check result of ""send"" call.",security,
+solhint,avoid-tx-origin,Avoid to use tx.origin.,security,
+solhint,reentrancy,Possible reentrancy vulnerabilities. Avoid state changes after transfer.,security,
+solhint,func-visibility,Explicitly mark visibility in function.,security,
+solhint,no-complex-fallback,Fallback function must be simple.,security,
+solhint,avoid-low-level-calls,Avoid to use low level calls.,security,
+solhint,state-visibility,Explicitly mark visibility of state.,security,
+solhint,no-inline-assembly,Avoid to use inline assembly. It is acceptable only in rare cases.,security,
+solhint,compiler-version,Semver requirement,security,
+solhint,not-rely-on-time,Avoid making time-based decisions in your business logic.,security,
+solhint,avoid-call-value,"Avoid to use "".call.value()()"".",security,
+solhint,avoid-throw,"""throw"" is deprecated, avoid to use it.",security,
+solhint,avoid-sha3,"Use ""keccak256"" instead of deprecated ""sha3"".",security,
+solhint,multiple-sends,"Avoid multiple calls of ""send"" method in single transaction.",security,
+solhint,avoid-suicide,"Use ""selfdestruct"" instead of deprecated ""suicide"".",security,
+solhint,comprehensive-interface,Check that all public or external functions are overridden. This is useful to make sure that the whole API is extracted in an interface.,miscellaneous,
+solhint,duplicated-imports,Check if an import is done twice in the same file and there is no alias,miscellaneous,
+solhint,quotes,Enforces the use of double or simple quotes as configured for string literals. Values must be 'single' or 'double'.,miscellaneous,
+solhint,import-path-check,Check if an import file exits in target path,miscellaneous,
+solhint,named-parameters-mapping,Solidity v0.8.18 introduced named parameters on the mappings definition.,naming,
+solhint,func-param-name-mixedcase,Function param name must be in mixedCase.,naming,
+solhint,immutable-vars-naming,Check Immutable variables. Capitalized SNAKE_CASE or mixedCase depending on configuration.,naming,
+solhint,const-name-snakecase,"Constant name must be in capitalized SNAKE_CASE. (Does not check IMMUTABLES, use immutable-vars-naming)",naming,
+solhint,func-name-mixedcase,Function name must be in mixedCase.,naming,
+solhint,private-vars-leading-underscore,"Non-external functions and state variables should start with a single underscore. Others, shouldn't",naming,
+solhint,use-forbidden-name,Avoid to use letters 'I,naming,
+solhint,var-name-mixedcase,Variable names must be in mixedCase. (Does not check IMMUTABLES nor CONSTANTS (use inherent rules for that),naming,
+solhint,foundry-test-functions,Enforce naming convention on functions for Foundry test cases,naming,
+solhint,modifier-name-mixedcase,Modifier name must be in mixedCase.,naming,
+solhint,func-named-parameters,Enforce named parameters for function calls with ${DEFAULT_MIN_UNNAMED_ARGUMENTS} or more arguments. This rule may have some false positives,naming,
+solhint,contract-name-capwords,"Contract, Structs and Enums should be in CapWords.",naming,
+solhint,event-name-capwords,Event name must be in CapWords.,naming,
+solhint,payable-fallback,When fallback is not payable and there is no receive function you will not be able to receive currency.,best-practices,
+solhint,explicit-types,Forbid or enforce explicit types (like uint256) that have an alias (like uint).,best-practices,
+solhint,no-global-import,Import statement includes an entire file instead of selected symbols.,best-practices,
+solhint,no-unused-import,Imported object name is not being used by the contract.,best-practices,
+solhint,use-natspec,Enforces the presence and correctness of NatSpec tags.,best-practices,
+solhint,no-unused-vars,"Variable ""name"" is unused.",best-practices,
+solhint,code-complexity,"Function has cyclomatic complexity ""current"" but allowed no more than configured max complexity.",best-practices,
+solhint,reason-string,Require or revert statement must have a reason string and check that each reason string is at most N characters long.,best-practices,
+solhint,function-max-lines,"Function body contains ""count"" lines but allowed no more than maxlines.",best-practices,
+solhint,one-contract-per-file,Enforces the use of ONE Contract per file see [here](https://docs.soliditylang.org/en/v0.8.21/style-guide.html#contract-and-library-names),best-practices,
+solhint,interface-starts-with-i,Solidity Interfaces names should start with an `I`,best-practices,
+solhint,no-empty-blocks,Code block has zero statements inside. Exceptions apply.,best-practices,
+solhint,no-console,No console.log/logInt/logBytesX/logString/etc & No hardhat and forge-std console.sol import statements.,best-practices,
+solhint,max-states-count,"Contract has ""some count"" states declarations but allowed no more than defined max states.",best-practices,
+solhint,max-line-length,,best-practices,
+solhint,constructor-syntax,Constructors should use the new constructor keyword.,deprecations,
+wake,calldata-tuple-reencoding-head-overflow-bug,Head overflow calldata tuple reencoding compiler bug in Solidity < 0.8.16,calldata_tuple_reencoding_head_overflow_bug.py,
+wake,unprotected-selfdestruct,selfdestruct call that may be called by unauthorized parties,unprotected_selfdestruct.py,
+wake,reentrancy,External call vulnerable to reentrancy,reentrancy.py,
+wake,invalid-memory-safe-assembly,Find the nearest non-NatSpec comment blocks immediately preceding the inline assembly block.,invalid_memory_safe_assembly.py,
+wake,unused-import,Unused import,unused_import.py,
+wake,missing-return,Function return parameters may not always be set,missing_return.py,
+wake,tx-origin,Possibly incorrect usage of tx.origin,tx_origin.py,
+wake,unchecked-return-value,Unchecked function call return value,unchecked_return_value.py,
+wake,axelar-proxy-contract-id,Incorrect use of the `contractId` function in Axelar proxy and upgradeable contracts.,axelar_proxy_contract_id.py,
+wake,abi-encode-with-signature,type = tuple_type / basic_type,abi_encode_with_signature.py,
+wake,balance-relied-on,"address.balance used in strict comparison (==, !=) or state variable assignment",balance_relied_on.py,
+wake,complex-struct-getter,Struct getter does not return all members,complex_struct_getter.py,
+wake,empty-byte-array-copy-bug,Empty byte array copy compiler bug in Solidity < 0.7.14,empty_byte_array_copy_bug.py,
+wake,call-options-not-called,"Call option (gas, value or salt) not called",call_options_not_called.py,
+wake,unused-modifier,Unused modifier,unused_modifier.py,
+wake,unsafe-delegatecall,delegatecall to untrusted contract,unsafe_delegatecall.py,
+wake,unsafe-erc20-call,Unsafe variant of ERC-20 call,unsafe_erc20_call.py,
+wake,msg-value-nonpayable-function,msg.value used in non-payable function,msg_value_nonpayable_function.py,
+wake,struct-mapping-deletion,Mapping struct member not deleted,struct_mapping_deletion.py,
+wake,unused-contract,"Unused abstract contract, interface or library",unused_contract.py,
+wake,unused-event,,unused_event.py,
+wake,chainlink-deprecated-function,Deprecated ChainLink function called on AggregatorInterface,chainlink_deprecated_function.py,
+wake,incorrect-interface,Incorrectly implemented ERC-20/ERC-721/ERC-1155 interface,incorrect_interface.py,
+wake,array-delete-nullification,,array_delete_nullification.py,
+wake,unused-function,Unused function,unused_function.py,
+wake,unused-error,,unused_error.py,
+smartcheck,SOLIDITY_ADDRESS_HARDCODED,5 XPath patterns,,1
+smartcheck,SOLIDITY_ARRAY_LENGTH_MANIPULATION,2 XPath patterns,,1
+smartcheck,SOLIDITY_BALANCE_EQUALITY,1 XPath patterns,,1
+smartcheck,SOLIDITY_BYTE_ARRAY_INSTEAD_BYTES,1 XPath patterns,,1
+smartcheck,SOLIDITY_CONSTRUCTOR_RETURN,2 XPath patterns,,3
+smartcheck,SOLIDITY_CALL_WITHOUT_DATA,4 XPath patterns,,1;2
+smartcheck,SOLIDITY_DEPRECATED_CONSTRUCTIONS,5 XPath patterns,,1
+smartcheck,SOLIDITY_DIV_MUL,1 XPath patterns,,2
+smartcheck,SOLIDITY_DO_WHILE_CONTINUE,1 XPath patterns,,1
+smartcheck,SOLIDITY_DOS_WITH_THROW,0 XPath patterns,,
+smartcheck,SOLIDITY_ERC20_APPROVE,1 XPath patterns,,2
+smartcheck,SOLIDITY_ERC20_FUNCTIONS_ALWAYS_RETURN_FALSE,1 XPath patterns,,2
+smartcheck,SOLIDITY_ERC20_TRANSFER_SHOULD_THROW,1 XPath patterns,,1
+smartcheck,SOLIDITY_EXACT_TIME,1 XPath patterns,,2
+smartcheck,SOLIDITY_EXTRA_GAS_IN_LOOPS,2 XPath patterns,,1
+smartcheck,SOLIDITY_FUNCTIONS_RETURNS_TYPE_AND_NO_RETURN,2 XPath patterns,,1
+smartcheck,SOLIDITY_GAS_LIMIT_IN_LOOPS,4 XPath patterns,,1;2
+smartcheck,SOLIDITY_INCORRECT_BLOCKHASH,1 XPath patterns,,2
+smartcheck,SOLIDITY_LOCKED_MONEY,1 XPath patterns,,3
+smartcheck,SOLIDITY_MSGVALUE_EQUALS_ZERO,1 XPath patterns,,1
+smartcheck,SOLIDITY_OVERPOWERED_ROLE,1 XPath patterns,,2
+smartcheck,SOLIDITY_PRAGMAS_VERSION,1 XPath patterns,,1
+smartcheck,SOLIDITY_PRIVATE_MODIFIER_DONT_HIDE_DATA,1 XPath patterns,,1
+smartcheck,SOLIDITY_REDUNDANT_FALLBACK_REJECT,1 XPath patterns,,1
+smartcheck,SOLIDITY_REVERT_REQUIRE,1 XPath patterns,,1
+smartcheck,SOLIDITY_SAFEMATH,1 XPath patterns,,1
+smartcheck,SOLIDITY_SEND,1 XPath patterns,,1
+smartcheck,SOLIDITY_SHOULD_NOT_BE_PURE,1 XPath patterns,,1
+smartcheck,SOLIDITY_SHOULD_NOT_BE_VIEW,1 XPath patterns,,1
+smartcheck,SOLIDITY_SHOULD_RETURN_STRUCT,2 XPath patterns,,1
+smartcheck,SOLIDITY_TRANSFER_IN_LOOP,1 XPath patterns,,2
+smartcheck,SOLIDITY_TX_ORIGIN,1 XPath patterns,,2
+smartcheck,SOLIDITY_UINT_CANT_BE_NEGATIVE,3 XPath patterns,,2;3
+smartcheck,SOLIDITY_UNCHECKED_CALL,1 XPath patterns,,3
+smartcheck,SOLIDITY_UPGRADE_TO_050,5 XPath patterns,,1
+smartcheck,SOLIDITY_USING_INLINE_ASSEMBLY,1 XPath patterns,,1
+smartcheck,SOLIDITY_VAR,2 XPath patterns,,1;2
+smartcheck,SOLIDITY_VAR_IN_LOOP_FOR,1 XPath patterns,,2
+smartcheck,SOLIDITY_VISIBILITY,5 XPath patterns,,1
+smartcheck,SOLIDITY_WRONG_SIGNATURE,2 XPath patterns,,2
