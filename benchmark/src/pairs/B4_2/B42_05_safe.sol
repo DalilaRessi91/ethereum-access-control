@@ -34,7 +34,7 @@ contract Governance is Initializable {
     }
 }
 
-contract BaseProxy {
+contract UpgradeabilityProxy {
     bytes32 internal constant IMPLEMENTATION_SLOT = bytes32(uint256(keccak256("eip1967.proxy.implementation")) - 1);
 
     function _implementation() internal view returns (address impl) {
@@ -62,7 +62,7 @@ contract BaseProxy {
     }
 }
 
-contract AdminProxy is BaseProxy {
+contract AdminProxy is UpgradeabilityProxy {
     bytes32 internal constant ADMIN_SLOT = bytes32(uint256(keccak256("eip1967.proxy.admin")) - 1);
 
     function _proxyAdmin() internal view returns (address admin) {

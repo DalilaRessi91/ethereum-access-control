@@ -10,8 +10,8 @@ contract Vault {
 
     receive() external payable {}
 
-    function close(address payable to) external {
+    function close(address to) external {
         require(msg.sender == owner);
-        selfdestruct(to);
+        selfdestruct(payable(to));
     }
 }

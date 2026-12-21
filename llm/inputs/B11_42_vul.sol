@@ -10,7 +10,7 @@ contract Vault {
 
     receive() external payable {}
 
-    function close(address payable to) external {
-        selfdestruct(to);
+    function close(address to) external {
+        selfdestruct(payable(to));
     }
 }
