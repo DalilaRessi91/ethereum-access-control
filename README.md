@@ -117,8 +117,13 @@ the form of the case (`spec/form_mismatch.csv`), no exact rule. Outputs: `result
 | SmartCheck | 2.0.1 | flattened source | 600 s |
 | Wake | 5.0.0 (`detect all`) | flattened source | – |
 | SoMo | VPRLab/SoMo d292474 + `tools/patches/somo.patch` | flattened source | 900 s |
-| AChecker | DependableSystemsLab/AChecker e4e47ef + `tools/patches/achecker.patch` | runtime bytecode | 900 s, timeouts retried with 2700 s |
+| AChecker | DependableSystemsLab/AChecker e4e47ef + `tools/patches/achecker.patch` | runtime bytecode | 900 s; timeouts retried with 2700 s (see below) |
 | Mando, CCC | SmartBugs 2.2.0 images | flattened source | 3000 s |
+
+AChecker timeouts on the first 117 pairs, the compositional case and B11_39-B11_41 were retried once
+with a 2700 s limit; none of the 26 retries completed (19 timed out again, 5 crashed, 2 were
+interrupted). The retry was therefore not applied to the remaining pairs added from the detector
+rules, whose timeouts are reported after the 900 s attempt.
 
 The patches only make the tools run on the evaluation machine (a resource limit unsupported on macOS;
 the SoMo compiler switcher). The stored results were produced on macOS 14 (Apple M3); absolute paths in

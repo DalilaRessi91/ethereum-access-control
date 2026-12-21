@@ -136,6 +136,6 @@ B12_43,B.1.2,B.1.2,yes,burn,burnFrom,,unauthorized-burn;wrong-allowance-pair,[au
 B12_44,B.1.2,B.1.2,yes,transfer/send,withdraw,,unauthorized-ether-transfer;unvalidated-context-identity,[authorization source] sender decoded from a context the app does not validate
 B32_06,B.3.2,B.3.2,yes,transfer/send,_transfer,,public-internal-routine,internal _transfer routine declared public
 B32_07,B.3.2,B.3.2,yes,transfer/send,_transferFeesSupportingTaxTokens,,public-internal-routine,internal fee-transfer routine declared public
-B42_05,B.4.2,B.4.2,yes,ownership,initialize;withdraw,,proxy-storage-collision;unauthorized-write-to-authorization-state,proxy admin variable overlaps the logic's initializer flags in slot 0: initialize callable again
+B42_05,B.4.2,B.4.2,yes,ownership,initialize;withdraw,proxyAdmin;AdminProxy,proxy-storage-collision;unauthorized-write-to-authorization-state,proxy admin variable overlaps the logic's initializer flags in slot 0: initialize callable again
 B5_07,B.5,B.5,yes,role management,addUsers;withdraw,,packed-encoding-collision,abi.encodePacked of two arrays lets a signed list be re-split (admins/users)
 B7_05,B.7,B.7,yes,state write,distribute,,loop-over-growing-collection,owner's reward loop with a state write per staker exceeds the block gas limit

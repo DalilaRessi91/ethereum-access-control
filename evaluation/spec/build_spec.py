@@ -21,7 +21,8 @@ EXTRA = {'B11_01':'withdraw','B11_04':'collectFees','B11_07':'fallback','B11_12'
 for c in [f'B11_{i}' for i in range(29, 38)] + [f'B12_{i}' for i in range(28, 40)]:
     EXTRA.setdefault(c, '_withdraw')
 # State variables that are the defect (findings located only by a line on their declaration).
-VARS = {'B31_01':'recoveryCodeHash;recoveryCode','B31_02':'codes;codeHashes','B31_03':'count','B31_04':'reserve','B42_02':'initialized'}
+VARS = {'B31_01':'recoveryCodeHash;recoveryCode','B31_02':'codes;codeHashes','B31_03':'count','B31_04':'reserve','B42_02':'initialized',
+        'B42_05':'proxyAdmin;AdminProxy'}  # B42_05: the defect is the proxy's state variable, reported at the proxy declaration
 
 def ether(src):
     return bool(re.search(r'call\{value|\.send\(|(?<!token)(?<!Token)(?<!tokenIn)\.transfer\(\s*(amount|address\(this\)\.balance|share|bal|value|[a-z_]*[Aa]mount|msg\.value|amount \* price)', src) or re.search(r'payable\([^)]*\)\.transfer\(', src) or re.search(r'\bto\.transfer\(', src))
