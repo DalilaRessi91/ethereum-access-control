@@ -1,0 +1,27 @@
+tool,rule,case,why
+slither,tx-origin,B21_02,tx.origin compared inside a modifier; the rule visits functions only
+slither,tx-origin,B21_04,condition also reads msg.sender; the rule skips such conditions
+slither,unused-return,B12_05,result of an internal helper; the rule covers external high-level calls
+slither,unused-return,B12_15,low-level call; the rule covers high-level calls
+slither,unused-return,B12_37,result of an internal helper
+slither,unused-return,B12_41,low-level call
+smartcheck,SOLIDITY_UNCHECKED_CALL,B12_05,internal helper; the rule covers low-level call statements
+smartcheck,SOLIDITY_UNCHECKED_CALL,B12_15,staticcall with the result assigned
+smartcheck,SOLIDITY_UNCHECKED_CALL,B12_37,internal helper
+smartcheck,SOLIDITY_UNCHECKED_CALL,B12_40,high-level call
+semgrep,erc20-public-burn,B11_03,burnFrom; the rule matches burn(address,uint256)
+semgrep,erc20-public-burn,B12_11,burnFrom with an allowance check
+semgrep,bad-transferfrom-access-control,B11_11,no `to` parameter; the rule needs both from and to
+semgrep,redacted-cartel-custom-approval-bug,B12_11,OpenZeppelin _spendAllowance instead of the hand-written allowance update
+semgrep,accessible-selfdestruct,B11_27,selfdestruct in an internal helper; intraprocedural pattern
+semgrep,accessible-selfdestruct,B12_14,a msg.sender-based check is present (misapplied); the rule excludes such functions
+semgrep,accessible-selfdestruct,B12_26,a msg.sender comparison is present (inverted); the rule excludes such functions
+semgrep,uniswap-callback-not-protected,B11_10,callback named flashCallback; the rule matches Uniswap callback names
+semgrep,superfluid-ctx-injection,B12_12,identity read from appended calldata, not through decodeCtx
+semgrep,erc20-public-transfer,B32_01,exposed routine is _mint; the rule matches _transfer
+semgrep,erc20-public-transfer,B32_02,exposed routine is _transferOwnership
+semgrep,erc20-public-transfer,B32_03,exposed routine is _setImplementation
+semgrep,erc20-public-transfer,B32_05,exposed routine is _addMinter
+semgrep,unrestricted-transferownership,B32_02,function named _transferOwnership
+semgrep,unrestricted-transferownership,B12_16,a msg.sender comparison is present (inverted); the rule excludes such functions
+semgrep,unrestricted-transferownership,B12_04,the function carries a modifier; the rule excludes modified functions

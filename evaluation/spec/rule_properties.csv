@@ -1,0 +1,61 @@
+tool,rule,property,leaves
+slither,arbitrary-send-eth,unauthorized-ether-transfer,B.1.1;B.1.2
+mythril,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,B.1.1;B.1.2
+aderyn,eth-send-unchecked-address,unauthorized-ether-transfer,B.1.1;B.1.2
+slither,suicidal,unauthorized-selfdestruct,B.1.1;B.1.2
+mythril,SWC-106 Unprotected Selfdestruct,unauthorized-selfdestruct,B.1.1;B.1.2
+wake,unprotected-selfdestruct,unauthorized-selfdestruct,B.1.1;B.1.2
+semgrep,accessible-selfdestruct,unauthorized-selfdestruct,B.1.1
+slither,arbitrary-send-erc20,arbitrary-from,B.1.1
+slither,arbitrary-send-erc20-permit,arbitrary-from,B.1.1
+aderyn,arbitrary-transfer-from,arbitrary-from,B.1.1
+semgrep,bad-transferfrom-access-control,arbitrary-from,B.1.1
+slither,controlled-delegatecall,caller-chosen-delegatecall-destination,B.6.2
+mythril,SWC-112 Delegatecall to user-supplied address,caller-chosen-delegatecall-destination,B.6.2
+aderyn,delegate-call-unchecked-address,caller-chosen-delegatecall-destination,B.6.2
+semgrep,delegatecall-to-arbitrary-address,caller-chosen-delegatecall-destination,B.6.2
+wake,unsafe-delegatecall,caller-chosen-delegatecall-destination,B.6.2
+slither,tx-origin,tx-origin-authorization,B.2.1;B.2.2
+mythril,SWC-115 Dependence on tx.origin,tx-origin-authorization,B.2.1;B.2.2
+aderyn,tx-origin-used-for-auth,tx-origin-authorization,B.2.1;B.2.2
+solhint,avoid-tx-origin,tx-origin-use,B.2.1;B.2.2
+smartcheck,SOLIDITY_TX_ORIGIN,tx-origin-use,B.2.1;B.2.2
+wake,tx-origin,tx-origin-use,B.2.1;B.2.2
+slither,unused-return,ignored-return-value,B.1.2
+mythril,SWC-104 Unchecked return value,ignored-return-value,B.1.2
+aderyn,unchecked-return,ignored-return-value,B.1.2
+wake,unchecked-return-value,ignored-return-value,B.1.2
+smartcheck,SOLIDITY_UNCHECKED_CALL,ignored-return-value,B.1.2
+semgrep,missing-assignment,statement-without-effect,B.1.2
+slither,uninitialized-state,never-written-variable,B.4.1;B.4.2
+wake,unused-modifier,unapplied-modifier,B.1.1
+aderyn,unprotected-initializer,unprotected-initializer,B.4.1;B.4.2;B.4.3
+achecker,violated-ac-check,unauthorized-write-to-authorization-state,B.1.1;B.4.1;B.4.2;B.4.3;B.4.4
+achecker,violated-ac-item-change,unauthorized-write-to-authorization-state,B.1.1;B.4.1;B.4.2;B.4.3;B.4.4
+ccc,Non constructor function insufficiently restricts writes to to access control variables,unauthorized-write-to-authorization-state,B.1.1;B.4.1;B.4.2;B.4.3;B.4.4
+achecker,missing-ac-check,unauthorized-critical-call,B.1.1;B.6.2
+somo,bypassable-modifier,bypassable-modifier,B.1.1;B.1.2;B.4.3
+solhint,func-visibility,missing-visibility-specifier,B.3.2
+smartcheck,SOLIDITY_VISIBILITY,missing-visibility-specifier,B.3.2
+semgrep,erc20-public-transfer,public-internal-routine,B.3.2
+semgrep,public-transfer-fees-supporting-tax-tokens,public-internal-routine,B.3.2
+slither,costly-loop,loop-over-growing-collection,B.7
+aderyn,costly-loop,loop-over-growing-collection,B.7
+smartcheck,SOLIDITY_GAS_LIMIT_IN_LOOPS,loop-over-growing-collection,B.7
+ccc,Operation may lead to a denial of essential contract function.,loop-over-growing-collection,B.7
+semgrep,arbitrary-low-level-call,caller-chosen-call-target-and-data,B.6.3
+aderyn,abi-encode-packed-hash-collision,packed-encoding-collision,B.5
+semgrep,encode-packed-collision,packed-encoding-collision,B.5
+semgrep,proxy-storage-collision,proxy-storage-collision,B.4.2
+semgrep,erc20-public-burn,unauthorized-burn,B.1.1
+semgrep,unrestricted-transferownership,unauthorized-ownership-transfer,B.1.1
+semgrep,erc721-arbitrary-transferfrom,unauthorized-nft-transfer,B.1.1
+semgrep,uniswap-callback-not-protected,unprotected-callback,B.1.1
+semgrep,uniswap-v4-callback-not-protected,unprotected-callback,B.1.1
+semgrep,oracle-price-update-not-restricted,unauthorized-oracle-update,B.1.1
+semgrep,sense-missing-oracle-access-control,unauthorized-oracle-update,B.1.1
+semgrep,compound-sweeptoken-not-restricted,unauthorized-token-sweep,B.1.1
+semgrep,rigoblock-missing-access-control,unauthorized-allowance-grant,B.1.1
+semgrep,redacted-cartel-custom-approval-bug,wrong-allowance-pair,B.1.2
+semgrep,tecra-coin-burnfrom-bug,wrong-allowance-pair,B.1.2
+semgrep,superfluid-ctx-injection,unvalidated-context-identity,B.1.2
