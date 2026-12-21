@@ -90,8 +90,8 @@ def main():
     for run in range(1, a.k + 1):
         for iid in ids:
             path = os.path.join(outdir, f'{iid}__r{run}.json')
-            if os.path.exists(path):
-                continue
+            if os.path.exists(path) or os.path.exists(path.replace('.json', '.repaired.json')):
+                continue  # a valid response, or a rejected one recovered by repair_failed.py
             src = open(os.path.join(HERE, 'inputs', iid + '.sol')).read()
             for attempt in range(6):
                 wait = a.min_interval - (time.time() - last)

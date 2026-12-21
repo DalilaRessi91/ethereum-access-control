@@ -11,8 +11,8 @@ contract LendingPool is Ownable, Pausable {
         deposits[_msgSender()] += msg.value;
     }
 
-    function borrow(uint256 amount) external whenNotPaused {
-        require(amount <= address(this).balance / 10);
+    function withdraw(uint256 amount) external whenNotPaused {
+        deposits[_msgSender()] -= amount;
         payable(_msgSender()).transfer(amount);
     }
 

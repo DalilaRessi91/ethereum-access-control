@@ -19,7 +19,11 @@ contract OwnableBase is Initializable {
 contract Vault is OwnableBase {
     uint256 public cap;
 
-    function initialize(address owner_, uint256 cap_) external initializer {
+    constructor(address owner_, uint256 cap_) {
+        initialize(owner_, cap_);
+    }
+
+    function initialize(address owner_, uint256 cap_) public initializer {
         __OwnableBase_init(owner_);
         cap = cap_;
     }

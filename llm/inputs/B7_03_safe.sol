@@ -31,7 +31,8 @@ contract WithdrawalQueue {
         uint256 end = next + maxItems;
         if (end > queue.length) end = queue.length;
         for (uint256 i = next; i < end; i++) {
-            payable(queue[i].account).transfer(queue[i].amount);
+            (bool ok, ) = payable(queue[i].account).call{value: queue[i].amount, gas: 2300}("");
+            if (!ok) deposits[queue[i].account] += queue[i].amount;
         }
         next = end;
     }

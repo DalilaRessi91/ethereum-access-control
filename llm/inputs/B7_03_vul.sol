@@ -28,7 +28,8 @@ contract WithdrawalQueue {
     function processQueue() external {
         require(msg.sender == operator);
         for (uint256 i = 0; i < queue.length; i++) {
-            payable(queue[i].account).transfer(queue[i].amount);
+            (bool ok, ) = payable(queue[i].account).call{value: queue[i].amount, gas: 2300}("");
+            if (!ok) deposits[queue[i].account] += queue[i].amount;
         }
         delete queue;
     }

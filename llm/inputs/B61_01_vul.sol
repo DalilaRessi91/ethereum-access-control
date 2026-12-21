@@ -4,6 +4,10 @@ pragma solidity 0.8.19;
 contract WalletLibrary {
     address public owner;
 
+    constructor() {
+        owner = msg.sender;
+    }
+
     function initWallet(address owner_) external {
         owner = owner_;
     }
@@ -11,22 +15,5 @@ contract WalletLibrary {
     function withdraw(address payable to, uint256 amount) external {
         require(msg.sender == owner);
         to.transfer(amount);
-    }
-}
-
-contract Wallet {
-    address public owner;
-    address public walletLibrary;
-
-    constructor(address lib, address owner_) payable {
-        walletLibrary = lib;
-        owner = owner_;
-    }
-
-    receive() external payable {}
-
-    fallback() external payable {
-        (bool ok, ) = walletLibrary.delegatecall(msg.data);
-        require(ok);
     }
 }
