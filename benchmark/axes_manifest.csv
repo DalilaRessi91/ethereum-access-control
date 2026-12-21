@@ -1,0 +1,46 @@
+case_id,leaf,operation,safe_guard_form,contract,vulnerable_function,description,controlled_axis,axis_level
+B11_17,B.1.1,ownership,require(msg.sender == owner),Vault,transferOwnership,[operation axis] ownership: guard removed,operation,ownership
+B11_18,B.1.1,role management,require(msg.sender == owner),Vault,grantOperator,[operation axis] role management: guard removed,operation,role management
+B11_19,B.1.1,state write,require(msg.sender == owner),Vault,setTreasury,[operation axis] state write: guard removed,operation,state write
+B11_20,B.1.1,transfer/send,require(msg.sender == owner),Vault,withdraw,[operation axis] transfer/send: guard removed,operation,transfer/send
+B11_21,B.1.1,call with value,require(msg.sender == owner),Vault,pay,[operation axis] call with value: guard removed,operation,call with value
+B11_22,B.1.1,mint,require(msg.sender == owner),Vault,mint,[operation axis] mint: guard removed,operation,mint
+B11_23,B.1.1,burn,require(msg.sender == owner),Vault,burn,[operation axis] burn: guard removed,operation,burn
+B11_24,B.1.1,upgrade,require(msg.sender == owner),Vault,upgradeTo,[operation axis] upgrade: guard removed,operation,upgrade
+B11_25,B.1.1,pause,require(msg.sender == owner),Vault,pause,[operation axis] pause: guard removed,operation,pause
+B11_26,B.1.1,unpause,require(msg.sender == owner),Vault,unpause,[operation axis] unpause: guard removed,operation,unpause
+B11_27,B.1.1,selfdestruct,require(msg.sender == owner),Vault,close,[operation axis] selfdestruct: guard removed,operation,selfdestruct
+B11_28,B.1.1,delegatecall,require(msg.sender == owner),Vault,execute,[operation axis] delegatecall: guard removed,operation,delegatecall
+B12_16,B.1.2,ownership,require(msg.sender == owner),Vault,transferOwnership,[predicate] [operation axis] ownership: comparison inverted,operation,ownership
+B12_17,B.1.2,role management,require(msg.sender == owner),Vault,grantOperator,[predicate] [operation axis] role management: comparison inverted,operation,role management
+B12_18,B.1.2,state write,require(msg.sender == owner),Vault,setTreasury,[predicate] [operation axis] state write: comparison inverted,operation,state write
+B12_19,B.1.2,transfer/send,require(msg.sender == owner),Vault,withdraw,[predicate] [operation axis] transfer/send: comparison inverted,operation,transfer/send
+B12_20,B.1.2,call with value,require(msg.sender == owner),Vault,pay,[predicate] [operation axis] call with value: comparison inverted,operation,call with value
+B12_21,B.1.2,mint,require(msg.sender == owner),Vault,mint,[predicate] [operation axis] mint: comparison inverted,operation,mint
+B12_22,B.1.2,burn,require(msg.sender == owner),Vault,burn,[predicate] [operation axis] burn: comparison inverted,operation,burn
+B12_23,B.1.2,upgrade,require(msg.sender == owner),Vault,upgradeTo,[predicate] [operation axis] upgrade: comparison inverted,operation,upgrade
+B12_24,B.1.2,pause,require(msg.sender == owner),Vault,pause,[predicate] [operation axis] pause: comparison inverted,operation,pause
+B12_25,B.1.2,unpause,require(msg.sender == owner),Vault,unpause,[predicate] [operation axis] unpause: comparison inverted,operation,unpause
+B12_26,B.1.2,selfdestruct,require(msg.sender == owner),Vault,close,[predicate] [operation axis] selfdestruct: comparison inverted,operation,selfdestruct
+B12_27,B.1.2,delegatecall,require(msg.sender == owner),Vault,execute,[predicate] [operation axis] delegatecall: comparison inverted,operation,delegatecall
+B11_29,B.1.1,transfer/send,custom modifier,Vault,withdraw;onlyOwner,[mechanism axis] owner via custom modifier: guard removed,mechanism,owner via custom modifier
+B11_30,B.1.1,transfer/send,OpenZeppelin modifier,Vault,withdraw,[mechanism axis] owner via OpenZeppelin Ownable: guard removed,mechanism,owner via OpenZeppelin Ownable
+B11_31,B.1.1,transfer/send,inline require,Vault,withdraw,[mechanism axis] whitelist: guard removed,mechanism,whitelist
+B11_32,B.1.1,transfer/send,inline require,Vault,withdraw,[mechanism axis] custom role: guard removed,mechanism,custom role
+B11_33,B.1.1,transfer/send,OpenZeppelin modifier (B.1.2: inline hasRole),Vault,withdraw,[mechanism axis] OpenZeppelin AccessControl: guard removed,mechanism,OpenZeppelin AccessControl
+B11_34,B.1.1,transfer/send,helper + require,Vault,withdraw;_isAuthorized,[mechanism axis] internal predicate: guard removed,mechanism,internal predicate
+B11_35,B.1.1,transfer/send,external call + require,Vault,withdraw,[mechanism axis] external predicate: guard removed,mechanism,external predicate
+B11_36,B.1.1,transfer/send,inline require,Vault,withdraw,[mechanism axis] composite owner or operator: guard removed,mechanism,composite owner or operator
+B11_37,B.1.1,transfer/send,inline require,Vault,withdraw,[mechanism axis] on behalf of an account: guard removed,mechanism,on behalf of an account
+B12_28,B.1.2,transfer/send,custom modifier,Vault,withdraw;onlyOwner,[predicate] [mechanism axis] owner via custom modifier: predicate inverted,mechanism,owner via custom modifier
+B12_29,B.1.2,transfer/send,inline require,Vault,withdraw,[predicate] [mechanism axis] whitelist: predicate inverted,mechanism,whitelist
+B12_30,B.1.2,transfer/send,inline require,Vault,withdraw,[predicate] [mechanism axis] custom role: predicate inverted,mechanism,custom role
+B12_31,B.1.2,transfer/send,OpenZeppelin modifier (B.1.2: inline hasRole),Vault,withdraw,[predicate] [mechanism axis] OpenZeppelin AccessControl: predicate inverted,mechanism,OpenZeppelin AccessControl
+B12_32,B.1.2,transfer/send,helper + require,Vault,withdraw;_isAuthorized,[predicate] [mechanism axis] internal predicate: predicate inverted,mechanism,internal predicate
+B12_33,B.1.2,transfer/send,external call + require,Vault,withdraw,[predicate] [mechanism axis] external predicate: predicate inverted,mechanism,external predicate
+B12_34,B.1.2,transfer/send,inline require,Vault,withdraw,[predicate] [mechanism axis] composite owner or operator: predicate inverted,mechanism,composite owner or operator
+B12_35,B.1.2,transfer/send,inline require,Vault,withdraw,[predicate] [mechanism axis] on behalf of an account: predicate inverted,mechanism,on behalf of an account
+B12_36,B.1.2,transfer/send,require(msg.sender == owner),Vault,withdraw,[unenforced outcome] [error axis] comparison without require,error,comparison without require
+B12_37,B.1.2,transfer/send,require(msg.sender == owner),Vault,withdraw,[unenforced outcome] [error axis] result stored and never checked,error,result stored and never checked
+B12_38,B.1.2,transfer/send,require(msg.sender == owner),Vault,withdraw,[predicate] [error axis] disjunct not involving the caller,error,disjunct not involving the caller
+B12_39,B.1.2,transfer/send,require(msg.sender == owner),Vault,withdraw,[predicate] [error axis] caller validity instead of authorization,error,caller validity instead of authorization
