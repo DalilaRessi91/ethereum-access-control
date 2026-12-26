@@ -2,3 +2,5 @@
 * text=auto
 *.tar.xz binary
 *.jsonl text eol=lf
+# frozen annotations: keep the exact bytes that FROZEN.sha256 hashes
+empirical/validation/*.csv -text
