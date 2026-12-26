@@ -1,0 +1,101 @@
+item_id,is_operation_D,categories_D,site_label_D,site_incomplete_D,category_S,relevant_to_ac_S,confidence,evidence,note
+S001,yes,transfer/send (name),G,no,ERC-20 transfer of the contract LP tokens to the caller,yes,high,main.sol:1760 in PayMe.withdrawRequestedLP,member call named transfer on IERC20
+S002,yes,transfer/send (name),M,no,ether refund of the excess payment to the buyer,no,medium,"contracts/ying/IVBetaCCCPeriod.sol:393 in refundExcessPayment, reached only via _sale",not a privileged operation; incomplete set to no with medium confidence (ERC721A internals not fully read)
+S003,yes,transfer/send (name),G,no,ether transfer of the contract balance to the treasury,yes,high,main.sol:1224 in clearStuckBalance,
+S004,yes,mint (resolved); state write? no (call node),U,no,mint of MINIMUM_LIQUIDITY LP tokens to address(0) at the first deposit,no,high,main.sol:559 in AzurSwapV2Pair.mint; _mint has a body at L307,permissionless liquidity provision by design (Uniswap V2 pair)
+S005,yes,state write (structural),no observed entry,no,write of the burned token owner record inside ERC721A._burn,no,high,contracts/ERC721A.sol:565 in internal _burn; no call to _burn anywhere in the unit (grep over the 7 sources),S: unreachable in this deployment; the burn helper is library-style code never used by Textmaps
+S006,yes,"burn (resolved: the call references ERC1155CreatorImplementation.burn, which has a body in the unit)",U,no,external call burning ERC-1155 eggs of _receiver on the eggs contract,yes,medium,"NounCreepz.sol:100 in _transferTokensOnClaim; the call is external (receiver is the state variable eggs), so it is not followed as an edge","S: verifyClaim checks the eggs of msg.sender while the burn takes them from _receiver, chosen by the caller; a holder who approved NounCreepz can have their eggs burned by someone else's claim (identity mismatch). Incomplete set to no with medium confidence (thirdweb/ERC721A internals not fully read)."
+S007,yes,mint (resolved),U,no,test-helper mint of mock tokens,no,high,MockToken.sol:164 in MockNonERC20Token.mint,S: a test mock deployed on-chain; open minting is intended for tests
+S008,yes,pause (resolved),G,no,pause of the ERC-1155 token by the admin role,yes,high,Shared1155Token.sol:51 in pause,
+S009,yes,delegatecall (solidity member; typed only if the AST carries the type id),no observed entry,no,delegatecall inside the OpenZeppelin Address.functionDelegateCall library helper,no,high,"main.sol:199 in library Address; functionDelegateCall is called only by its own 2-argument overload (L183), which no contract calls",S: dead library code in this flattened deployment
+S010,yes,mint (resolved),U,no,mint of bToken credit against a deposit of the underlying token,no,high,BToken.sol:144 in mint,"S: deposit-backed, permissionless by design"
+S011,yes,unpause (resolved),G,no,unpause of the mint contract by the owner,yes,high,ETHWalkersMiamiFriendsMintv2.sol:49 in setPaused,
+S012,yes,state write,no observed entry,no,dependency address set in the constructor,no,high,NFTManager.sol:32 in constructor,reached only in the construction phase
+S013,yes,upgrade (resolved),G,no,UUPS upgrade of the implementation of JosephDai,yes,medium,main.sol:2771 in ERC1967UpgradeUpgradeable._upgradeToAndCall,file fallback; flattened file contains the whole hierarchy
+S014,yes,state write,M,no,marks a signed offer nonce as used (replay protection),no,high,Exchange.sol:125 in validateOffer,"S: bookkeeping of a signature-based authorization, not itself a privileged operation"
+S015,yes,call with value,G,no,owner withdrawal of the contract ether balance,yes,high,LootShopSeries1.sol:168 in withdraw,
+S016,yes,role management,G,no,role grant by the role admin (AccessControl),yes,high,AccessControlUpgradeable.sol:180 in grantRole,abstract base; roots come from the two concrete heirs
+S017,yes,upgrade (resolved),G,no,proxy upgrade by the proxy admin,yes,high,TransparentUpgradeableProxy.sol:751 in upgradeToAndCall,
+S018,yes,state write,M,no,vault share supply increase on mint (deposits) and on fee minting,no,high,ERC20.sol:205 in ERC20._mint (solmate),S: deposit/mint are permissionless by design; the fee path is reached only by active strategies
+S019,yes,state write,M,no,"ERC-20 allowance write (approve, transferFrom, router approvals during swaps, owner airdrop helper)",no,high,main.sol:437 in ERC20._approve,S: allowance bookkeeping in the caller's own name
+S020,yes,state write,M,no,enables a collateral asset for a SetToken (module configuration),yes,high,AaveLeverageModule.sol:1275 in _addCollateralAssets,D misses the manager check passed as a parameter on initialize
+S021,yes,state write,no observed entry,no,initial admin accounts written in the constructor,no,high,TheLittleKingsOld.sol:74 in constructor,reached only in the construction phase
+S022,yes,pause (resolved),G,no,pause of the token by the pauser role,yes,high,main.sol:1792 in Ofe.pause,
+S023,yes,call with value,G,no,owner withdrawal of the contract ether balance,yes,high,main.sol:2058 in withdraw,
+S024,yes,call with value,G,no,owner adds the initial liquidity with the contract ether at launch,yes,high,main.sol:297 in SFT,
+S025,yes,state write,no observed entry,no,initial supply minted in the constructor,no,high,main.sol:220 in ERC20._mint,reached only from the constructor
+S026,yes,ownership (resolved),G,no,ownership transfer by the owner or by a second hidden owner,yes,high,main.sol:750 in Ownable.transferOwnership,"S: onlyOwner also admits _secreOwner, a backdoor-like second owner"
+S027,yes,mint (name),M,no,borrowing fee minted to the ecosystem fund when a trove takes on debt,no,high,BorrowerOperations.sol:548 in _sendFeeToEcosystemFund,"S: protocol fee minting triggered by ordinary users, permissionless by design; mint is a call on the external token"
+S028,yes,transfer/send (name),U,no,automatic swap of the marketing tax sent in ether to the fixed development wallet during transfers,no,high,main.sol:994 in swapAndSendToMarketing,S: the recipient is fixed; triggered by ordinary transfers by design
+S029,yes,state write,M,no,tax accounting on a sell inside the token transfer,no,high,main.sol:581 in GME._transfer,"S: accounting, not a privileged operation"
+S030,yes,burn (resolved),no observed entry,no,"ERC721A internal burn wrapper, never called by the collection",no,high,main.sol:1209 in ERC721A._burn(uint256),ZMYC does not call _burn
+S031,yes,state write,M,no,"timestamp of the automatic LP burn, updated during transfers",no,high,geek.sol:1331 in autoBurnLiquidityPairTokens,"S: automatic tokenomics, not a privileged operation"
+S032,yes,selfdestruct,G,no,contract destruction by the deployer role,yes,high,CAEMintingFactory.sol:279 in selfDestruct,
+S033,yes,call with value,U,no,automatic swap-back paying the buyback fee receiver in BNB during transfers,no,high,main.sol:342 in swapBack,"S: fixed recipient, triggered by ordinary transfers"
+S034,yes,unpause (resolved),G,no,unpause of the token by the owner,yes,high,ProofOfAttendanceIMX.sol:79 in unpause,
+S035,yes,state write,M,no,restores the tax fee after a fee-less transfer,no,high,main.sol:1050 in restoreAllFee,S: internal fee bookkeeping; the fee values are not chosen by the caller
+S036,yes,state write,M,no,buy-side tax accounting inside the token transfer,no,high,main.sol:668 in Orbit._transfer,S: accounting; airdropToWallets uses super._transfer and does not reach this site
+S037,yes,pause (resolved),G,no,pause of the collection by the owner or an admin,yes,high,GlobTokens.sol:113 in pause,
+S038,yes,call with value,U,no,automatic swap-and-liquify adding liquidity to the owner during transfers,no,high,main.sol:1080 in _addLiquidity,S: triggered by ordinary transfers; LP tokens go to owner()
+S039,yes,transfer/send (name),G,no,withdrawal of the mint proceeds split between the owner and the admin,yes,high,MFers.sol:196 in withdraw,
+S040,yes,call with value,G,no,owner opens trading by adding the initial liquidity with the contract ether,yes,high,FINAL.sol:308 in openTrading,
+S041,yes,state write,M,no,reentrancy flag set by the lockTheSwap modifier around the automatic swap,no,high,main.sol:183 in modifier lockTheSwap,"S: internal flag, not a privileged operation; reached through ordinary transfers and multiSendTokens"
+S042,yes,state write,M,no,sell-side tax accounting inside the token transfer,no,high,main.sol:1201 in _transfer,S: accounting
+S043,yes,call with value,U,no,automatic swap adding liquidity for the liquidity wallet during transfers,no,high,main.sol:436 in tokenSwap,S: tokenomics triggered by ordinary transfers
+S044,yes,call with value,U,no,automatic swap-back adding liquidity to the auto-liquidity receiver during transfers,no,high,main.sol:639 in swapBack,S: tokenomics triggered by ordinary transfers
+S045,yes,state write,no observed entry,no,development wallet set in the constructor,no,high,main.sol:994 in Rowaiaru constructor,reached only in the construction phase
+S046,yes,state write,M,no,reward-per-share accounting updated on every staking action,no,high,SpectreLabzStaking.sol:832 in _updatePool,S: accounting; users trigger it through deposit/withdraw by design
+S047,yes,mint (name),U,no,users claim artdrop NFTs for the gazette tokens they hold,no,medium,RedlionGazetteManager.sol:127 in claimArtdrop,"S: the mint is a call on the external artdrop collection, which may enforce eligibility itself; not judged from this unit"
+S048,yes,role grant (resolved),U,no,admin roles granted to the owner and the factory during initialization,yes,high,GranularRoles.sol:73 in _initRoles,"S: one-shot initializer protection, not a caller check"
+S049,yes,state write,M,no,balance update of the base ERC20 transfer,no,high,main.sol:277 in ERC20._transfer,S: ordinary token accounting
+S050,yes,call with value,U,no,low-level call used by SafeERC20 when the payment splitter releases ERC20 shares,no,high,main.sol:400 in Address.functionCallWithValue,"S: value is 0 on this path; release pays each payee its own share, permissionless by design"
+S051,yes,unpause (resolved),G,no,pause and unpause of the collection by the owner,yes,high,capies.sol:132 in setPaused,
+S052,yes,call with value,U,no,automatic swap-back adding liquidity to the dev wallet during transfers,no,high,main.sol:1340 in addLiquidity,S: tokenomics triggered by ordinary transfers
+S053,yes,transfer/send (name),U,no,rescue of any ERC20 held by the contract to the fixed dev wallet,yes,high,main.sol:756 in rescueERC20,"S: anyone can call it; the recipient is fixed, so the exposure is forcing the transfer to the dev wallet (rescueETH L751 is the same)"
+S054,yes,call with value,no observed entry,no,"Address library low-level call, never used by the token",no,high,main.sol:363 in Address._functionCallWithValue,using Address for address is declared but no .functionCall is made
+S055,yes,mint (name),no observed entry,no,"ERC721 internal safe mint, never called by the collection",no,high,main.sol:294 in ERC721._safeMint,neither _safeMint overload is called
+S056,yes,call with value,no observed entry,no,"Address.sendValue, never used",no,high,main.sol:164 in Address.sendValue,no call to sendValue in the unit
+S057,yes,upgrade (resolved),G,no,implementation upgrade of the transparent proxy by its admin,yes,high,TransparentUpgradeableProxy.sol:484 in ERC1967Upgrade._upgradeTo,
+S058,yes,ownership (resolved),G,no,ownership transfer by the owner,yes,high,main.sol:94 in Ownable.transferOwnership,
+S059,yes,state write,M,no,balance update of the base ERC20 transfer,no,high,main.sol:391 in ERC20._transfer,S: ordinary token accounting
+S060,yes,state write,M,no,early-sell tax rate switched on during a sell in the token transfer,no,high,main.sol:1148 in _transfer,"S: fee logic driven by the seller history, not a privileged configuration"
+S061,yes,selfdestruct,G,no,contract destruction by the owner,yes,high,main.sol:38 in kill,
+S062,yes,state write,G,no,cooldown timestamp of the owner-triggered LP burn,yes,high,KHB.sol:1307 in manualBurnLiquidityPairTokens,S: the privileged operation is the LP burn in the same function
+S063,yes,state write,no observed entry,no,pair address created and stored in the constructor,no,high,main.sol:375 in PulseClassic constructor,reached only in the construction phase
+S064,yes,selfdestruct,G,no,contract destruction by the admin read from the admin vault,yes,high,main.sol:1147 in kill,
+S065,yes,ownership (resolved),no observed entry,no,ownership handed to the deployer at the end of the constructor,no,high,main.sol:515 in INFL constructor,reached only in the construction phase
+S066,yes,mint (name),U,no,"users add liquidity through the Pendle router, which mints LP tokens on the market",no,high,ActionAddRemoveLiq.sol:122 in addLiquidityDualTokenAndPt,S: permissionless router by design; mint is a call on the external market
+S067,yes,state write,M,no,"holder map of the dividend tracker, writable through a public setter",yes,high,main.sol:1182 in TokenDividendTracker.MAPSet,"S: MAPSet is public with no guard, while the intended path setBalance is onlyOwner: anyone can insert or overwrite holder entries in the processing list"
+S068,yes,state write,no observed entry,no,"burn counter of ERC721A, burn never used by the collection",no,high,main.sol:1131 in ERC721A._burn,Penguins does not call _burn
+S069,yes,ownership (resolved),U,no,initial owner set when a SeaDrop clone is initialized,yes,high,ERC721SeaDropCloneable.sol:33 in initialize,S: one-shot initializer protection; clones are normally initialized atomically by the factory
+S070,yes,role grant (resolved),no observed entry,no,minter role granted to the deployer in the constructor,no,high,SBTwithMint.sol:28 in constructor,reached only in the construction phase
+S071,yes,state write,M,no,buy-side liquidity tax accounting inside the token transfer,no,high,main.sol:1390 in _transfer,S: accounting
+S072,yes,state write,M,no,records that a cross-chain user owns the last parlay bought by the adapter,yes,medium,CrossChainAdapter.sol:613 in _updateParlayDetails,"S: executeBuyMessage has no caller check and executeSportBuyMessage checks only the _sender parameter, so anyone can drive the buy path and the ownership records; likely a missing guard, impact not traced"
+S073,yes,call with value,U,no,ETH payout of the Smardex router to users,no,high,TransferHelper.sol:39 in safeTransferETH,S: permissionless router; users receive their own swap/withdrawal proceeds
+S074,yes,state write,U,no,last claim time of the caller in the staking contract,no,high,FomoStaking.sol:373 in _claimRewards,"S: per-user accounting keyed on _msgSender(): resource ownership, not a privilege"
+S075,yes,state write,M,no,reentrancy flag reset by the lockTheSwap modifier after the automatic swap,no,high,Shibarium Mixer.sol:156 in modifier lockTheSwap,S: internal flag
+S076,yes,state write,M,no,sell-side dev tax accounting inside the token transfer,no,high,BlackBull.sol:924 in _transfer,S: accounting
+S077,yes,transfer/send (name),G,no,withdrawal of contract ether to any address by the funding wallet or the owner,yes,high,main.sol:1137 in withdrawContractFunds,
+S078,yes,mint (name),G,no,digital merch minted when a holder burns the matching merch token,no,high,AnimeMetaverseReward.sol:335 in mintDigitalMerch,"S: redemption of the caller own tokens, not a privileged mint"
+S079,yes,approve (name),M,no,ERC20 allowance write,no,high,himitsu.sol:203 in _approve,S: ordinary allowance logic; owner is msg.sender or address(this)
+S080,yes,ownership (resolved),G,no,renounce ownership by the owner,yes,high,main.sol:524 in Ownable.renounceOwnership,
+S082,yes,mint (name),G,no,"partner-sale mint for holders of partner collections, once per account",no,high,Degen.sol:128 in mintPartner,S: eligibility by holding partner tokens plus a per-account quota; a sale rule rather than an administrative privilege
+S081,yes,burn (name),U,no,"fee collection: part of the unlocked fees is burned, the rest sent to the fixed fee collector",no,high,SHO.sol:350 in collectFees,S: permissionless keeper-style function with fixed recipients; _burn calls burn on the external token
+S083,yes,call with value,no observed entry,no,"TransferHelper.safeTransferETH, never used by the multisender",no,high,MultiSenderOnlyOwner.sol:50 in TransferHelper.safeTransferETH,no call to safeTransferETH in the unit
+S084,yes,state write,no observed entry,no,max wallet limit set in the constructor,no,high,main.sol:631 in DOREEN constructor,reached only in the construction phase
+S085,yes,call with value,U,no,Stargate bridge call forwarding the user fee in ether,no,high,Stargate.sol:271 in bridgeERC20To,"S: bridge implementation meant to be reached through the Socket gateway; the caller pays its own tokens and value, permissionless by design"
+S086,yes,call with value,no observed entry,no,"Address library low-level call, never used by the collection",no,high,main.sol:326 in Address.functionCallWithValue,no .functionCall or .functionCallWithValue in the unit
+S087,yes,state write,M,no,bid counter reset when a new auction is created after settlement,no,high,SweepersAuctionHouse.sol:266 in _createAuction,"S: auction lifecycle, permissionless settlement by design"
+S088,yes,mint (name),G,no,owner gifts one of the first three NFTs,yes,high,main.sol:1067 in ERC721._safeMint,
+S089,yes,transfer/send (name),U,no,rescue of any foreign token held by the contract to the fixed team wallet,yes,high,main.sol:656 in remove_Random_Tokens,"S: public with no caller check; the recipient is fixed, so the exposure is forcing the transfer"
+S090,yes,transfer/send (name),U,no,LP tokens of the caller sent to the pair to be burned during a swap,no,high,PancakeLpMarket.sol:83 in _swapPairToSingle,S: swap router logic on tokens the caller deposited in the same call
+S091,yes,role grant (resolved),U,no,"governor, guardian and keeper roles granted when the lender strategy is initialized",yes,high,AccessControlAngleUpgradeable.sol:215 in _setupRole,"S: one-shot initializer protection, not a caller check"
+S092,yes,burn (resolved),no observed entry,no,"ERC721A internal burn wrapper, never called",no,high,ERC721A.sol:904 in _burn(uint256),no call to _burn outside ERC721A
+S093,yes,burn (resolved),no observed entry,no,"ERC721A internal burn wrapper, never called",no,high,ERC721A.sol:904 in _burn(uint256),no call to _burn outside ERC721A
+S094,yes,state write,G,no,reset of the Rampp surcharge balance after paying the surcharge recipients,yes,high,main.sol:1508 in _withdrawAllSurcharges,
+S095,yes,call with value,no observed entry,no,"Address library low-level call, never used by the token",no,high,ElonTrump.sol:60 in Address._functionCallWithValue,using Address for address is declared but no .functionCall is made
+S096,yes,call with value,no observed entry,no,"Address.sendValue, never used by the collection",no,high,ERC721Community.sol:159 in Address.sendValue,no call to sendValue in the unit
+S097,yes,transfer/send (name),U,no,automatic tax swap sent in ether to the hard-coded marketing wallet during transfers,no,high,main.sol:794 in swapAndSendToFee,"S: fixed recipient, triggered by ordinary transfers"
+S098,yes,call with value,U,no,automatic swap-back adding liquidity sent to the dead address during transfers,no,high,main.sol:838 in addLiquidity,S: tokenomics triggered by ordinary transfers
+S099,yes,state write,M,no,reentrancy flag set by lockTheSwap around the automatic swap,no,high,main.sol:210 in modifier lockTheSwap,S: internal flag
+S100,yes,mint (resolved),U,no,staked NOTE minted to the caller against the BPT or assets it deposits,no,high,ERC20VotesUpgradeable.sol:169 in _mint,"S: deposit-for-shares mint, permissionless by design"

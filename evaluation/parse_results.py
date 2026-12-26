@@ -8,12 +8,15 @@ that report a function name themselves that name is used. `in_case_code` is
 False for findings located in inlined library code (OpenZeppelin), which are
 kept but not used for scoring.
 """
-import csv, glob, json, os, re, sys
+import csv, glob, json, os, re, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 INPUTS = os.path.join(ROOT, "tool_inputs")
-XR = os.path.join(ROOT, "results", "raw")
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import raw_outputs
+_TMP = tempfile.TemporaryDirectory()  # the raw outputs, extracted from results/raw/<tool>.tar.xz
+XR = _TMP.name
 SB = os.path.join(XR, "smartbugs")
 OUT = os.path.join(ROOT, "results", "derived")
 
@@ -282,7 +285,7 @@ def parse_somo():
 
 
 def parse_smartbugs():
-    """SmartBugs result.json files: results/raw/smartbugs/<tool>/<runid>/<v1|v2|v1_bin|v2_bin>/<input_id>/result.json.
+    """SmartBugs result.json files: smartbugs/<tool>/<runid>/<v1|v2|v1_bin|v2_bin>/<input_id>/result.json.
     Several runs may cover the same input (restarts); a successful result is preferred,
     otherwise the failure of the last run in run-id order is kept."""
     best = {}
@@ -308,6 +311,7 @@ def parse_smartbugs():
 
 
 if __name__ == "__main__":
+    raw_outputs.unpack(target=XR)
     for p in (parse_slither, parse_semgrep, parse_solhint, parse_smartcheck, parse_mythril,
               parse_achecker, parse_aderyn, parse_wake, parse_somo, parse_smartbugs):
         try:

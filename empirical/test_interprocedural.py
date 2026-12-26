@@ -139,13 +139,14 @@ CASES = [
 class InterproceduralTests(unittest.TestCase):
     def test_manually_specified_call_paths(self):
         compilers = ac_ast.compilers()
+        tokenize = ac_ast.reference_constructs()
         self.assertEqual(len(CASES), 31)
         for label, source, expected_path, expected_reason in CASES:
             with self.subTest(case=label):
                 payload = ("pragma solidity ^0.8.20; " + source).encode()
                 tree, compiler = ac_ast.parse(payload, compilers)
                 self.assertIsNotNone(tree, compiler)
-                features = ac_ast.analyze(tree, payload)
+                features = ac_ast.analyze(tree, payload, tokenize)
                 rows = {row[0]: row for row in features["nodes"]}
                 actual_paths, reasons, entry_count = [], [], 0
                 for item in features["interprocedural"]:
@@ -193,7 +194,7 @@ class InterproceduralTests(unittest.TestCase):
                     header = ac_ast.COMPACT_HEADER.search(output)
                     self.assertIsNotNone(header)
                     typed_ast, _ = json.JSONDecoder().raw_decode(output[header.end():])
-                    typed = ac_ast.analyze(typed_ast, payload)
+                    typed = ac_ast.analyze(typed_ast, payload, tokenize)
                     evidence, = typed["interprocedural"]
                     entry, = evidence["entries_after_candidate_guard"]
                     witness, = entry["operation_paths"]
@@ -208,7 +209,7 @@ class InterproceduralTests(unittest.TestCase):
                     self.assertEqual(ac_ast.parameter_signature(raw_function), ("address",))
                     self.assertEqual(nodes[fn_id][6]["name"], "bump")
                     direct = ac_ast.direct_features({"main": typed_ast}, {"main": payload},
-                                                     {"main"})["main"]
+                                                     {"main"}, tokenize)["main"]
                     direct_pairs = [pair for pair in direct["pairs"]
                                     if pair[0] == "runtime" and "state_write" in pair[6]]
                     pair, = direct_pairs
@@ -263,7 +264,8 @@ class InterproceduralTests(unittest.TestCase):
         compiler = ac_ast.compilers()
         tree, status = ac_ast.parse(src, compiler)
         self.assertIsNotNone(tree, status)
-        result = ac_ast.direct_features({"main": tree}, {"main": src}, {"main"})["main"]
+        result = ac_ast.direct_features({"main": tree}, {"main": src}, {"main"},
+                                        ac_ast.reference_constructs())["main"]
         nodes = {n["id"]: n for n in ac_ast.walk(tree)}
         subject = next(n["id"] for n in nodes.values() if
                        n["nodeType"] == "ContractDefinition" and n["name"] == "Subject")
@@ -294,11 +296,158 @@ class InterproceduralTests(unittest.TestCase):
         }"""
         tree, status = ac_ast.parse(src, ac_ast.compilers())
         self.assertIsNotNone(tree, status)
-        result = ac_ast.direct_features({"main": tree}, {"main": src}, {"main"})["main"]
+        result = ac_ast.direct_features({"main": tree}, {"main": src}, {"main"},
+                                        ac_ast.reference_constructs())["main"]
         pair, = result["pairs"]
         self.assertEqual(ac_ast.label(pair[4], 7), "guarded_only")
         self.assertEqual(pair[5], [])
 
+    def test_loop_exits_and_modifier_continuations(self):
+        source = b"""pragma solidity ^0.8.20;
+        contract Subject {
+            address owner;
+            uint n;
+            modifier suffix() { _; n = 1; }
+            modifier outer() { _; n = 2; }
+            modifier inner() { _; require(msg.sender == owner); n = 3; }
+            modifier accepts(uint) { _; }
+            modifier skips(bool run) { if (run) { _; } }
+            function argument() internal returns (uint) { n = 4; return 0; }
+            function mandatory() external {
+                do { require(msg.sender == owner); } while (false);
+                n = 5;
+            }
+            function exitsByBreak() external {
+                while (true) { require(msg.sender == owner); break; }
+                n = 6;
+            }
+            function exitsAfterContinue() external {
+                do { require(msg.sender == owner); continue; n = 7; } while (false);
+                n = 8;
+            }
+            function condition() internal returns (bool) { n = 18; return false; }
+            function postTest() external {
+                do { require(msg.sender == owner); } while (condition());
+                n = 19;
+            }
+            function update() internal { n = 9; }
+            function exitsFor(bool repeat) external {
+                for (; repeat; update()) { require(msg.sender == owner); continue; }
+                n = 10;
+            }
+            function nestedLoop() external {
+                while (true) { while (true) { break; } n = 11; break; }
+                n = 12;
+            }
+            function infinite() external { for (;;) { continue; } n = 13; }
+            function deadBody() external { while (false) { n = 14; } n = 15; }
+            function stops() external suffix { revert(); }
+            function normalReturn() external suffix returns (uint) {
+                require(msg.sender == owner); return 0; n = 16;
+            }
+            function composedModifiers() external outer inner {}
+            function withArgument() external accepts(argument()) {}
+            function conditionalModifier(bool run) external outer skips(run) { n = 17; }
+        }"""
+        tree, status = ac_ast.parse(source, ac_ast.compilers())
+        self.assertIsNotNone(tree, status)
+        result = ac_ast.direct_features({"main": tree}, {"main": source}, {"main"},
+                                        ac_ast.reference_constructs())["main"]
+        nodes = {node["id"]: node for node in ac_ast.walk(tree)}
+        sites = {}
+        for site, span, categories in result["sites"]:
+            if "state_write" in categories:
+                start, size, _ = map(int, span.split(":"))
+                sites[site] = source[start:start+size].decode()
+        observed = {}
+        for phase, _, entry_id, site, masks, _, categories, _ in result["pairs"]:
+            if phase == "runtime" and "state_write" in categories:
+                observed.setdefault(nodes[entry_id]["name"], {})[sites[site]] = masks
+        self.assertEqual(observed, {
+            "mandatory": {"n = 5": 2},
+            "exitsByBreak": {"n = 6": 2},
+            "exitsAfterContinue": {"n = 8": 2},
+            "postTest": {"n = 18": 2, "n = 19": 2},
+            "exitsFor": {"n = 9": 2, "n = 10": 3},
+            "nestedLoop": {"n = 11": 1, "n = 12": 1},
+            "deadBody": {"n = 15": 1},
+            "normalReturn": {"n = 1": 2},
+            "composedModifiers": {"n = 2": 2, "n = 3": 2},
+            "withArgument": {"n = 4": 1},
+            "conditionalModifier": {"n = 2": 1, "n = 17": 1},
+        })
+        self.assertTrue({"n = 7", "n = 13", "n = 14", "n = 16"} <= set(sites.values()))
+
+
+    def test_guard_masks_on_normal_return_from_internal_calls(self):
+        source = b"""pragma solidity ^0.8.20;
+        abstract contract Base {
+            address owner;
+            uint n;
+            function authorize() internal virtual;
+            function enter() external { authorize(); n = 1; }
+        }
+        contract Subject is Base {
+            modifier gated() { require(msg.sender == owner); _; }
+            function authorize() internal override gated {}
+            function maybe(bool check) internal {
+                if (!check) return;
+                require(msg.sender == owner);
+            }
+            function enterMixed(bool check) external { maybe(check); n = 2; }
+            function stop() internal { revert(); }
+            function enterStopped() external { stop(); n = 3; }
+            function permitOrRevert(bool check) internal {
+                if (!check) revert();
+                require(msg.sender == owner);
+            }
+            function enterOrRevert(bool check) external { permitOrRevert(check); n = 4; }
+            function ordered() internal { n = 5; require(msg.sender == owner); n = 6; }
+            function enterOrdered() external { ordered(); n = 7; }
+            function chain() internal { authorize(); }
+            function enterChain() external { chain(); n = 8; }
+            function recurse(uint depth) internal {
+                if (depth == 0) { require(msg.sender == owner); return; }
+                recurse(depth - 1);
+            }
+            function enterRecursive(uint depth) external { recurse(depth); n = 9; }
+            function never() internal { never(); }
+            function enterNever() external { never(); n = 10; }
+        }"""
+        compiler = ac_ast.compilers()[(0, 8, 29)]
+        payload = {
+            "language": "Solidity",
+            "sources": {"main": {"content": source.decode()}},
+            "settings": {"outputSelection": {"*": {"": ["ast"]}}},
+        }
+        result = subprocess.run([compiler, "--standard-json"], input=json.dumps(payload),
+                                capture_output=True, check=True, text=True, timeout=15)
+        output = json.loads(result.stdout[result.stdout.index("{"):])
+        errors = [error for error in output.get("errors", ()) if error["severity"] == "error"]
+        self.assertEqual(errors, [])
+        tree = output["sources"]["main"]["ast"]
+        evidence = ac_ast.direct_features({"main": tree}, {"main": source}, {"main"},
+                                          ac_ast.reference_constructs())["main"]
+        nodes = {node["id"]: node for node in ac_ast.walk(tree)}
+        inventory = {}
+        for uid, span, categories in evidence["sites"]:
+            if "state_write" in categories:
+                start, size, _ = map(int, span.split(":"))
+                inventory[uid] = source[start:start+size].decode()
+        observed = {}
+        for phase, _, entry_id, site, masks, _, categories, _ in evidence["pairs"]:
+            if phase == "runtime" and "state_write" in categories:
+                observed.setdefault(nodes[entry_id]["name"], {})[inventory[site]] = masks
+        self.assertEqual(observed, {
+            "enter": {"n = 1": ac_ast.mask_set(ac_ast.OTHER)},
+            "enterMixed": {"n = 2": ac_ast.mask_set(0) | ac_ast.mask_set(ac_ast.OTHER)},
+            "enterOrRevert": {"n = 4": ac_ast.mask_set(ac_ast.OTHER)},
+            "enterOrdered": {"n = 5": ac_ast.mask_set(0), "n = 6": ac_ast.mask_set(ac_ast.OTHER),
+                             "n = 7": ac_ast.mask_set(ac_ast.OTHER)},
+            "enterChain": {"n = 8": ac_ast.mask_set(ac_ast.OTHER)},
+            "enterRecursive": {"n = 9": ac_ast.mask_set(ac_ast.OTHER)},
+        })
+        self.assertTrue({"n = 3", "n = 10"} <= set(inventory.values()))
 
     def test_legacy_abstract_runtime_population(self):
         compiler = ac_ast.compilers().get((0, 4, 26))
@@ -306,19 +455,28 @@ class InterproceduralTests(unittest.TestCase):
             self.skipTest("solc 0.4.26 is unavailable")
         source = b"""pragma solidity 0.4.26;
           contract Base {
-              uint counter;
+              uint counter; address owner;
               function Base() public { counter = 1; }
               function () public payable { counter = 2; }
+              function oldContinue() public {
+                  do { require(msg.sender == owner); continue; } while (false);
+                  counter = 3;
+              }
               function missing() public;
           }
           contract Subject is Base { function missing() public {} }
         """
         tree, status = ac_ast.parse(source, {(0, 4, 26): compiler}, "0.4.26")
         self.assertIsNotNone(tree, status)
-        result = ac_ast.direct_features({"main": tree}, {"main": source}, {"main"})["main"]
+        result = ac_ast.direct_features({"main": tree}, {"main": source}, {"main"},
+                                         ac_ast.reference_constructs())["main"]
         nodes = {n["id"]: n for n in ac_ast.walk(tree)}
         runtime = {nodes[row[1]]["name"] for row in result["pairs"] if row[0] == "runtime"}
         constructor = {nodes[row[1]]["name"] for row in result["pairs"] if row[0] == "constructor"}
+        self.assertNotIn("oldContinue", runtime)
+        self.assertIn("legacy_do_while_continue_beyond_bound", {
+            reason for _, _, _, frontier in result["frontiers"] for _, reason in frontier
+        })
         self.assertEqual(runtime, {"Subject"})
         self.assertEqual(constructor, {"Base"})
 

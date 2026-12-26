@@ -1,7 +1,7 @@
 """Build the tool inputs (run `forge build` and `FOUNDRY_PROFILE=dlt forge build` in benchmark/ first): one directory per contract file, source flattened (OZ inlined),
 file named after the main contract (for SmartBugs --main), plus deployment (.hex)
 and runtime (.rt.hex) bytecode from the forge artifacts (EVM paris, optimizer off)."""
-import csv, hashlib, json, os, re, shutil, subprocess, sys
+import csv, glob, hashlib, json, os, re, shutil, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BENCH = os.path.join(ROOT, "benchmark")
 OUT = os.path.join(ROOT, "tool_inputs")
@@ -66,6 +66,16 @@ def same(old, new, is_hex):
         return strip_metadata(old) == strip_metadata(new)
     return PATH_COMMENT.sub("// src/", old) == PATH_COMMENT.sub("// src/", new)
 
+def selectors():
+    """The 4-byte selectors of the functions of every pair input, used by evaluation/score.py. Always written from the artifacts."""
+    rows = set()
+    for art in glob.glob(os.path.join(BENCH, "out", "pairs", "*.sol", "*.json")):
+        cid = os.path.basename(os.path.dirname(art))[:-4]
+        if re.fullmatch(r"B\d+_\d+_\w+", cid):
+            for sig, sel in (json.load(open(art)).get("methodIdentifiers") or {}).items():
+                rows.add((cid, sel, sig.split("(")[0]))
+    return [("input_id", "selector", "function"), *sorted(rows)]
+
 CHECK = "--check" in sys.argv
 MISMATCH = []
 
@@ -99,13 +109,18 @@ if __name__ == "__main__":
             cid = f'{m["case_id"]}_proxy'
             ok = emit("pairs", cid, "benchmark/" + m["shared_file"], smain, "default")
             rows.append(("pairs", cid, "shared", smain, "benchmark/" + m["shared_file"], ok))
+    sel, sel_file = selectors(), os.path.join(OUT, "selectors.csv")
     if CHECK:
+        if [tuple(r) for r in csv.reader(open(sel_file))] != sel:
+            MISMATCH.append("tool_inputs/selectors.csv")
         print(len(rows), "inputs;", len(MISMATCH), "files differ from the current sources and artifacts")
         for m in MISMATCH:
             print("  differs:", m)
         sys.exit(1 if MISMATCH else 0)
     with open(os.path.join(OUT, "inputs.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["dataset", "input_id", "kind", "main_contract", "source", "has_bytecode"]); w.writerows(rows)
+    with open(sel_file, "w", newline="") as f:
+        csv.writer(f, lineterminator="\n").writerows(sel)
     # full SHA-256 of every analysed file, for the replication package
     with open(os.path.join(OUT, "inputs_sha256.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["file", "sha256"])

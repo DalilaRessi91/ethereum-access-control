@@ -1,5 +1,5 @@
 """Build case_spec.csv: for every benchmark case, the defect locations and the properties
-that count as Exact. Built only from the manifest, the sources and rule_properties.csv
+that count as Exact. Built only from the manifest, the sources, rule_properties.csv and llm_vocabulary.csv
 (never from tool or model outputs). Partial is not listed per case: it is any property
 mapped to the case's leaf that is not Exact for the case. Review this file, then freeze it."""
 import csv, os, re
@@ -42,6 +42,11 @@ def default_exact(r, src):
         if op == 'role management': E.add('unauthorized-write-to-authorization-state')
         if op in ('delegatecall', 'upgrade'): E |= {'caller-chosen-delegatecall-destination', 'unauthorized-critical-call'}
         if op == 'call with value' and ether(src): E.add('unauthorized-critical-call')
+        # operations that no detector rule targets: their properties come from llm_vocabulary.csv
+        if op == 'mint': E.add('unauthorized-mint')
+        if op == 'pause': E.add('unauthorized-pause')
+        if op == 'unpause': E.add('unauthorized-unpause')
+        if op == 'state write': E.add('unauthorized-parameter-write')
     if leaf in ('B.2.1', 'B.2.2'): E |= {'tx-origin-use', 'tx-origin-authorization'} if leaf == 'B.2.1' else {'tx-origin-use'}
     if leaf == 'B.3.2': E.add('public-internal-routine')
     if leaf in ('B.4.1', 'B.4.2', 'B.4.3'): E |= {'unprotected-initializer', 'unauthorized-write-to-authorization-state'}
@@ -63,6 +68,12 @@ ADD = {  # defect-specific properties
  'B12_12': {'unvalidated-context-identity'}, 'B12_44': {'unvalidated-context-identity'},
  'B32_04': {'missing-visibility-specifier'}, 'B42_02': {'never-written-variable'}, 'B42_05': {'proxy-storage-collision'},
  'B5_07': {'packed-encoding-collision'},
+ # defects that no detector rule targets (llm_vocabulary.csv)
+ 'B5_01': {'signature-replay'}, 'B5_02': {'ecrecover-zero-address-accepted'}, 'B5_03': {'signature-field-not-bound'},
+ 'B5_04': {'signature-field-not-bound', 'signature-replay'}, 'B5_05': {'signature-malleability'}, 'B5_06': {'unauthorized-signer-accepted'},
+
+ 'B31_03': {'public-state-read-by-contract'}, 'B31_04': {'public-state-read-by-contract'}, 'B61_02': {'msg-sender-spoofing'},
+ 'B44_01': {'misnamed-constructor'}, 'B44_02': {'misnamed-constructor'}, 'B44_03': {'misnamed-constructor'},
 }
 DROP = {  # defaults that do not describe the case
  'B32_04': {'public-internal-routine'},       # public by default (no specifier), not an internal routine made public
@@ -74,6 +85,58 @@ DROP['B32_01'] = set()
 # the compositional case is scored on its library pair, whose defect is an unprotected initializer
 ADD['B61_01'] = {'unprotected-initializer', 'unauthorized-write-to-authorization-state'}
 SCORING_LEAF = {'B61_01': 'B.4.1'}
+
+# Behavioural criterion (2026-12-23): a property is Exact for a case when fixing what it describes in the
+# vulnerable version would make the exploit test fail and keep the legitimate-use test passing. Applying it
+# added causes next to effects (an available modifier not applied, a guard any caller satisfies, a public
+# initializer, a token transfer reached through an unprotected callback) and corrected one mislabelled case.
+POC_ADD = {
+ 'B11_02': {'unapplied-modifier'},
+ 'B11_03': {'unapplied-modifier'},
+ 'B11_04': {'unapplied-modifier'},
+ 'B11_06': {'unapplied-modifier'},
+ 'B11_07': {'unapplied-modifier'},
+ 'B11_10': {'unauthorized-token-sweep'},
+ 'B11_12': {'unapplied-modifier'},
+ 'B11_13': {'unapplied-modifier'},
+ 'B11_14': {'unapplied-modifier'},
+ 'B11_30': {'unapplied-modifier'},
+ 'B11_33': {'unapplied-modifier'},
+ 'B11_37': {'unvalidated-context-identity'},
+ 'B11_38': {'unvalidated-context-identity'},
+ 'B11_43': {'unauthorized-token-sweep'},
+ 'B11_44': {'unapplied-modifier', 'unauthorized-token-sweep'},
+ 'B11_45': {'unapplied-modifier'},
+ 'B11_46': {'unprotected-callback'},
+ 'B11_48': {'unapplied-modifier'},
+ 'B12_02': {'statement-without-effect'},
+ 'B12_03': {'bypassable-modifier'},
+ 'B12_08': {'bypassable-modifier'},
+ 'B12_09': {'bypassable-modifier'},
+ 'B12_12': {'msg-sender-spoofing'},
+ 'B12_13': {'bypassable-modifier'},
+ 'B12_14': {'ignored-return-value'},
+ 'B12_38': {'bypassable-modifier'},
+ 'B12_39': {'bypassable-modifier'},
+ 'B21_03': {'unauthorized-mint'},
+ 'B32_06': {'arbitrary-from'},
+ 'B42_01': {'public-internal-routine'},
+ 'B42_02': {'public-internal-routine'},
+ 'B42_03': {'public-internal-routine'},
+ 'B42_04': {'public-internal-routine'},
+ 'B43_01': {'public-internal-routine'},
+ 'B43_02': {'public-internal-routine'},
+ 'B62_03': {'bypassable-modifier'},
+ 'B63_02': {'unauthorized-token-sweep'}
+}
+POC_DROP = {
+ 'B21_03': {'unauthorized-parameter-write'}  # B21_03 mints tokens; it writes no parameter
+}
+for _c, _p in POC_ADD.items(): ADD[_c] = ADD.get(_c, set()) | _p
+for _c, _p in POC_DROP.items(): DROP[_c] = DROP.get(_c, set()) | _p
+# where an unapplied modifier is Exact, the modifier itself is a relevant location (as in B11_29)
+for _c, _m in {'B11_44': 'onlyPoolManager', 'B11_45': 'onlyOwner', 'B11_48': 'onlyOwner'}.items(): EXTRA[_c] = ';'.join(filter(None, [EXTRA.get(_c, ''), _m]))
+
 
 out = []
 for r in M:

@@ -1,6 +1,7 @@
-# Scoring specification frozen on 2026-12-21. Verify: shasum -a 256 -c FROZEN.sha256
+# Scoring specification frozen on 2026-12-21; Exact sets extended on 2026-12-21 and 2026-12-23; behavioural criterion applied, vocabulary frozen and author-review labels allowed on 2026-12-23 (42 properties). score.py rehashed on 2026-12-26: selectors and responses are read from packed files, labels unchanged. Verify: shasum -a 256 -c FROZEN.sha256
 3266a194fda2ddfb0a78cdb3f8e542590a6f0c75ba7ce8a2a7c3f7b917d69f5a  rule_properties.csv
-a027ac577138c3f8eb66e7e8115e81c44d1a248bde907b62051b52d9f59f24a7  case_spec.csv
-33e0aede9adbb908b308a9cc153f0280f17b0a33c96cde83bcc3fcd443cb079e  form_mismatch.csv
-fd59362f411cc8df98027d94690140ef25501a0977891302e637578c504de7e3  build_spec.py
-ddbeb17fc2e02c9dd734af4c0afdae85a0eb1ba604d4b271afbd08ddbd13fda8  ../score.py
+aa01880b0a709a3f36509fdd5500efc12508d431a6c8008f8c92e6253864c4a2  case_spec.csv
+b334914d0d9d5f0dea378962d75eecee57eb404598db65432757a3ae15148a9a  form_mismatch.csv
+453cbed25e9595839ddaf2f1547e157c0ee01b4bb5dd45134272a0ca076acac5  llm_vocabulary.csv
+d5eddcd2d850ea90765c0fbbbfe11941c3a11927a49d0d14e536534b3c93699b  build_spec.py
+1b306434768985adbab97e06d1e63c68f82f538d8f7b388aa92b09bd86666bbe  ../score.py

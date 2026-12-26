@@ -10,7 +10,10 @@ All case-level decisions are fixed beforehand in spec/ and never derived from ou
                             rules and a list of defect-specific exceptions).
   spec/form_mismatch.csv    (tool, rule, case) where the rule targets the case's property but the
                             case is written in a form outside the rule's pattern (from Table 9).
-  spec/llm_properties.csv   LLM findings only: the property each finding states, same vocabulary.
+  spec/llm_vocabulary.csv   properties that no detector rule targets (mint, pause, unpause, parameter
+                            write, signature defects, B.3.1, sender spoofing), with their leaves.
+  spec/llm_properties.csv   LLM findings only: the property each finding states (rule vocabulary plus
+                            llm_vocabulary.csv), with the annotator's confidence.
 
 Finding label (findings at a relevant program location):
   E           property in the case's Exact set;
@@ -25,16 +28,18 @@ the form, missed, not discriminated (B), safe only (S), detected (D), error, inc
 B61_01 (compositional) is scored on its library pair; forwarding properties on the shared
 forwarder are reported as "forwarder property".
 
-Usage: python3 evaluation/score.py [--llm RAW_DIR MODEL RUN] ... [--no-tools]
+Usage: python3 evaluation/score.py [--llm MODEL RUN] ... [--no-tools]
 Output: results/scoring/{finding_labels,input_labels,pair_outcomes,other_leaf}.csv
 """
-import argparse, csv, glob, json, os, re
+import sys, argparse, csv, glob, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "llm"))
+import responses
 SPEC = os.path.join(HERE, "spec")
 OUT = os.path.join(ROOT, "results", "scoring")
-FORWARDING = {"caller-chosen-delegatecall-destination", "caller-chosen-call-target-and-data"}
+FORWARDING = {"caller-chosen-delegatecall-destination", "caller-chosen-call-target-and-data", "caller-chosen-delegatecall-data"}
 
 
 def read(name):
@@ -67,16 +72,13 @@ _SELECTORS = {}
 
 def resolve_selector(input_id, function):
     """AChecker sometimes reports a function by its 4-byte selector; map it back to the name
-    with the compiler's method identifiers (needs `forge build` in benchmark/)."""
+    with the compiler's method identifiers (tool_inputs/selectors.csv, written by tools/make_inputs.py)."""
     if not re.fullmatch(r"[0-9a-f]{8}", function or ""):
         return function
-    if input_id not in _SELECTORS:
-        m = {}
-        for art in glob.glob(os.path.join(ROOT, "benchmark", "out", "pairs", input_id + ".sol", "*.json")):
-            for sig, sel in (json.load(open(art)).get("methodIdentifiers") or {}).items():
-                m[sel] = sig.split("(")[0]
-        _SELECTORS[input_id] = m
-    return _SELECTORS[input_id].get(function, function)
+    if not _SELECTORS:
+        for r in csv.DictReader(open(os.path.join(ROOT, "tool_inputs", "selectors.csv"))):
+            _SELECTORS[r["input_id"], r["selector"]] = r["function"]
+    return _SELECTORS.get((input_id, function), function)
 
 
 def source_line(input_id, line):
@@ -104,6 +106,8 @@ def label(case, kind, prop, leaves, function, line, input_id):
         at = any(re.search(r"\b" + re.escape(v) + r"\b", src) for v in case["variables"])
     if not at:
         return "N", "not at a relevant location"
+    if prop.startswith("author-label:"):  # label set in the authors' review of a disagreement (llm_properties.csv)
+        return prop.split(":", 1)[1], "label set in the authors' review"
     if prop in case["exact"]:
         return "E", "Exact property of the case"
     if case["scoring_leaf"] in leaves:
@@ -126,16 +130,14 @@ def tool_findings():
     return rows, status
 
 
-def llm_findings(raw_dir, model, run, vocab):
+def llm_findings(model, run, vocab):
     ann = {(a["input_id"], int(a["finding"])): a["property"] for a in read("llm_properties.csv")
            if a["model"] == model and int(a["run"]) == run}
     rows, status = [], {}
-    paths = sorted(glob.glob(os.path.join(raw_dir, f"*__r{run}.json"))) + sorted(glob.glob(os.path.join(raw_dir, f"*__r{run}.repaired.json")))
-    for path in paths:
-        input_id = os.path.basename(path).split("__")[0]
+    for input_id, record in responses.read(model, run):
         if status.get((model, input_id)) == "ok":
             continue  # a repaired response is used only when no valid response exists
-        findings = json.load(open(path)).get("findings")
+        findings = record.get("findings")
         if findings is None:
             status[(model, input_id)] = "error"
             continue
@@ -150,16 +152,18 @@ def llm_findings(raw_dir, model, run, vocab):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--llm", nargs=3, action="append", metavar=("RAW_DIR", "MODEL", "RUN"), default=[])
+    ap.add_argument("--llm", nargs=2, action="append", metavar=("MODEL", "RUN"), default=[])
     ap.add_argument("--no-tools", action="store_true")
     a = ap.parse_args()
     vocab = {}
     for prop, leaves in RULES.values():
         vocab.setdefault(prop, set()).update(leaves)
+    for r in read("llm_vocabulary.csv"):  # properties no detector rule targets (LLM findings only)
+        vocab.setdefault(r["property"], set()).update(r["leaves"].split(";"))
     findings, status = ([], {}) if a.no_tools else tool_findings()
     llm_scorers = set()
-    for raw, model, run in a.llm:
-        f, s = llm_findings(raw, model, int(run), vocab)
+    for model, run in a.llm:
+        f, s = llm_findings(model, int(run), vocab)
         findings += f; status.update(s); llm_scorers.add(model)
 
     labels, other = [], []

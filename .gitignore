@@ -8,3 +8,7 @@ __pycache__/
 zenodo/
 benchmark/out/prague*/
 benchmark/cache/prague*/
+# single raw outputs, collected by tools/raw_outputs.py and llm/responses.py
+results/raw/*/
+!results/raw/llm/
+results/raw/llm/*/

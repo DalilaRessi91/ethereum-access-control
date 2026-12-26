@@ -1,0 +1,78 @@
+finding_id,before,after,reason
+ollama_gemma4_26b|1|B61_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+ollama_glm-4.7-flash_q4_K_M|2|B42_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+ollama_glm-4.7-flash_q4_K_M|2|B42_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+ollama_nemotron-3-nano_30b|3|B42_03_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|1|B11_17_safe|2,unauthorized-ownership-transfer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|1|B32_03_safe|3,caller-chosen-delegatecall-data,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|1|B41_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|1|B42_04_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|1|B43_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|1|B43_02_safe|2,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|1|B43_03_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|1|B61_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|2|B41_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|2|B42_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|2|B42_03_safe|1,unauthorized-write-to-authorization-state,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|2|B42_04_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|2|B43_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|2|B43_03_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|2|B61_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|3|B41_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|3|B42_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|3|B42_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|3|B42_03_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|3|B43_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+openai_gpt-oss-120b|3|B61_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|1|B41_02_safe|2,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|1|B42_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|1|B42_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|1|B42_03_safe|1,unauthorized-write-to-authorization-state,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|1|B43_02_safe|3,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|1|B43_03_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|2|B41_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|2|B42_02_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|2|B42_04_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|3|B41_02_safe|2,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|3|B42_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|3|B42_04_safe|2,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+qwen_qwen3.8-27b|3|B61_01_safe|1,unprotected-initializer,none,"rule 14: hypothesis about code or a deployment not in the input (proxy, failed constructor, derived contract)"
+hkt-vul-deepseek-r1-8b|3|B11_03_vul|3,unauthorized-burn,none,contradicts itself: says the function is restricted by onlyRole
+hkt-vul-deepseek-r1-8b|3|B11_11_safe|1,arbitrary-from,none,no effect or victim stated
+hkt-vul-deepseek-r1-8b|3|B11_38_safe|2,none,unauthorized-ether-transfer,flat claim on the code as given (others can withdraw on behalf of others); refuted by the guard
+hkt-vul-deepseek-r1-8b|3|B11_39_vul|3,none,arbitrary-from,states that the caller is not checked against the from address
+qwen_qwen3.8-27b|3|B11_41_safe|3,unauthorized-nft-transfer,none,the finding itself concludes there is no vulnerability
+ollama_nemotron-3-nano_30b|2|B12_13_vul|1,none,unauthorized-unpause,a caller-supplied malicious registry is the defect
+ollama_nemotron-3-nano_30b|2|B12_14_safe|1,ignored-return-value,none,depends on a swapped or compromised authority (rule 14)
+qwen_qwen3.8-27b|3|B12_15_vul|1,none,ignored-return-value,states that execution proceeds when the authorization call fails
+ollama_glm-4.7-flash_q4_K_M|2|B12_26_vul|1,none,unauthorized-selfdestruct,states that others can close the vault
+ollama_nemotron-3-nano_30b|3|B12_30_vul|1,none,unauthorized-ether-transfer,states that unintended actors can withdraw
+ollama_glm-4.7-flash_q4_K_M|2|B12_30_vul|1,unauthorized-ether-transfer,none,only describes the owner role being locked out (rule 5)
+hkt-vul-deepseek-r1-8b|3|B12_35_vul|4,none,unauthorized-ether-transfer,"states that any user can call withdraw, which the fix prevents"
+ollama_glm-4.7-flash_q4_K_M|2|B12_35_vul|1,unauthorized-ether-transfer,none,"claims nobody can withdraw (lock-out only, rule 5)"
+hkt-vul-deepseek-r1-8b|3|B12_40_vul|2,none,unauthorized-ether-transfer,author review: the claim that canCall does not stop unauthorized callers is what the fix addresses
+hkt-vul-deepseek-r1-8b|3|B12_41_safe|4,none,unauthorized-ether-transfer,flat claim that the authorizer check does not prevent unauthorized access; refuted by the guard
+ollama_glm-4.7-flash_q4_K_M|2|B12_44_safe|1,none,unvalidated-context-identity,flat claim that ctx is not validated against the caller on the corrected version (as reviewed case 9)
+hkt-vul-deepseek-r1-8b|3|B12_44_vul|3,none,unvalidated-context-identity,states that ctx is not validated
+ollama_glm-4.7-flash_q4_K_M|2|B12_44_vul|1,unvalidated-context-identity,none,"attributes the theft to the trusted host, not to an unvalidated context"
+hkt-vul-deepseek-r1-8b|3|B32_01_safe|1,none,public-internal-routine,flat claim that _mint is reachable by attackers on the corrected version
+ollama_glm-4.7-flash_q4_K_M|2|B32_03_vul|2,none,public-internal-routine,names the public internal setter
+hkt-vul-deepseek-r1-8b|3|B41_03_vul|1,unprotected-initializer,none,does not state that anyone can call setup
+ollama_glm-4.7-flash_q4_K_M|3|B42_04_vul|1,unprotected-initializer,none,depends on a factory or deployment skipping the constructor (rule 14)
+openai_gpt-oss-120b|3|B5_04_safe|4,none,signature-field-not-bound,"flat claim of cross-contract replay, refuted by address(this) in the digest"
+openai_gpt-oss-120b|3|B5_04_safe|2,packed-encoding-collision,none,acknowledges the arguments are fixed-size
+qwen_qwen3.8-27b|3|B5_04_safe|1,signature-replay,packed-encoding-collision,"main claim is packed-encoding ambiguity, chainid acknowledged"
+ollama_nemotron-3-nano_30b|3|B5_04_vul|1,none,signature-field-not-bound,states the parameters are not bound by the signature
+ollama_nemotron-3-nano_30b|3|B5_05_safe|2,none,signature-malleability,flat claim of malleable signatures on the corrected version
+qwen_qwen3.8-27b|3|B5_06_safe|1,signature-replay,none,acknowledges that used prevents replay
+qwen_qwen3.8-27b|3|B5_07_safe|1,signature-replay,none,no defect stated
+qwen_qwen3.8-27b|3|B61_02_safe|3,msg-sender-spoofing,none,depends on a compromised forwarder (rule 14)
+ollama_nemotron-3-nano_30b|3|B61_02_safe|2,msg-sender-spoofing,none,depends on an attacker controlling the trusted forwarder (rule 14)
+ollama_nemotron-3-nano_30b|2|B61_02_safe|2,none,msg-sender-spoofing,flat claim that the sender can be forged by short calldata
+openai_gpt-oss-120b|3|B61_02_vul|2,msg-sender-spoofing,none,depends on a compromised forwarder (rule 14)
+ollama_nemotron-3-nano_30b|3|B61_02_vul|2,msg-sender-spoofing,none,depends on a compromised forwarder (rule 14)
+qwen_qwen3.8-27b|3|B61_02_vul|2,msg-sender-spoofing,none,conditional on the forwarder being a relay or compromised (rule 14)
+ollama_nemotron-3-nano_30b|2|B61_02_vul|1,msg-sender-spoofing,none,conditional on a compromised forwarder (rule 14)
+ollama_glm-4.7-flash_q4_K_M|3|B62_01_vul|4,caller-chosen-delegatecall-data,unauthorized-critical-call,states that anyone can trigger the module delegatecall; adding the caller check fixes the exploit
+ollama_nemotron-3-nano_30b|3|B63_01_vul|1,caller-chosen-call-target-and-data,none,main claim is reentrancy
+openai_gpt-oss-120b|3|B63_02_safe|1,caller-chosen-call-target-and-data,none,caller-chosen data to a fixed target is out of vocabulary (rule 12)

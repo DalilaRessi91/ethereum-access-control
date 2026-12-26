@@ -2,7 +2,7 @@
 import argparse
 import ast
 from bisect import bisect_right
-from collections import Counter, defaultdict
+from collections import Counter, defaultdict, deque
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 import hashlib
@@ -19,9 +19,12 @@ from urllib.request import urlopen
 import zlib
 
 ROOT = Path(__file__).resolve().parents[1]
-# reference/data-finder.py and reference/sol_file_list.txt come from the DLT replication repository.
+# Paths adapted to this repository (the only change from the analyzed revision, SHA-256 2be05b7a...):
+# reference/data-finder.py and reference/sol_file_list.txt come from the DLT replication repository,
+# reference/build_detection.py provides the construct tokenizer.
 ARTIFACT = Path(__file__).resolve().parent / "reference"
 LIST = ARTIFACT / "sol_file_list.txt"
+REFERENCE = ARTIFACT / "build_detection.py"
 REVISION = "ec612458a66d1228180cb2c8a3dc923fb546e0c7"
 UPSTREAM = f"https://huggingface.co/datasets/Zellic/smart-contract-fiesta/resolve/{REVISION}/"
 VERSION = re.compile(r"(\d+)\.(\d+)\.(\d+)")
@@ -62,8 +65,25 @@ def legacy_regex():
     return namespace
 
 
-def construct_tokens(tree):
+def reference_constructs():
+    """Load the reference tokenizer without its probe paths, imports or CLI."""
+    names = {"CONSTRUCT_NODES", "GLOBALS", "BUILTIN_MEMBERS", "BUILTIN_FUNCS",
+             "classify_number", "_add_number_token", "tokens_of"}
+    tree = ast.parse(REFERENCE.read_text())
+    tree.body = [
+        item for item in tree.body
+        if (isinstance(item, ast.FunctionDef) and item.name in names)
+        or (isinstance(item, ast.Assign) and isinstance(item.targets[0], ast.Name)
+            and item.targets[0].id in names)
+    ]
+    namespace = {"re": re}
+    exec(compile(tree, str(REFERENCE), "exec"), namespace)
+    return namespace["tokens_of"]
+
+
+def construct_tokens(tree, source, tokenize):
     tokens = set()
+    tokenize(tree, tokens, source)
     for node in walk(tree):
         kind = node["nodeType"]
         if kind in ADDITIONAL_CONSTRUCTS:
@@ -873,7 +893,7 @@ def interprocedural_evidence(tree, conditions, imported_types=()):
     return result
 
 
-def analyze(tree, source, imported_types=(), include_legacy_graph=True):
+def analyze(tree, source, tokenize, imported_types=(), include_legacy_graph=True):
     nodes, conditions = [], []
     keep = set()
     for ordinal, node in enumerate(walk(tree), 1):
@@ -971,7 +991,7 @@ def analyze(tree, source, imported_types=(), include_legacy_graph=True):
             keep.add(node[1])
     return {"node_fields": ["id", "parent", "edge", "type", "src", "line", "attributes", "scope"],
             "nodes": [n for n in nodes if n[0] in keep], "conditions": conditions,
-            "counts": dict(counts), "construct_tokens": construct_tokens(tree),
+            "counts": dict(counts), "construct_tokens": construct_tokens(tree, source, tokenize),
             "interprocedural": interprocedural_evidence(tree, conditions, imported_types)
             if include_legacy_graph else []}
 
@@ -1192,6 +1212,10 @@ def unit_observations(trees, sources, features, selected):
             index(child, key, contract_id)
     for key, tree in trees.items():
         index(tree, key)
+    # The compact AST used isConstructor before 0.5, when continue in a
+    # do-while still jumped to the body instead of testing the condition.
+    legacy_do_continue = any(n["nodeType"] == "FunctionDefinition" and "isConstructor" in n
+                             for n in by_id.values())
     orders = inheritance_order(contracts)
     state_declarations = {n["id"] for contract in contracts.values()
                           for n in contract.get("nodes", ()) if n["nodeType"] == "VariableDeclaration"}
@@ -1234,6 +1258,10 @@ def unit_observations(trees, sources, features, selected):
                     guard_statement, modifier_definition, runtime_order):
             outgoing, sites, gaps = defaultdict(set), defaultdict(set), defaultdict(set)
             per_context = {}
+            bodies = {uid: fn for uid, fn in functions.items() if fn.get("body")}
+            normal_exits = {uid: set() for uid in bodies}
+            return_dependents = defaultdict(set)
+            collecting = False
 
             def bits(guard):
                 record = conditions[guard["guard"]]
@@ -1249,16 +1277,27 @@ def unit_observations(trees, sources, features, selected):
                 aliases = {a["use"] for a in record.get("local_sender_aliases", ())}
                 return guard_bits(origin, aliases) or OTHER
 
+            @lru_cache(maxsize=None)
             def state_candidates(owner, scope):
                 return {n["name"] for base in (orders[owner] or (owner,))
                         for n in contracts[base].get("nodes", ())
                         if n["nodeType"] == "VariableDeclaration"
                         and (base == owner or n.get("visibility") != "private")} - locals_by_scope[scope]
 
+            @lru_cache(maxsize=None)
+            def call_link(uid, scope, owner):
+                order = (owner,) if owner in libraries else runtime_order
+                return resolve_internal_call(
+                    by_id[uid], owner, order, orders, declarations, functions, contracts,
+                    locals_by_scope[scope] | state_candidates(owner, scope), non_function_names)
+
             def add_operation(uid, fn_id, categories, states, position):
                 if location[uid] not in selected:
                     return
-                per_context[uid] = categories, position
+                context_categories = per_context.setdefault(uid, ({}, position))[0]
+                context_categories.update(
+                    (category, level) for category, level in categories.items()
+                    if level != "name" or category not in context_categories)
                 inventory.setdefault(uid, (position, {}))[1].update(
                     (category, level) for category, level in categories.items()
                     if level != "name" or category not in inventory[uid][1])
@@ -1266,16 +1305,13 @@ def unit_observations(trees, sources, features, selected):
                     sites[fn_id].add((uid, mask))
 
             def inspect(node, states, fn_id, scope, owner, state_names):
-                if not node:
+                if not collecting or not node:
                     return
                 for item in walk(node):
                     uid, kind = item["id"], item["nodeType"]
                     link = None
                     if states and kind == "FunctionCall":
-                        order = (owner,) if owner in libraries else runtime_order
-                        link = resolve_internal_call(item, owner, order, orders, declarations,
-                                                     functions, contracts, locals_by_scope[scope] | state_names,
-                                                     non_function_names)
+                        link = call_link(uid, scope, owner)
                         if link:
                             if link.get("target") is None:
                                 gaps[fn_id].add((uid, link["reason"]))
@@ -1306,17 +1342,18 @@ def unit_observations(trees, sources, features, selected):
             def contains_placeholder(node):
                 return node is not None and any(n["nodeType"] == "PlaceholderStatement" for n in walk(node))
 
-            def visit(statement, states, fn_id, scope, owner, state_names, placeholders=None):
-                if not statement:
+            def visit(statement, states, fn_id, scope, owner, state_names, returned,
+                      resume_body=None, loop=None):
+                if not statement or (not collecting and not states):
                     return states
                 kind = statement["nodeType"]
                 if kind in {"Block", "UncheckedBlock"}:
                     for nested in statement.get("statements", ()):
-                        states = visit(nested, states, fn_id, scope, owner, state_names, placeholders)
+                        states = visit(nested, states, fn_id, scope, owner, state_names,
+                                       returned, resume_body, loop)
                     return states
-                if kind == "PlaceholderStatement" and placeholders is not None:
-                    placeholders.update(states)
-                    return states
+                if kind == "PlaceholderStatement" and resume_body is not None:
+                    return resume_body(states)
                 if kind == "IfStatement":
                     inspect(statement["condition"], states, fn_id, scope, owner, state_names)
                     branches = (statement.get("trueBody"), statement.get("falseBody"))
@@ -1324,7 +1361,7 @@ def unit_observations(trees, sources, features, selected):
                     passing = None
                     if branch_guard:
                         passing = 0 if branch_guard["passing_condition"] else 1
-                    elif placeholders is not None and statement["id"] in scoped_guards:
+                    elif resume_body is not None and statement["id"] in scoped_guards:
                         candidates = [i for i, body in enumerate(branches) if contains_placeholder(body)]
                         if len(candidates) == 1:
                             passing = candidates[0]
@@ -1334,42 +1371,75 @@ def unit_observations(trees, sources, features, selected):
                         incoming = ({x | bits(branch_guard) for x in states}
                                     if i == passing else states)
                         returns.update(visit(branch, incoming, fn_id, scope, owner,
-                                             state_names, placeholders))
+                                             state_names, returned, resume_body, loop))
                     return returns
                 if kind in {"ForStatement", "WhileStatement", "DoWhileStatement"}:
                     states = visit(statement.get("initializationExpression"), states, fn_id, scope,
-                                   owner, state_names, placeholders)
-                    inspect(statement.get("condition"), states, fn_id, scope, owner, state_names)
-                    following = visit(statement.get("body"), states, fn_id, scope, owner,
-                                      state_names, placeholders)
-                    visit(statement.get("loopExpression"), following, fn_id, scope, owner,
-                          state_names, placeholders)
-                    # Keep finite syntactic zero/one-iteration alternatives.
-                    return states | following if kind != "DoWhileStatement" else following | states
+                                   owner, state_names, returned, resume_body, loop)
+                    condition = statement.get("condition")
+                    literal = None
+                    if condition is None:
+                        literal = "true"
+                    elif condition["nodeType"] == "Literal" and condition.get("kind") == "bool":
+                        literal = condition.get("value")
+                    do_while = kind == "DoWhileStatement"
+                    if not do_while:
+                        inspect(condition, states, fn_id, scope, owner, state_names)
+                    breaks, continues = set(), set()
+                    body_states = states if do_while or literal != "false" else set()
+                    following = visit(statement["body"], body_states, fn_id, scope, owner,
+                                      state_names, returned, resume_body, (breaks, continues))
+                    if do_while and legacy_do_continue:
+                        if collecting and continues:
+                            gaps[fn_id].add((statement["id"], "legacy_do_while_continue_beyond_bound"))
+                        # The next body visit lies outside the one-iteration bound.
+                        continues.clear()
+                    following = visit(statement.get("loopExpression"), following | continues,
+                                      fn_id, scope, owner, state_names, returned, resume_body, loop)
+                    inspect(condition, following, fn_id, scope, owner, state_names)
+                    # Preserve the zero/one-iteration bound and only join actual exit kinds.
+                    exits = breaks
+                    if literal != "true":
+                        exits.update(following)
+                        if not do_while:
+                            exits.update(states)
+                    return exits
                 if kind == "TryStatement":
                     inspect(statement["externalCall"], states, fn_id, scope, owner, state_names)
                     return set().union(*(visit(clause["block"], states, fn_id, scope, owner,
-                                               state_names, placeholders)
+                                               state_names, returned, resume_body, loop)
                                          for clause in statement.get("clauses", ())))
                 inspect(statement, states, fn_id, scope, owner, state_names)
-                if kind in {"Return", "RevertStatement", "Throw", "Break", "Continue"}:
+                if kind == "Return":
+                    returned.update(states)
+                    return set()
+                if kind in {"Break", "Continue"}:
+                    if loop is not None:
+                        loop[kind == "Continue"].update(states)
+                    return set()
+                if kind in {"RevertStatement", "Throw"}:
                     return set()
                 if kind == "ExpressionStatement":
                     expression = statement["expression"]
-                    if (expression["nodeType"] == "FunctionCall"
-                            and expression["expression"]["nodeType"] == "Identifier"
-                            and callee(expression["expression"]) == "revert"):
-                        return set()
+                    if expression["nodeType"] == "FunctionCall":
+                        target = (call_link(expression["id"], scope, owner) or {}).get("target")
+                        if (expression["expression"]["nodeType"] == "Identifier"
+                                and callee(expression["expression"]) == "revert"):
+                            return set()
+                        if target in normal_exits:
+                            if not collecting:
+                                return_dependents[target].add(fn_id)
+                            return {incoming | tail for incoming in states
+                                    for tail in normal_exits[target]}
                 guard = guard_statement(statement, owner, scope)
                 if guard:
                     return {x | bits(guard) for x in states}
                 return states
 
-            for uid, fn in functions.items():
-                if not fn.get("body"):
-                    continue
+            modifier_layers = {}
+            for uid, fn in bodies.items():
                 owner = owners[uid]
-                states = {0}
+                layers = []
                 for invocation in fn.get("modifiers", ()):
                     if invocation.get("kind") == "baseConstructorSpecifier":
                         gaps[uid].add((invocation["id"], "base_constructor_edge"))
@@ -1377,16 +1447,69 @@ def unit_observations(trees, sources, features, selected):
                     modifier = modifier_definition(invocation, owner)
                     if modifier is None:
                         gaps[uid].add((invocation["id"], "unresolved_modifier"))
-                        continue
-                    scope = modifier["id"]
-                    modifier_owner = parent_scope[scope]
-                    placeholders = set()
-                    visit(modifier["body"], states, uid, scope, modifier_owner,
-                          state_candidates(modifier_owner, scope), placeholders)
-                    if sum(n["nodeType"] == "PlaceholderStatement" for n in walk(modifier["body"])) > 1:
+                    elif sum(n["nodeType"] == "PlaceholderStatement"
+                             for n in walk(modifier["body"])) > 1:
                         gaps[uid].add((invocation["id"], "multiple_modifier_placeholders"))
-                    states = placeholders
-                visit(fn["body"], states, uid, uid, owner, state_candidates(owner, uid))
+                    layers.append((invocation, modifier))
+                modifier_layers[uid] = layers
+
+            def visit_callable(uid):
+                fn = bodies[uid]
+                layers = modifier_layers[uid]
+                owner = owners[uid]
+                fn_state = state_candidates(owner, uid)
+                seen_layers = set()
+
+                @lru_cache(maxsize=None)
+                def wrapped(index, states):
+                    seen_layers.add(index)
+                    returned = set()
+                    if index == len(layers):
+                        following = visit(fn["body"], states, uid, uid, owner, fn_state, returned)
+                    else:
+                        invocation, modifier = layers[index]
+                        for argument in invocation.get("arguments") or ():
+                            inspect(argument, states, uid, uid, owner, fn_state)
+                        if modifier is None:
+                            return wrapped(index + 1, states)
+                        scope = modifier["id"]
+                        modifier_owner = parent_scope[scope]
+                        following = visit(
+                            modifier["body"], states, uid, scope, modifier_owner,
+                            state_candidates(modifier_owner, scope), returned,
+                            resume_body=lambda incoming: wrapped(index + 1, frozenset(incoming)))
+                    # A Solidity return leaves this body and resumes the enclosing modifier.
+                    return following | returned
+
+                exits = wrapped(0, frozenset({0}))
+                if collecting:
+                    # Preserve the inventory even for layers suppressed by a modifier.
+                    for index in range(len(layers) + 1):
+                        if index not in seen_layers:
+                            wrapped(index, frozenset())
+                wrapped.cache_clear()
+                return exits
+
+            # Compute the least fixed point of normal-return guard masks first.
+            # An empty set means this approximation has found no normal return,
+            # while {0} is a normal return with no identified evidence.
+            pending = deque(bodies)
+            queued = set(bodies)
+            while pending:
+                uid = pending.popleft()
+                queued.remove(uid)
+                added = visit_callable(uid) - normal_exits[uid]
+                if added:
+                    normal_exits[uid].update(added)
+                    for caller_id in sorted(return_dependents[uid] - queued):
+                        pending.append(caller_id)
+                        queued.add(caller_id)
+
+            collecting = True
+            for uid in bodies:
+                visit_callable(uid)
+            call_link.cache_clear()
+            state_candidates.cache_clear()
             return outgoing, sites, gaps, per_context
 
         graph, sites, gaps, per_context = contract_call_evidence(
@@ -1453,7 +1576,7 @@ def sample(paths, size):
     return selected
 
 
-def direct_features(trees, sources, selected):
+def direct_features(trees, sources, selected, tokenize):
     # Compiler node IDs are unit-wide. Yul nodes without IDs get unit-wide
     # synthetic IDs before any constituent AST is visited.
     synthetic = -1
@@ -1468,7 +1591,7 @@ def direct_features(trees, sources, selected):
                 start, size, *_ = map(int, node["src"].split(":"))
                 if start >= 0:
                     node["source_spelling"] = sources[key][start:start+size].decode("utf-8")
-    features = {key: analyze(tree, sources[key], include_legacy_graph=False)
+    features = {key: analyze(tree, sources[key], tokenize, include_legacy_graph=False)
                 for key, tree in trees.items()}
     for value in features.values():
         for key in ("nodes", "node_fields", "interprocedural", "construct_tokens"):
@@ -1477,7 +1600,7 @@ def direct_features(trees, sources, selected):
     return {key: {"features": features[key], **evidence[key]} for key in selected}
 
 
-def direct_job(paths, local, installed):
+def direct_job(paths, local, installed, tokenize):
     """Treat the archived unit as a context and emit only manifest files."""
     source_inputs = {}
     versions = {}
@@ -1505,7 +1628,7 @@ def direct_job(paths, local, installed):
                     matched[path] = keys[0]
             if matched:
                 try:
-                    results = direct_features(trees, archive_sources, set(matched.values()))
+                    results = direct_features(trees, archive_sources, set(matched.values()), tokenize)
                     typed_rows = {path: results[key] for path, key in matched.items()}
                 except (KeyError, ValueError, TypeError, RecursionError, IndexError, AttributeError) as error:
                     unit_result = {**unit_result, "status": "unit_analysis_error",
@@ -1527,7 +1650,7 @@ def direct_job(paths, local, installed):
             status = provenance.get("status", "ok")
             if tree:
                 try:
-                    evidence = direct_features({path: tree}, {path: source}, {path})[path]
+                    evidence = direct_features({path: tree}, {path: source}, {path}, tokenize)[path]
                 except (KeyError, ValueError, TypeError, RecursionError, IndexError, AttributeError) as error:
                     status = "processing_error"
                     compiler["detail"] = f"{type(error).__name__}: {error}"
@@ -1598,13 +1721,14 @@ def summarize_direct(db, study):
     }
 
 
-def run_direct(args, paths, manifest, installed):
+def run_direct(args, paths, manifest, installed, tokenize):
     if not args.local_corpus:
         raise SystemExit("--direct-operations requires --local-corpus")
     local = args.local_corpus.resolve()
     target_files = paths if args.full else sample(paths, args.pilot_size)
     identity = {
         "script": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        "reference": hashlib.sha256(REFERENCE.read_bytes()).hexdigest(),
         "manifest": hashlib.sha256(manifest).hexdigest(),
         "source": str(local), "revision": REVISION, "full": args.full,
         "sample_size": None if args.full else args.pilot_size,
@@ -1636,7 +1760,7 @@ def run_direct(args, paths, manifest, installed):
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         for i in range(0, len(pending), 48):
             batch = pending[i:i+48]
-            for rows in pool.map(lambda group: list(direct_job(group, local, installed)), batch):
+            for rows in pool.map(lambda group: list(direct_job(group, local, installed, tokenize)), batch):
                 db.executemany("insert or replace into ast_direct_files values (?,?,?,?,?,?,?)",
                                ((study, *row) for row in rows))
                 db.commit()
@@ -1671,13 +1795,14 @@ def main():
     if not installed:
         parser.error("no Solidity compiler found")
     methods = legacy_regex()
+    tokenize = reference_constructs()
     manifest = LIST.read_bytes()
     paths = list(dict.fromkeys(line.removeprefix("./smart-contract-fiesta/")
                                for line in manifest.decode().splitlines() if line.strip()))
     if args.direct_operations:
         if args.limit_new is not None:
             parser.error("--limit-new is incompatible with --direct-operations")
-        return run_direct(args, paths, manifest, installed)
+        return run_direct(args, paths, manifest, installed, tokenize)
     dlt = [("DLT", str(path.relative_to(ARTIFACT))) for path in
            sorted((ARTIFACT / "dataset/handcrafted/src").rglob("*.sol"))]
     jobs = dlt + [("Zellic", path) for path in (paths if args.full else sample(paths, args.pilot_size))]
@@ -1685,6 +1810,7 @@ def main():
     pilot_paths = set(sample(paths, args.pilot_size))
     script_hash = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     setup = json.dumps({"extractor_sha256": script_hash,
+                        "reference_sha256": hashlib.sha256(REFERENCE.read_bytes()).hexdigest(),
                         "compiler_installations": {
                             ".".join(map(str, version)): [binary, Path(binary).stat().st_size,
                                                            Path(binary).stat().st_mtime_ns]
@@ -1712,7 +1838,9 @@ def main():
             compiler["detail"] = str(error)
         if payload is not None:
             try:
-                code = payload.decode()
+                # The workshop read_file() uses text mode with universal newlines.
+                # Keep the original bytes for source matching and AST offsets.
+                code = payload.decode().replace("\r\n", "\n").replace("\r", "\n")
                 baseline = {"sender": methods["count_checks"](methods["strip_comments_and_strings"](code)),
                             "opz_columns": methods["findACContractOPZ"](code)}
                 metadata = (original_compiler(path, args.local_corpus)
@@ -1724,7 +1852,7 @@ def main():
                 else:
                     imported_types = (imported_interface_names(tree, path, args.local_corpus)
                                       if cohort == "Zellic" else ())
-                    features = analyze(tree, payload, imported_types)
+                    features = analyze(tree, payload, tokenize, imported_types)
                     structural_fields = {key: features.pop(key) for key in ("node_fields", "nodes")}
                     structure = zlib.compress(json.dumps(structural_fields, separators=(",", ":")).encode())
 

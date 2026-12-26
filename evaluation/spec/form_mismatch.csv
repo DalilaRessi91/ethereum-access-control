@@ -25,3 +25,4 @@ semgrep,erc20-public-transfer,B32_05,exposed routine is _addMinter
 semgrep,unrestricted-transferownership,B32_02,function named _transferOwnership
 semgrep,unrestricted-transferownership,B12_16,a msg.sender comparison is present (inverted); the rule excludes such functions
 semgrep,unrestricted-transferownership,B12_04,the function carries a modifier; the rule excludes modified functions
+wake,unused-modifier,B11_04,onlyOwner is applied to collectFees; the rule reports only modifiers never applied

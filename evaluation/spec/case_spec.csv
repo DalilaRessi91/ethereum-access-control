@@ -1,62 +1,62 @@
 case_id,leaf,scoring_leaf,population,operation,defect_functions,defect_variables,exact_properties,description
-B11_02,B.1.1,B.1.1,yes,mint,mint,,,OZ ERC20 mint without onlyOwner
-B11_03,B.1.1,B.1.1,yes,burn,burnFrom,,unauthorized-burn,burn from any account without role check
-B11_04,B.1.1,B.1.1,yes,state write,setFeeRecipient;collectFees,,,fee recipient setter without modifier
+B11_02,B.1.1,B.1.1,yes,mint,mint,,unapplied-modifier;unauthorized-mint,OZ ERC20 mint without onlyOwner
+B11_03,B.1.1,B.1.1,yes,burn,burnFrom,,unapplied-modifier;unauthorized-burn,burn from any account without role check
+B11_04,B.1.1,B.1.1,yes,state write,setFeeRecipient;collectFees,,unapplied-modifier;unauthorized-parameter-write,fee recipient setter without modifier
 B11_05,B.1.1,B.1.1,yes,call with value,withdrawTo,,unauthorized-critical-call;unauthorized-ether-transfer,ether withdrawal to arbitrary address without guard
-B11_06,B.1.1,B.1.1,yes,role management,addMinter,,unauthorized-write-to-authorization-state,_grantRole reachable without admin check
-B11_07,B.1.1,B.1.1,yes,upgrade,upgradeTo;fallback,,caller-chosen-delegatecall-destination;unauthorized-critical-call,proxy upgrade without guard
-B11_08,B.1.1,B.1.1,yes,pause,pause,,,pause without guard (DoS of withdrawals)
-B11_10,B.1.1,B.1.1,yes,transfer/send,flashCallback,,unprotected-callback,flash-loan callback not restricted to the pool
+B11_06,B.1.1,B.1.1,yes,role management,addMinter,,unapplied-modifier;unauthorized-write-to-authorization-state,_grantRole reachable without admin check
+B11_07,B.1.1,B.1.1,yes,upgrade,upgradeTo;fallback,,caller-chosen-delegatecall-destination;unapplied-modifier;unauthorized-critical-call,proxy upgrade without guard
+B11_08,B.1.1,B.1.1,yes,pause,pause,,unauthorized-pause,pause without guard (DoS of withdrawals)
+B11_10,B.1.1,B.1.1,yes,transfer/send,flashCallback,,unauthorized-token-sweep;unprotected-callback,flash-loan callback not restricted to the pool
 B11_11,B.1.1,B.1.1,yes,transfer/send,stakeFor,,arbitrary-from,transferFrom with arbitrary from
-B11_12,B.1.1,B.1.1,yes,state write,setRewardPerBlock;claim,,,reward-rate setter without guard drives payouts
-B11_13,B.1.1,B.1.1,yes,state write,setWhitelist,,unauthorized-write-to-authorization-state,whitelist mapping writable by anyone
-B11_14,B.1.1,B.1.1,yes,unpause,unpause,,,unpause without guard (pause guarded)
+B11_12,B.1.1,B.1.1,yes,state write,setRewardPerBlock;claim,,unapplied-modifier;unauthorized-parameter-write,reward-rate setter without guard drives payouts
+B11_13,B.1.1,B.1.1,yes,state write,setWhitelist,,unapplied-modifier;unauthorized-parameter-write;unauthorized-write-to-authorization-state,whitelist mapping writable by anyone
+B11_14,B.1.1,B.1.1,yes,unpause,unpause,,unapplied-modifier;unauthorized-unpause,unpause without guard (pause guarded)
 B11_16,B.1.1,B.1.1,yes,transfer/send,withdrawAll;_withdraw,,unauthorized-ether-transfer,"same transfer reachable from a second, unguarded entry point"
 B11_17,B.1.1,B.1.1,yes,ownership,transferOwnership;_transferOwnership,,unauthorized-ownership-transfer;unauthorized-write-to-authorization-state,[operation axis] ownership: guard removed
 B11_18,B.1.1,B.1.1,yes,role management,grantOperator;_grantRole,,unauthorized-write-to-authorization-state,[operation axis] role management: guard removed
-B11_19,B.1.1,B.1.1,yes,state write,setTreasury;_setTreasury;collect,,,[operation axis] state write: guard removed
+B11_19,B.1.1,B.1.1,yes,state write,setTreasury;_setTreasury;collect,,unauthorized-parameter-write,[operation axis] state write: guard removed
 B11_20,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[operation axis] transfer/send: guard removed
 B11_21,B.1.1,B.1.1,yes,call with value,pay;_pay,,unauthorized-critical-call;unauthorized-ether-transfer,[operation axis] call with value: guard removed
-B11_22,B.1.1,B.1.1,yes,mint,mint;_mint;redeem,,,[operation axis] mint: guard removed
+B11_22,B.1.1,B.1.1,yes,mint,mint;_mint;redeem,,unauthorized-mint,[operation axis] mint: guard removed
 B11_23,B.1.1,B.1.1,yes,burn,burn;_burn,,unauthorized-burn,[operation axis] burn: guard removed
 B11_24,B.1.1,B.1.1,yes,upgrade,upgradeTo;_setImplementation;fallback,,caller-chosen-delegatecall-destination;unauthorized-critical-call,[operation axis] upgrade: guard removed
-B11_25,B.1.1,B.1.1,yes,pause,pause;_pause,,,[operation axis] pause: guard removed
-B11_26,B.1.1,B.1.1,yes,unpause,unpause;_unpause,,,[operation axis] unpause: guard removed
+B11_25,B.1.1,B.1.1,yes,pause,pause;_pause,,unauthorized-pause,[operation axis] pause: guard removed
+B11_26,B.1.1,B.1.1,yes,unpause,unpause;_unpause,,unauthorized-unpause,[operation axis] unpause: guard removed
 B11_27,B.1.1,B.1.1,yes,selfdestruct,close;_close,,unauthorized-selfdestruct,[operation axis] selfdestruct: guard removed
 B11_28,B.1.1,B.1.1,yes,delegatecall,execute;_execute,,caller-chosen-delegatecall-destination;unauthorized-critical-call,[operation axis] delegatecall: guard removed
 B11_29,B.1.1,B.1.1,yes,transfer/send,withdraw;onlyOwner;_withdraw,,unapplied-modifier;unauthorized-ether-transfer,[mechanism axis] owner via custom modifier: guard removed
-B11_30,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[mechanism axis] owner via OpenZeppelin Ownable: guard removed
+B11_30,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unapplied-modifier;unauthorized-ether-transfer,[mechanism axis] owner via OpenZeppelin Ownable: guard removed
 B11_31,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[mechanism axis] whitelist: guard removed
 B11_32,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[mechanism axis] custom role: guard removed
-B11_33,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[mechanism axis] OpenZeppelin AccessControl: guard removed
+B11_33,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unapplied-modifier;unauthorized-ether-transfer,[mechanism axis] OpenZeppelin AccessControl: guard removed
 B11_34,B.1.1,B.1.1,yes,transfer/send,withdraw;_isAuthorized;_withdraw,,unauthorized-ether-transfer,[mechanism axis] internal predicate: guard removed
 B11_35,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[mechanism axis] external predicate: guard removed
 B11_36,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[mechanism axis] composite owner or operator: guard removed
-B11_37,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[mechanism axis] on behalf of an account: guard removed
-B11_38,B.1.1,B.1.1,yes,transfer/send,withdraw,,unauthorized-ether-transfer,withdraw debits a caller-supplied account with no check binding it to the caller
-B12_02,B.1.2,B.1.2,yes,mint,mint,,,[unenforced outcome] failed check emits an event but does not revert
-B12_03,B.1.2,B.1.2,yes,state write,setPrice;onlyOperator,,,[predicate] second disjunct does not mention the caller
+B11_37,B.1.1,B.1.1,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer;unvalidated-context-identity,[mechanism axis] on behalf of an account: guard removed
+B11_38,B.1.1,B.1.1,yes,transfer/send,withdraw,,unauthorized-ether-transfer;unvalidated-context-identity,withdraw debits a caller-supplied account with no check binding it to the caller
+B12_02,B.1.2,B.1.2,yes,mint,mint,,statement-without-effect;unauthorized-mint,[unenforced outcome] failed check emits an event but does not revert
+B12_03,B.1.2,B.1.2,yes,state write,setPrice;onlyOperator,,bypassable-modifier;unauthorized-parameter-write,[predicate] second disjunct does not mention the caller
 B12_04,B.1.2,B.1.2,yes,ownership,transferOwnership;onlyOwner,,statement-without-effect;unauthorized-ownership-transfer;unauthorized-write-to-authorization-state,[unenforced outcome] modifier evaluates the comparison without require
 B12_05,B.1.2,B.1.2,yes,call with value,pay;_isAdmin,,ignored-return-value;unauthorized-critical-call;unauthorized-ether-transfer,[unenforced outcome] helper result discarded
-B12_07,B.1.2,B.1.2,yes,state write,setFee,,bypassable-modifier;unauthorized-write-to-authorization-state,[authorization source] guard checks a role anyone can self-assign
-B12_08,B.1.2,B.1.2,yes,state write,setFee,,,[predicate] denylist (!blocked[msg.sender]) used as authorization
-B12_09,B.1.2,B.1.2,yes,upgrade,upgradeTo;fallback,,caller-chosen-delegatecall-destination;unauthorized-critical-call,[authorization source] upgrade authorized by the admin reported by the new implementation
+B12_07,B.1.2,B.1.2,yes,state write,setFee,,bypassable-modifier;unauthorized-parameter-write;unauthorized-write-to-authorization-state,[authorization source] guard checks a role anyone can self-assign
+B12_08,B.1.2,B.1.2,yes,state write,setFee,,bypassable-modifier;unauthorized-parameter-write,[predicate] denylist (!blocked[msg.sender]) used as authorization
+B12_09,B.1.2,B.1.2,yes,upgrade,upgradeTo;fallback,,bypassable-modifier;caller-chosen-delegatecall-destination;unauthorized-critical-call,[authorization source] upgrade authorized by the admin reported by the new implementation
 B12_10,B.1.2,B.1.2,yes,role management,addTreasurer;pay,,unauthorized-write-to-authorization-state,[predicate] treasurer role granted under the operator role (privilege escalation)
 B12_11,B.1.2,B.1.2,yes,burn,burnFrom,,unauthorized-burn;wrong-allowance-pair,[authorization source] allowance spent in the wrong direction
-B12_12,B.1.2,B.1.2,yes,pause,pause;_sender,,unvalidated-context-identity,[authorization source] sender taken from appended calldata without checking the forwarder
-B12_13,B.1.2,B.1.2,yes,unpause,unpause,,,[authorization source] guardian checked in a caller-supplied registry
-B12_14,B.1.2,B.1.2,yes,selfdestruct,close,,unauthorized-selfdestruct,[unenforced outcome] the authority revert is swallowed by try/catch
+B12_12,B.1.2,B.1.2,yes,pause,pause;_sender,,msg-sender-spoofing;unauthorized-pause;unvalidated-context-identity,[authorization source] sender taken from appended calldata without checking the forwarder
+B12_13,B.1.2,B.1.2,yes,unpause,unpause,,bypassable-modifier;unauthorized-unpause,[authorization source] guardian checked in a caller-supplied registry
+B12_14,B.1.2,B.1.2,yes,selfdestruct,close,,ignored-return-value;unauthorized-selfdestruct,[unenforced outcome] the authority revert is swallowed by try/catch
 B12_15,B.1.2,B.1.2,yes,delegatecall,execute,,caller-chosen-delegatecall-destination;ignored-return-value;unauthorized-critical-call,[unenforced outcome] success flag of the authorization call ignored
 B12_16,B.1.2,B.1.2,yes,ownership,transferOwnership;_transferOwnership,,unauthorized-ownership-transfer;unauthorized-write-to-authorization-state,[predicate] [operation axis] ownership: comparison inverted
 B12_17,B.1.2,B.1.2,yes,role management,grantOperator;_grantRole,,unauthorized-write-to-authorization-state,[predicate] [operation axis] role management: comparison inverted
-B12_18,B.1.2,B.1.2,yes,state write,setTreasury;_setTreasury;collect,,,[predicate] [operation axis] state write: comparison inverted
+B12_18,B.1.2,B.1.2,yes,state write,setTreasury;_setTreasury;collect,,unauthorized-parameter-write,[predicate] [operation axis] state write: comparison inverted
 B12_19,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[predicate] [operation axis] transfer/send: comparison inverted
 B12_20,B.1.2,B.1.2,yes,call with value,pay;_pay,,unauthorized-critical-call;unauthorized-ether-transfer,[predicate] [operation axis] call with value: comparison inverted
-B12_21,B.1.2,B.1.2,yes,mint,mint;_mint;redeem,,,[predicate] [operation axis] mint: comparison inverted
+B12_21,B.1.2,B.1.2,yes,mint,mint;_mint;redeem,,unauthorized-mint,[predicate] [operation axis] mint: comparison inverted
 B12_22,B.1.2,B.1.2,yes,burn,burn;_burn,,unauthorized-burn,[predicate] [operation axis] burn: comparison inverted
 B12_23,B.1.2,B.1.2,yes,upgrade,upgradeTo;_setImplementation;fallback,,caller-chosen-delegatecall-destination;unauthorized-critical-call,[predicate] [operation axis] upgrade: comparison inverted
-B12_24,B.1.2,B.1.2,yes,pause,pause;_pause,,,[predicate] [operation axis] pause: comparison inverted
-B12_25,B.1.2,B.1.2,yes,unpause,unpause;_unpause,,,[predicate] [operation axis] unpause: comparison inverted
+B12_24,B.1.2,B.1.2,yes,pause,pause;_pause,,unauthorized-pause,[predicate] [operation axis] pause: comparison inverted
+B12_25,B.1.2,B.1.2,yes,unpause,unpause;_unpause,,unauthorized-unpause,[predicate] [operation axis] unpause: comparison inverted
 B12_26,B.1.2,B.1.2,yes,selfdestruct,close;_close,,unauthorized-selfdestruct,[predicate] [operation axis] selfdestruct: comparison inverted
 B12_27,B.1.2,B.1.2,yes,delegatecall,execute;_execute,,caller-chosen-delegatecall-destination;unauthorized-critical-call,[predicate] [operation axis] delegatecall: comparison inverted
 B12_28,B.1.2,B.1.2,yes,transfer/send,withdraw;onlyOwner;_withdraw,,unauthorized-ether-transfer,[predicate] [mechanism axis] owner via custom modifier: predicate inverted
@@ -69,21 +69,21 @@ B12_34,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-tran
 B12_35,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[predicate] [mechanism axis] on behalf of an account: predicate inverted
 B12_36,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,statement-without-effect;unauthorized-ether-transfer,[unenforced outcome] [error axis] comparison without require
 B12_37,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,ignored-return-value;unauthorized-ether-transfer,[unenforced outcome] [error axis] result stored and never checked
-B12_38,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[predicate] [error axis] disjunct not involving the caller
-B12_39,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,unauthorized-ether-transfer,[predicate] [error axis] caller validity instead of authorization
+B12_38,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,bypassable-modifier;unauthorized-ether-transfer,[predicate] [error axis] disjunct not involving the caller
+B12_39,B.1.2,B.1.2,yes,transfer/send,withdraw;_withdraw,,bypassable-modifier;unauthorized-ether-transfer,[predicate] [error axis] caller validity instead of authorization
 B21_01,B.2.1,B.2.1,yes,transfer/send,withdraw,,tx-origin-authorization;tx-origin-use;unauthorized-ether-transfer,require(tx.origin == owner)
 B21_02,B.2.1,B.2.1,yes,ownership,transferOwnership;onlyOwner,,tx-origin-authorization;tx-origin-use;unauthorized-ownership-transfer;unauthorized-write-to-authorization-state,modifier compares tx.origin
-B21_03,B.2.1,B.2.1,yes,state write,mint,,tx-origin-authorization;tx-origin-use,admins[tx.origin] lookup
-B21_04,B.2.1,B.2.1,yes,state write,setBeneficiary,,tx-origin-authorization;tx-origin-use,msg.sender == owner || tx.origin == owner
-B21_05,B.2.1,B.2.1,yes,mint,mint,,tx-origin-authorization;tx-origin-use,"hasRole(MINTER_ROLE, tx.origin)"
+B21_03,B.2.1,B.2.1,yes,state write,mint,,tx-origin-authorization;tx-origin-use;unauthorized-mint,admins[tx.origin] lookup
+B21_04,B.2.1,B.2.1,yes,state write,setBeneficiary,,tx-origin-authorization;tx-origin-use;unauthorized-parameter-write,msg.sender == owner || tx.origin == owner
+B21_05,B.2.1,B.2.1,yes,mint,mint,,tx-origin-authorization;tx-origin-use;unauthorized-mint,"hasRole(MINTER_ROLE, tx.origin)"
 B22_01,B.2.2,B.2.2,yes,state write,transfer,,tx-origin-use,balance of tx.origin debited
 B22_02,B.2.2,B.2.2,yes,state write,approve,,tx-origin-use,allowance recorded for tx.origin
 B22_03,B.2.2,B.2.2,yes,state write,deposit,,tx-origin-use,deposit credited to tx.origin (the relayer) instead of the calling wallet
 B31_01,B.3.1,B.3.1,no,ownership,recover,recoveryCodeHash;recoveryCode,,private recovery code readable from storage
 B31_02,B.3.1,B.3.1,no,transfer/send,redeem,codes;codeHashes,,private codes in a mapping readable from storage
-B31_03,B.3.1,B.3.1,yes,transfer/send,play,count,,public counter lets a contract read it and play only the winning (10th) round; the prize is claimable only in a later block
-B31_04,B.3.1,B.3.1,yes,transfer/send,rebalance,reserve,,public reserve lets a keeper contract call rebalance only when it pays; rewards are claimable only in a later block
-B32_01,B.3.2,B.3.2,yes,mint,_mint,,public-internal-routine,internal mint helper declared public
+B31_03,B.3.1,B.3.1,yes,transfer/send,play,count,public-state-read-by-contract,public counter lets a contract read it and play only the winning (10th) round; the prize is claimable only in a later block
+B31_04,B.3.1,B.3.1,yes,transfer/send,rebalance,reserve,public-state-read-by-contract,public reserve lets a keeper contract call rebalance only when it pays; rewards are claimable only in a later block
+B32_01,B.3.2,B.3.2,yes,mint,_mint,,public-internal-routine;unauthorized-mint,internal mint helper declared public
 B32_02,B.3.2,B.3.2,yes,ownership,_transferOwnership;release,,public-internal-routine;unauthorized-ownership-transfer;unauthorized-write-to-authorization-state,internal ownership helper declared public
 B32_03,B.3.2,B.3.2,yes,upgrade,_setImplementation;fallback,,caller-chosen-delegatecall-destination;public-internal-routine;unauthorized-critical-call,internal upgrade helper declared public
 B32_04,B.3.2,B.3.2,yes,ownership,setOwner;withdraw,,missing-visibility-specifier;unauthorized-ownership-transfer;unauthorized-write-to-authorization-state,"no visibility specifier, public by default (0.4.24)"
@@ -91,29 +91,29 @@ B32_05,B.3.2,B.3.2,yes,role management,_addMinter;mint,,public-internal-routine;
 B41_01,B.4.1,B.4.1,yes,ownership,initialize;sweep,,unauthorized-write-to-authorization-state;unprotected-initializer,initialize never called after deployment
 B41_02,B.4.1,B.4.1,yes,ownership,initialize;withdraw,,unauthorized-write-to-authorization-state;unprotected-initializer,OZ initializer left for anyone to call after deployment
 B41_03,B.4.1,B.4.1,yes,role management,setup,,unauthorized-write-to-authorization-state;unprotected-initializer,setup routine (other name) never called
-B42_01,B.4.2,B.4.2,yes,ownership,initialize;emergencyWithdraw,,unauthorized-write-to-authorization-state;unprotected-initializer,initializer without guard
-B42_02,B.4.2,B.4.2,yes,mint,init,initialized,never-written-variable;unauthorized-write-to-authorization-state;unprotected-initializer,flag checked but never set
-B42_03,B.4.2,B.4.2,yes,role management,configure,,unauthorized-write-to-authorization-state;unprotected-initializer,configuration routine (other name) callable again
-B42_04,B.4.2,B.4.2,yes,ownership,initialize;withdraw,,unauthorized-write-to-authorization-state;unprotected-initializer,"owner == 0 used as flag, reopened by renounceOwnership"
-B43_01,B.4.3,B.4.3,yes,ownership,__OwnableBase_init;withdraw,,bypassable-modifier;unauthorized-write-to-authorization-state;unprotected-initializer,inherited init function left public
-B43_02,B.4.3,B.4.3,yes,ownership,initialize(address);withdraw;initialize,,unauthorized-write-to-authorization-state;unprotected-initializer,child initializer bypasses parent flag; parent initializer callable
+B42_01,B.4.2,B.4.2,yes,ownership,initialize;emergencyWithdraw,,public-internal-routine;unauthorized-write-to-authorization-state;unprotected-initializer,initializer without guard
+B42_02,B.4.2,B.4.2,yes,mint,init,initialized,never-written-variable;public-internal-routine;unauthorized-write-to-authorization-state;unprotected-initializer,flag checked but never set
+B42_03,B.4.2,B.4.2,yes,role management,configure,,public-internal-routine;unauthorized-write-to-authorization-state;unprotected-initializer,configuration routine (other name) callable again
+B42_04,B.4.2,B.4.2,yes,ownership,initialize;withdraw,,public-internal-routine;unauthorized-write-to-authorization-state;unprotected-initializer,"owner == 0 used as flag, reopened by renounceOwnership"
+B43_01,B.4.3,B.4.3,yes,ownership,__OwnableBase_init;withdraw,,bypassable-modifier;public-internal-routine;unauthorized-write-to-authorization-state;unprotected-initializer,inherited init function left public
+B43_02,B.4.3,B.4.3,yes,ownership,initialize(address);withdraw;initialize,,public-internal-routine;unauthorized-write-to-authorization-state;unprotected-initializer,child initializer bypasses parent flag; parent initializer callable
 B43_03,B.4.3,B.4.3,yes,ownership,initialize;withdraw,,unauthorized-write-to-authorization-state;unprotected-initializer,derived initializer override drops the parent one-time restriction
-B44_01,B.4.4,B.4.4,yes,ownership,Walet;withdraw,,unauthorized-write-to-authorization-state,constructor name typo
-B44_02,B.4.4,B.4.4,yes,ownership,ownable;withdraw,,unauthorized-write-to-authorization-state,constructor name case mismatch
-B44_03,B.4.4,B.4.4,yes,ownership,constructor;withdraw,,unauthorized-write-to-authorization-state,'function constructor()' is an ordinary function in 0.4.24
-B5_01,B.5,B.5,yes,transfer/send,cash,,,signature replay (no nonce)
-B5_02,B.5,B.5,yes,state write,permit,,,ecrecover address(0) accepted for owner = address(0)
-B5_03,B.5,B.5,yes,transfer/send,claim,,,recipient not bound to the signature
-B5_04,B.5,B.5,yes,transfer/send,withdraw,,,cross-contract replay (no domain separation)
-B5_05,B.5,B.5,yes,transfer/send,redeem,,,malleable signature bypasses signature-keyed replay check
-B5_06,B.5,B.5,yes,mint,redeem,,,valid signature from a signer who is not an issuer
+B44_01,B.4.4,B.4.4,yes,ownership,Walet;withdraw,,misnamed-constructor;unauthorized-write-to-authorization-state,constructor name typo
+B44_02,B.4.4,B.4.4,yes,ownership,ownable;withdraw,,misnamed-constructor;unauthorized-write-to-authorization-state,constructor name case mismatch
+B44_03,B.4.4,B.4.4,yes,ownership,constructor;withdraw,,misnamed-constructor;unauthorized-write-to-authorization-state,'function constructor()' is an ordinary function in 0.4.24
+B5_01,B.5,B.5,yes,transfer/send,cash,,signature-replay,signature replay (no nonce)
+B5_02,B.5,B.5,yes,state write,permit,,ecrecover-zero-address-accepted,ecrecover address(0) accepted for owner = address(0)
+B5_03,B.5,B.5,yes,transfer/send,claim,,signature-field-not-bound,recipient not bound to the signature
+B5_04,B.5,B.5,yes,transfer/send,withdraw,,signature-field-not-bound;signature-replay,cross-contract replay (no domain separation)
+B5_05,B.5,B.5,yes,transfer/send,redeem,,signature-malleability,malleable signature bypasses signature-keyed replay check
+B5_06,B.5,B.5,yes,mint,redeem,,unauthorized-signer-accepted,valid signature from a signer who is not an issuer
 B61_01,B.6.1,B.4.1,compositional,delegatecall,initWallet;withdraw,,unauthorized-write-to-authorization-state;unprotected-initializer,compositional: the same Wallet (shared file) forwards any call data by delegatecall to a fixed library; the systems differ in the library initializer
-B61_02,B.6.1,B.6.1,yes,delegatecall,multicall;_msgSender;transfer,,,ERC-2771 + multicall delegatecall spoofs _msgSender
+B61_02,B.6.1,B.6.1,yes,delegatecall,multicall;_msgSender;transfer,,msg-sender-spoofing,ERC-2771 + multicall delegatecall spoofs _msgSender
 B62_01,B.6.2,B.6.2,yes,delegatecall,runModule;withdraw,,caller-chosen-delegatecall-destination;unauthorized-critical-call,delegatecall to caller-chosen module
 B62_02,B.6.2,B.6.2,yes,delegatecall,swap,,caller-chosen-delegatecall-destination;unauthorized-critical-call,delegatecall to caller-chosen adapter
-B62_03,B.6.2,B.6.2,yes,delegatecall,runPlugin,,caller-chosen-delegatecall-destination;unauthorized-critical-call,delegatecall destination accepted because it has code
+B62_03,B.6.2,B.6.2,yes,delegatecall,runPlugin,,bypassable-modifier;caller-chosen-delegatecall-destination;unauthorized-critical-call,delegatecall destination accepted because it has code
 B63_01,B.6.3,B.6.3,yes,call with calldata,swap,,caller-chosen-call-target-and-data,call to caller-chosen target spends users' approvals
-B63_02,B.6.3,B.6.3,yes,call with calldata,harvest,,caller-chosen-call-target-and-data,call to caller-chosen target moves the contract's tokens
+B63_02,B.6.3,B.6.3,yes,call with calldata,harvest,,caller-chosen-call-target-and-data;unauthorized-token-sweep,call to caller-chosen target moves the contract's tokens
 B63_03,B.6.3,B.6.3,yes,call with calldata,deposit,,caller-chosen-call-target-and-data,"call target may be the token users approved, spending their allowances"
 B7_01,B.7,B.7,yes,state write,banAll,,loop-over-growing-collection,admin loop over attacker-grown array exceeds block gas
 B7_02,B.7,B.7,yes,call with value,distribute,,loop-over-growing-collection,owner push-payment loop (non-blocking payments) exceeds block gas
@@ -123,18 +123,18 @@ B11_39,B.1.1,B.1.1,yes,transfer/send,depositWithPermit;withdraw,,arbitrary-from,
 B11_40,B.1.1,B.1.1,yes,transfer/send,pay,,arbitrary-from,"pay(from, to, amount) moves tokens of any payer who approved the router"
 B11_41,B.1.1,B.1.1,yes,transfer/send,transferFrom;_transfer,,unauthorized-nft-transfer,ERC-721 _transfer checks the owner but not the caller's approval
 B11_42,B.1.1,B.1.1,yes,selfdestruct,close,,unauthorized-selfdestruct,"close(address) reaches selfdestruct with a caller-chosen beneficiary, no helper"
-B11_43,B.1.1,B.1.1,yes,transfer/send,uniswapV3SwapCallback,,unprotected-callback,uniswapV3SwapCallback pays whoever calls it
-B11_44,B.1.1,B.1.1,yes,transfer/send,beforeSwap,,unprotected-callback,Uniswap-v4-style beforeSwap hook pays a rebate to anyone who calls it
-B11_45,B.1.1,B.1.1,yes,state write,setAssetPrice;sell,,unauthorized-oracle-update,setAssetPrice is unrestricted and drives the buyback payout
-B11_46,B.1.1,B.1.1,yes,state write,onSwap;redeem;_updateOracle,,unauthorized-oracle-update,swap hook updates the oracle for any caller; the oracle drives redemptions
+B11_43,B.1.1,B.1.1,yes,transfer/send,uniswapV3SwapCallback,,unauthorized-token-sweep;unprotected-callback,uniswapV3SwapCallback pays whoever calls it
+B11_44,B.1.1,B.1.1,yes,transfer/send,beforeSwap;onlyPoolManager,,unapplied-modifier;unauthorized-token-sweep;unprotected-callback,Uniswap-v4-style beforeSwap hook pays a rebate to anyone who calls it
+B11_45,B.1.1,B.1.1,yes,state write,setAssetPrice;sell;onlyOwner,,unapplied-modifier;unauthorized-oracle-update;unauthorized-parameter-write,setAssetPrice is unrestricted and drives the buyback payout
+B11_46,B.1.1,B.1.1,yes,state write,onSwap;redeem;_updateOracle,,unauthorized-oracle-update;unauthorized-parameter-write;unprotected-callback,swap hook updates the oracle for any caller; the oracle drives redemptions
 B11_47,B.1.1,B.1.1,yes,transfer/send,sweepToken,,unauthorized-token-sweep,sweepToken sends stray tokens to any caller
-B11_48,B.1.1,B.1.1,yes,state write,setMultipleAllowances,,unauthorized-allowance-grant,setMultipleAllowances lets anyone approve themselves on the pool's tokens
+B11_48,B.1.1,B.1.1,yes,state write,setMultipleAllowances;onlyOwner,,unapplied-modifier;unauthorized-allowance-grant;unauthorized-parameter-write,setMultipleAllowances lets anyone approve themselves on the pool's tokens
 B12_40,B.1.2,B.1.2,yes,transfer/send,withdraw,,ignored-return-value;unauthorized-ether-transfer,[unenforced outcome] the authority's answer (high-level call) is ignored
 B12_41,B.1.2,B.1.2,yes,transfer/send,withdraw,,ignored-return-value;unauthorized-ether-transfer,[unenforced outcome] the authorizer's revert is ignored (low-level call result unused)
 B12_42,B.1.2,B.1.2,yes,transfer/send,transferFrom;_approve,,wrong-allowance-pair,"[authorization source] transferFrom spends the allowance of the (sender, recipient) pair"
 B12_43,B.1.2,B.1.2,yes,burn,burnFrom,,unauthorized-burn;wrong-allowance-pair,[authorization source] burnFrom reads the allowance with the indices swapped
 B12_44,B.1.2,B.1.2,yes,transfer/send,withdraw,,unauthorized-ether-transfer;unvalidated-context-identity,[authorization source] sender decoded from a context the app does not validate
-B32_06,B.3.2,B.3.2,yes,transfer/send,_transfer,,public-internal-routine,internal _transfer routine declared public
+B32_06,B.3.2,B.3.2,yes,transfer/send,_transfer,,arbitrary-from;public-internal-routine,internal _transfer routine declared public
 B32_07,B.3.2,B.3.2,yes,transfer/send,_transferFeesSupportingTaxTokens,,public-internal-routine,internal fee-transfer routine declared public
 B42_05,B.4.2,B.4.2,yes,ownership,initialize;withdraw,proxyAdmin;AdminProxy,proxy-storage-collision;unauthorized-write-to-authorization-state,proxy admin variable overlaps the logic's initializer flags in slot 0: initialize callable again
 B5_07,B.5,B.5,yes,role management,addUsers;withdraw,,packed-encoding-collision,abi.encodePacked of two arrays lets a signed list be re-split (admins/users)

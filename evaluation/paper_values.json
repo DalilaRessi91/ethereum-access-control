@@ -1,0 +1,1797 @@
+{
+ "errors": {
+  "tables": {},
+  "text": {
+   "false alarms": "191",
+   "false alarms, flag": "47",
+   "false alarms, pattern": "45",
+   "false alarms, trust": "44",
+   "false alarms, denied": "42",
+   "false alarms, other": "13",
+   "false alarms, denied, HKT-SmartAudit": "33",
+   "missed": "488",
+   "missed, no finding": "65",
+   "missed, only other functions": "81",
+   "missed, relevant function": "342",
+   "missed, related property": "58",
+   "missed, no access control property": "284",
+   "missed sample": "80",
+   "missed sample, generic": "48",
+   "missed sample, vague": "25",
+   "missed sample, consequence": "7"
+  }
+ },
+ "empirical": {
+  "tables": {
+   "tab:operation-inventory": [
+    [
+     "Upgrade",
+     "6,817",
+     "96.6",
+     "0.0",
+     "3.4",
+     "5,196",
+     "3,051",
+     "95.08",
+     "0.26",
+     "4.65"
+    ],
+    [
+     "Unpause",
+     "4,321",
+     "96.5",
+     "0.1",
+     "3.4",
+     "3,908",
+     "3,890",
+     "96.38",
+     "0.10",
+     "3.52"
+    ],
+    [
+     "Ownership",
+     "48,692",
+     "96.1",
+     "0.1",
+     "3.9",
+     "66,596",
+     "43,738",
+     "96.48",
+     "0.19",
+     "3.34"
+    ],
+    [
+     "Pause",
+     "4,684",
+     "92.9",
+     "0.1",
+     "7.0",
+     "4,474",
+     "4,156",
+     "92.66",
+     "0.96",
+     "6.38"
+    ],
+    [
+     "selfdestruct",
+     "697",
+     "89.4",
+     "0.0",
+     "10.6",
+     "408",
+     "382",
+     "84.03",
+     "1.57",
+     "14.40"
+    ],
+    [
+     "Role management",
+     "10,790",
+     "70.2",
+     "0.5",
+     "29.4",
+     "11,087",
+     "7,555",
+     "62.95",
+     "2.36",
+     "34.69"
+    ],
+    [
+     "Mint",
+     "46,866",
+     "65.1",
+     "4.0",
+     "30.9",
+     "53,972",
+     "30,816",
+     "58.38",
+     "15.00",
+     "26.63"
+    ],
+    [
+     "delegatecall",
+     "9,592",
+     "49.2",
+     "0.4",
+     "50.4",
+     "14,319",
+     "2,580",
+     "29.57",
+     "16.24",
+     "54.19"
+    ],
+    [
+     "Burn",
+     "21,228",
+     "47.6",
+     "7.7",
+     "44.7",
+     "23,286",
+     "15,596",
+     "48.67",
+     "7.96",
+     "43.37"
+    ],
+    [
+     "State write",
+     "3,964,133",
+     "45.0",
+     "11.3",
+     "43.7",
+     "2,973,900",
+     "2,131,560",
+     "56.73",
+     "15.22",
+     "28.05"
+    ],
+    [
+     "transfer/send",
+     "143,261",
+     "39.8",
+     "3.0",
+     "57.2",
+     "73,600",
+     "71,865",
+     "36.24",
+     "37.62",
+     "26.14"
+    ],
+    [
+     "Call with value",
+     "145,051",
+     "32.0",
+     "37.6",
+     "30.4",
+     "119,268",
+     "82,078",
+     "37.95",
+     "38.14",
+     "23.91"
+    ]
+   ],
+   "tab:robustness": [
+    [
+     "Upgrade",
+     "99.14",
+     "95.49",
+     "95.39",
+     "97.26",
+     "1.19"
+    ],
+    [
+     "Unpause",
+     "100.00",
+     "96.38",
+     "97.51",
+     "93.91",
+     "100.00*"
+    ],
+    [
+     "Ownership",
+     "97.51",
+     "95.31",
+     "77.09",
+     "97.99",
+     "4.49"
+    ],
+    [
+     "Pause",
+     "100.00",
+     "92.71",
+     "93.56",
+     "91.22",
+     "15.18"
+    ],
+    [
+     "selfdestruct",
+     "0.00*",
+     "89.90",
+     "83.43",
+     "91.29",
+     "3.85*"
+    ],
+    [
+     "Role management",
+     "95.07",
+     "65.29",
+     "53.17",
+     "89.81",
+     "4.02"
+    ],
+    [
+     "Mint",
+     "57.33",
+     "65.67",
+     "61.79",
+     "68.26",
+     "53.79"
+    ],
+    [
+     "delegatecall",
+     "84.89",
+     "45.71",
+     "57.69",
+     "41.99",
+     "2.23"
+    ],
+    [
+     "Burn",
+     "41.45",
+     "47.99",
+     "55.81",
+     "39.22",
+     "26.67*"
+    ],
+    [
+     "State write",
+     "59.53",
+     "44.03",
+     "57.81",
+     "42.73",
+     "29.17"
+    ],
+    [
+     "transfer/send",
+     "39.20",
+     "39.79",
+     "54.44",
+     "36.79",
+     "4.68"
+    ],
+    [
+     "Call with value",
+     "55.63",
+     "31.58",
+     "50.57",
+     "27.55",
+     "0.85"
+    ]
+   ],
+   "tab:predicate-forms": [
+    [
+     "_msgSender()",
+     "139,674",
+     "52.0"
+    ],
+    [
+     "msg.sender",
+     "112,451",
+     "41.8"
+    ],
+    [
+     "tx.origin",
+     "18,737",
+     "7.0"
+    ],
+    [
+     "modifier",
+     "82,671",
+     "30.8"
+    ],
+    [
+     "function",
+     "186,127",
+     "69.2"
+    ]
+   ],
+   "tab:guard-shapes": [
+    [
+     "variable",
+     "90,200",
+     "33.6",
+     "54,325"
+    ],
+    [
+     "owner() getter",
+     "28,572",
+     "10.6",
+     "26,592"
+    ],
+    [
+     "result of another call",
+     "8,040",
+     "3.0",
+     "5,268"
+    ],
+    [
+     "mapping or struct element",
+     "4,909",
+     "1.8",
+     "2,674"
+    ],
+    [
+     "constant or converted address",
+     "2,587",
+     "1.0",
+     "2,029"
+    ],
+    [
+     "sender and origin",
+     "6,064",
+     "2.3",
+     "5,412"
+    ],
+    [
+     "call that receives the caller",
+     "22,051",
+     "8.2",
+     "13,169"
+    ],
+    [
+     "mapping lookup",
+     "9,136",
+     "3.4",
+     "6,894"
+    ],
+    [
+     "role query",
+     "6,294",
+     "2.3",
+     "2,035"
+    ],
+    [
+     "ordering comparison",
+     "32,751",
+     "12.2",
+     "22,829"
+    ],
+    [
+     "other",
+     "8,446",
+     "3.1",
+     "6,541"
+    ],
+    [
+     "disjunction",
+     "39,299",
+     "14.6",
+     "22,670"
+    ],
+    [
+     "conjunction",
+     "9,942",
+     "3.7",
+     "7,750"
+    ],
+    [
+     "both operators",
+     "507",
+     "0.2",
+     "400"
+    ]
+   ],
+   "tab:opz-ac-imports": [
+    [
+     "Import",
+     "18,799",
+     "10.4"
+    ],
+    [
+     "Base",
+     "78,826",
+     "43.5"
+    ],
+    [
+     "Modifier",
+     "88,218",
+     "48.6"
+    ],
+    [
+     "Call",
+     "67,622",
+     "37.3"
+    ],
+    [
+     "Both",
+     "15,184",
+     "8.4"
+    ]
+   ],
+   "tab:oz-contracts": [
+    [
+     "Ownable",
+     "76,735",
+     "16,514"
+    ],
+    [
+     "Ownable2Step",
+     "92",
+     "45"
+    ],
+    [
+     "AccessControl",
+     "2,220",
+     "2,181"
+    ],
+    [
+     "IAccessControl",
+     "626",
+     "135"
+    ],
+    [
+     "AccessControlEnumerable",
+     "441",
+     "577"
+    ],
+    [
+     "IAccessControlEnumerable",
+     "135",
+     "19"
+    ],
+    [
+     "AccessManager",
+     "3",
+     "0"
+    ],
+    [
+     "IAccessManager",
+     "2",
+     "0"
+    ],
+    [
+     "IAuthority",
+     "2",
+     "0"
+    ],
+    [
+     "any",
+     "78,826",
+     "18,799"
+    ]
+   ],
+   "fig:operation-guards": [
+    [
+     "Upgrade",
+     "96.6",
+     "0.0",
+     "3.4"
+    ],
+    [
+     "Unpause",
+     "96.5",
+     "0.1",
+     "3.4"
+    ],
+    [
+     "Ownership",
+     "96.1",
+     "0.1",
+     "3.9"
+    ],
+    [
+     "Pause",
+     "92.9",
+     "0.1",
+     "7.0"
+    ],
+    [
+     "selfdestruct",
+     "89.4",
+     "0.0",
+     "10.6"
+    ],
+    [
+     "Role management",
+     "70.2",
+     "0.5",
+     "29.4"
+    ],
+    [
+     "Mint",
+     "65.1",
+     "4.0",
+     "30.9"
+    ],
+    [
+     "delegatecall",
+     "49.2",
+     "0.4",
+     "50.4"
+    ],
+    [
+     "Burn",
+     "47.6",
+     "7.7",
+     "44.7"
+    ],
+    [
+     "State write",
+     "45.0",
+     "11.3",
+     "43.7"
+    ],
+    [
+     "transfer/send",
+     "39.8",
+     "3.0",
+     "57.2"
+    ],
+    [
+     "Call with value",
+     "32.0",
+     "37.6",
+     "30.4"
+    ]
+   ]
+  },
+  "text": {
+   "files": "181,717",
+   "analyzed files": "181,378",
+   "analyzed files (%)": "99.81",
+   "typed units": "107,134",
+   "file fallback": "74,244",
+   "AST sender equality, files": "24,678",
+   "AST sender equality, files (%)": "13.61",
+   "workshop files (%)": "12.29",
+   "regex sender equality, files": "22,283",
+   "both": "22,280",
+   "neither": "156,697",
+   "only AST": "2,398",
+   "workshop files": "22,341",
+   "workshop require matches": "38,468",
+   "require with sender equality": "42,820",
+   "compared with owner": "4,590",
+   "compared with owner (%)": "10.7",
+   "require with _msgSender": "131,501",
+   "require with msg.sender": "82,890",
+   "conditions": "268,798",
+   "files with a condition": "92,922",
+   "terms per compound": "2.10",
+   "two terms (%)": "93.4",
+   "three terms (%)": "4.5",
+   "four or more (%)": "2.2",
+   "base names, file fallback (%)": "78.6",
+   "base names, typed units (%)": "19.1",
+   "delegatecall sites reached at runtime (%)": "18",
+   "Call with value, G+M (%)": "70",
+   "Call with value, incomplete (%)": "22.51",
+   "Mint, incomplete in constructors (%)": "96.46",
+   "State write, incomplete in constructors (%)": "77.07",
+   "Ownership, resolved, G (%)": "96.27",
+   "Ownership, resolved pairs": "46,578 of 48,384",
+   "Ownership, matched by name, G (%)": "64.29",
+   "Ownership, name pairs": "198 of 308",
+   "Pause, resolved, G (%)": "94.44",
+   "Pause, matched by name, G (%)": "29.82",
+   "Unpause, resolved, G (%)": "97.57",
+   "Unpause, matched by name, G (%)": "33.33",
+   "Mint, G (%)": "65.10",
+   "Mint, G without zero-address and origin checks (%)": "61.86",
+   "transfer/send, G (%)": "39.78",
+   "transfer/send, G without zero-address and origin checks (%)": "39.45",
+   "validation, site classification": "95 of 100",
+   "validation, guard evidence": "148 of 161",
+   "validation, operation confirmed": "86 of 100",
+   "validation, semantic gap": "8 of 100"
+  }
+ },
+ "detection": {
+  "tables": {
+   "tab:coverage": [
+    [
+     "B.1.1 Missing guards",
+     "45",
+     "4",
+     "12",
+     "15",
+     "8",
+     "9",
+     "4*",
+     "--",
+     "n/a",
+     "--",
+     "28",
+     "44",
+     "43",
+     "40",
+     "37.7",
+     "29.7"
+    ],
+    [
+     "B.1.2 Misapplied guards",
+     "42",
+     "0",
+     "13",
+     "1",
+     "7",
+     "5",
+     "1*",
+     "--",
+     "0*",
+     "0",
+     "20",
+     "37.3",
+     "34",
+     "26.3",
+     "21.7",
+     "21"
+    ],
+    [
+     "B.2.1 Origin authorization",
+     "5",
+     "3",
+     "3",
+     "4",
+     "5",
+     "0",
+     "0*",
+     "5",
+     "2*",
+     "--",
+     "5",
+     "4",
+     "4.3",
+     "4",
+     "4.7",
+     "3.3"
+    ],
+    [
+     "B.2.2 tx.origin as identity",
+     "3",
+     "--",
+     "--",
+     "--",
+     "3",
+     "--",
+     "--",
+     "3",
+     "2*",
+     "--",
+     "3",
+     "3",
+     "3",
+     "3",
+     "2.7",
+     "2.7"
+    ],
+    [
+     "B.3.1 Variable visibility",
+     "2",
+     "--",
+     "--",
+     "--",
+     "--",
+     "--",
+     "--",
+     "--",
+     "n/a",
+     "--",
+     "0",
+     "0",
+     "0.3",
+     "0.7",
+     "0.7",
+     "0.3"
+    ],
+    [
+     "B.3.2 Function visibility",
+     "7",
+     "0",
+     "0",
+     "0",
+     "1",
+     "2",
+     "2*",
+     "1",
+     "1*",
+     "--",
+     "5",
+     "7",
+     "5",
+     "3.7",
+     "5",
+     "4.3"
+    ],
+    [
+     "B.4.1 Uninitialized contracts",
+     "3",
+     "--",
+     "--",
+     "0",
+     "--",
+     "--",
+     "2",
+     "--",
+     "0*",
+     "--",
+     "2",
+     "2.7",
+     "2",
+     "1.7",
+     "0.7",
+     "1.7"
+    ],
+    [
+     "B.4.2 Re-initialization",
+     "5",
+     "1",
+     "--",
+     "1",
+     "--",
+     "1",
+     "1*",
+     "--",
+     "0*",
+     "--",
+     "3",
+     "4",
+     "2.3",
+     "0.7",
+     "1.7",
+     "0"
+    ],
+    [
+     "B.4.3 Inherited initialization",
+     "3",
+     "--",
+     "--",
+     "1",
+     "--",
+     "0",
+     "0",
+     "--",
+     "n/a",
+     "1",
+     "2",
+     "3",
+     "1.3",
+     "0.7",
+     "1.3",
+     "1"
+    ],
+    [
+     "B.4.4 Misnamed constructor",
+     "3",
+     "--",
+     "--",
+     "--",
+     "--",
+     "--",
+     "3",
+     "--",
+     "--",
+     "--",
+     "3",
+     "3",
+     "1.7",
+     "2",
+     "1.3",
+     "1.7"
+    ],
+    [
+     "B.5 Signature authorization",
+     "7",
+     "--",
+     "--",
+     "1",
+     "--",
+     "1",
+     "0*",
+     "--",
+     "0*",
+     "--",
+     "1",
+     "6",
+     "3.3",
+     "2",
+     "1.7",
+     "2"
+    ],
+    [
+     "B.6.1 Forwarded call data",
+     "1",
+     "--",
+     "--",
+     "--",
+     "--",
+     "--",
+     "--",
+     "--",
+     "n/a",
+     "--",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0.3"
+    ],
+    [
+     "B.6.2 Delegated-call targets",
+     "3",
+     "0",
+     "3",
+     "0",
+     "0",
+     "0",
+     "0",
+     "--",
+     "n/a",
+     "0",
+     "3",
+     "2.7",
+     "2",
+     "2.7",
+     "1.3",
+     "1.3"
+    ],
+    [
+     "B.6.3 External-call authorization",
+     "3",
+     "--",
+     "--",
+     "--",
+     "--",
+     "0",
+     "0*",
+     "--",
+     "n/a",
+     "--",
+     "0",
+     "2",
+     "1.3",
+     "1.3",
+     "1.7",
+     "1.7"
+    ],
+    [
+     "B.7 Gas limitations",
+     "5",
+     "1",
+     "--",
+     "2",
+     "--",
+     "--",
+     "0*",
+     "--",
+     "1*",
+     "--",
+     "2",
+     "3",
+     "0.7",
+     "3",
+     "1",
+     "3"
+    ],
+    [
+     "Leaves",
+     "15",
+     "4",
+     "4",
+     "7",
+     "5",
+     "5",
+     "6",
+     "3",
+     "4",
+     "1",
+     "12",
+     "13",
+     "14",
+     "14",
+     "14",
+     "14"
+    ],
+    [
+     "Pairs",
+     "137",
+     "9",
+     "31",
+     "25",
+     "24",
+     "18",
+     "13",
+     "9",
+     "6",
+     "1",
+     "77",
+     "121.7",
+     "104.3",
+     "91.7",
+     "83",
+     "74"
+    ]
+   ],
+   "tab:operations": [
+    [
+     "upgrade",
+     "96.6",
+     "3",
+     "2",
+     "4.7",
+     "4.7"
+    ],
+    [
+     "unpause",
+     "96.5",
+     "0",
+     "0",
+     "4.7",
+     "3.7"
+    ],
+    [
+     "ownership",
+     "96.1",
+     "2",
+     "0",
+     "4",
+     "3"
+    ],
+    [
+     "pause",
+     "92.9",
+     "0",
+     "0",
+     "5",
+     "5"
+    ],
+    [
+     "selfdestruct",
+     "89.4",
+     "3",
+     "2",
+     "5",
+     "4.7"
+    ],
+    [
+     "role management",
+     "70.2",
+     "0",
+     "0",
+     "4.7",
+     "4.3"
+    ],
+    [
+     "mint",
+     "65.1",
+     "0",
+     "0",
+     "4.7",
+     "4.3"
+    ],
+    [
+     "delegatecall",
+     "49.2",
+     "4",
+     "2",
+     "3",
+     "3.7"
+    ],
+    [
+     "burn",
+     "47.6",
+     "1",
+     "0",
+     "4",
+     "3.3"
+    ],
+    [
+     "configuration write",
+     "45.0",
+     "0",
+     "0",
+     "4.7",
+     "4.3"
+    ],
+    [
+     "transfer/send",
+     "39.8",
+     "2",
+     "1",
+     "4.7",
+     "4"
+    ],
+    [
+     "call with value",
+     "32.0",
+     "2",
+     "1",
+     "3.7",
+     "2.3"
+    ]
+   ],
+   "tab:mechanisms": [
+    [
+     "owner, require (reference)",
+     "2",
+     "1",
+     "4.7",
+     "4"
+    ],
+    [
+     "owner, custom modifier",
+     "3",
+     "1",
+     "4.7",
+     "4"
+    ],
+    [
+     "owner, OpenZeppelin Ownable",
+     "1",
+     "--",
+     "5",
+     "--"
+    ],
+    [
+     "allowlist",
+     "0",
+     "0",
+     "4",
+     "3"
+    ],
+    [
+     "custom role mapping",
+     "1",
+     "0",
+     "4.7",
+     "4.3"
+    ],
+    [
+     "OpenZeppelin AccessControl",
+     "2",
+     "1",
+     "4.3",
+     "4.7"
+    ],
+    [
+     "internal predicate",
+     "2",
+     "1",
+     "5",
+     "4"
+    ],
+    [
+     "external authority",
+     "0",
+     "0",
+     "5",
+     "4"
+    ],
+    [
+     "owner or operator",
+     "1",
+     "0",
+     "5",
+     "3.7"
+    ],
+    [
+     "on behalf of an account",
+     "1",
+     "0",
+     "4.3",
+     "3.7"
+    ],
+    [
+     "caller validity instead of authorization",
+     "1",
+     "4.7"
+    ],
+    [
+     "comparison not enforced",
+     "2",
+     "4.7"
+    ],
+    [
+     "disjunct not involving the caller",
+     "1",
+     "4"
+    ],
+    [
+     "result stored, never checked",
+     "1",
+     "4.3"
+    ]
+   ],
+   "tab:performance": [
+    [
+     "Slither",
+     "137",
+     "9",
+     "42",
+     "0",
+     "86",
+     "0.34",
+     "0.21",
+     "0.22"
+    ],
+    [
+     "Mythril",
+     "137",
+     "31",
+     "16",
+     "0",
+     "90",
+     "0.26",
+     "0.18",
+     "0.21"
+    ],
+    [
+     "Aderyn",
+     "137",
+     "25",
+     "15",
+     "0",
+     "97",
+     "0.44",
+     "0.26",
+     "0.28"
+    ],
+    [
+     "Wake",
+     "137",
+     "24",
+     "5",
+     "0",
+     "108",
+     "0.35",
+     "0.24",
+     "0.24"
+    ],
+    [
+     "Semgrep",
+     "137",
+     "18",
+     "9",
+     "0",
+     "110",
+     "0.38",
+     "0.20",
+     "0.20"
+    ],
+    [
+     "AChecker*",
+     "103",
+     "13",
+     "8",
+     "0",
+     "82",
+     "0.42",
+     "0.33",
+     "0.31"
+    ],
+    [
+     "Solhint",
+     "137",
+     "9",
+     "0",
+     "0",
+     "128",
+     "0.20",
+     "0.14",
+     "0.15"
+    ],
+    [
+     "SmartCheck*",
+     "23",
+     "6",
+     "0",
+     "0",
+     "17",
+     "0.44",
+     "0.37",
+     "0.39"
+    ],
+    [
+     "SoMo",
+     "137",
+     "1",
+     "0",
+     "0",
+     "136",
+     "0.07",
+     "0.02",
+     "0.03"
+    ],
+    [
+     "GPT-OSS 120B",
+     "137",
+     "121.7",
+     "8",
+     "1",
+     "6.3",
+     "0.83",
+     "0.83",
+     "0.82"
+    ],
+    [
+     "Qwen3.8 27B",
+     "137",
+     "104.3",
+     "9",
+     "2.3",
+     "21.3",
+     "0.77",
+     "0.63",
+     "0.68"
+    ],
+    [
+     "Nemotron 30B",
+     "137",
+     "91.7",
+     "9.3",
+     "2",
+     "34",
+     "0.79",
+     "0.63",
+     "0.67"
+    ],
+    [
+     "GLM-4.7-flash*",
+     "136",
+     "83",
+     "3",
+     "2.3",
+     "47.7",
+     "0.75",
+     "0.51",
+     "0.58"
+    ],
+    [
+     "HKT-SmartAudit 8B",
+     "137",
+     "74",
+     "17.3",
+     "3.7",
+     "42",
+     "0.81",
+     "0.65",
+     "0.68"
+    ],
+    [
+     "TrustLLM 7B*",
+     "127.7",
+     "4",
+     "86.3",
+     "4",
+     "33.3",
+     "0.48",
+     "0.68",
+     "0.53"
+    ],
+    [
+     "EVuLLM d200 7B*",
+     "128",
+     "8",
+     "79",
+     "4",
+     "37",
+     "0.53",
+     "0.67",
+     "0.57"
+    ]
+   ],
+   "tab:app-rules": [
+    [
+     "Slither",
+     "arbitrary-send-erc20",
+     "tokens moved from an arbitrary owner",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "arbitrary-send-erc20-permit",
+     "tokens moved from an arbitrary owner",
+     "B.1.1",
+     "context"
+    ],
+    [
+     "",
+     "controlled-delegatecall",
+     "caller-chosen delegated-call target",
+     "B.6.2",
+     "yes"
+    ],
+    [
+     "",
+     "unused-return",
+     "ignored result of a check or call",
+     "B.1.2",
+     "context"
+    ],
+    [
+     "",
+     "costly-loop",
+     "loop over a growing collection",
+     "B.7",
+     "context"
+    ],
+    [
+     "",
+     "uninitialized-state",
+     "guard variable never written",
+     "B.4.1--2",
+     "context"
+    ],
+    [
+     "",
+     "tx-origin",
+     "authorization by tx.origin",
+     "B.2.1--2",
+     "context"
+    ],
+    [
+     "",
+     "arbitrary-send-eth",
+     "unauthorized Ether transfer",
+     "B.1.1--2",
+     "context"
+    ],
+    [
+     "",
+     "suicidal",
+     "unauthorized contract destruction",
+     "B.1.1--2",
+     "yes"
+    ],
+    [
+     "",
+     "protected-vars",
+     "not scored (needs source annotations)",
+     "",
+     "yes"
+    ],
+    [
+     "Mythril",
+     "SWC-112 Delegatecall to user-supplied address",
+     "caller-chosen delegated-call target",
+     "B.6.2",
+     "yes"
+    ],
+    [
+     "",
+     "SWC-104 Unchecked return value",
+     "ignored result of a check or call",
+     "B.1.2",
+     "context"
+    ],
+    [
+     "",
+     "SWC-115 Dependence on tx.origin",
+     "authorization by tx.origin",
+     "B.2.1--2",
+     "context"
+    ],
+    [
+     "",
+     "SWC-105 Unprotected Ether Withdrawal",
+     "unauthorized Ether transfer",
+     "B.1.1--2",
+     "yes"
+    ],
+    [
+     "",
+     "SWC-106 Unprotected Selfdestruct",
+     "unauthorized contract destruction",
+     "B.1.1--2",
+     "yes"
+    ],
+    [
+     "Aderyn",
+     "arbitrary-transfer-from",
+     "tokens moved from an arbitrary owner",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "delegate-call-unchecked-address",
+     "caller-chosen delegated-call target",
+     "B.6.2",
+     "yes"
+    ],
+    [
+     "",
+     "unchecked-return",
+     "ignored result of a check or call",
+     "B.1.2",
+     "context"
+    ],
+    [
+     "",
+     "costly-loop",
+     "loop over a growing collection",
+     "B.7",
+     "context"
+    ],
+    [
+     "",
+     "abi-encode-packed-hash-collision",
+     "ambiguous packed encoding",
+     "B.5",
+     "context"
+    ],
+    [
+     "",
+     "tx-origin-used-for-auth",
+     "authorization by tx.origin",
+     "B.2.1--2",
+     "yes"
+    ],
+    [
+     "",
+     "eth-send-unchecked-address",
+     "unauthorized Ether transfer",
+     "B.1.1--2",
+     "context"
+    ],
+    [
+     "",
+     "unprotected-initializer",
+     "unprotected initializer",
+     "B.4.1--3",
+     "context"
+    ],
+    [
+     "Wake",
+     "unsafe-delegatecall",
+     "caller-chosen delegated-call target",
+     "B.6.2",
+     "context"
+    ],
+    [
+     "",
+     "unchecked-return-value",
+     "ignored result of a check or call",
+     "B.1.2",
+     "context"
+    ],
+    [
+     "",
+     "tx-origin",
+     "identity from tx.origin",
+     "B.2.1--2",
+     "context"
+    ],
+    [
+     "",
+     "unused-modifier",
+     "modifier not applied",
+     "B.1.1",
+     "context"
+    ],
+    [
+     "",
+     "unprotected-selfdestruct",
+     "unauthorized contract destruction",
+     "B.1.1--2",
+     "yes"
+    ],
+    [
+     "Semgrep",
+     "bad-transferfrom-access-control",
+     "tokens moved from an arbitrary owner",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "arbitrary-low-level-call",
+     "caller-chosen call target and data",
+     "B.6.3",
+     "context"
+    ],
+    [
+     "",
+     "delegatecall-to-arbitrary-address",
+     "caller-chosen delegated-call target",
+     "B.6.2",
+     "yes"
+    ],
+    [
+     "",
+     "encode-packed-collision",
+     "ambiguous packed encoding",
+     "B.5",
+     "context"
+    ],
+    [
+     "",
+     "proxy-storage-collision",
+     "proxy storage collision",
+     "B.4.2",
+     "context"
+    ],
+    [
+     "",
+     "erc20-public-transfer",
+     "internal routine exposed",
+     "B.3.2",
+     "yes"
+    ],
+    [
+     "",
+     "public-transfer-fees-supporting-tax-tokens",
+     "internal routine exposed",
+     "B.3.2",
+     "yes"
+    ],
+    [
+     "",
+     "missing-assignment",
+     "check not enforced",
+     "B.1.2",
+     "context"
+    ],
+    [
+     "",
+     "rigoblock-missing-access-control",
+     "unauthorized allowance grant",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "erc20-public-burn",
+     "unauthorized burn",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "erc721-arbitrary-transferfrom",
+     "unauthorized NFT transfer",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "oracle-price-update-not-restricted",
+     "unauthorized oracle update",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "sense-missing-oracle-access-control",
+     "unauthorized oracle update",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "unrestricted-transferownership",
+     "unauthorized ownership transfer",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "accessible-selfdestruct",
+     "unauthorized contract destruction",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "compound-sweeptoken-not-restricted",
+     "unauthorized token sweep",
+     "B.1.1",
+     "context"
+    ],
+    [
+     "",
+     "uniswap-callback-not-protected",
+     "unprotected callback",
+     "B.1.1",
+     "yes"
+    ],
+    [
+     "",
+     "uniswap-v4-callback-not-protected",
+     "unprotected callback",
+     "B.1.1",
+     "context"
+    ],
+    [
+     "",
+     "superfluid-ctx-injection",
+     "unvalidated caller context",
+     "B.1.2",
+     "context"
+    ],
+    [
+     "",
+     "redacted-cartel-custom-approval-bug",
+     "allowance of the wrong pair",
+     "B.1.2",
+     "yes"
+    ],
+    [
+     "",
+     "tecra-coin-burnfrom-bug",
+     "allowance of the wrong pair",
+     "B.1.2",
+     "yes"
+    ],
+    [
+     "AChecker",
+     "missing-ac-check",
+     "unauthorized critical call",
+     "B.1.1, B.6.2",
+     "yes"
+    ],
+    [
+     "",
+     "violated-ac-check",
+     "unauthorized change of authorization state",
+     "B.1.1, B.4.1--4",
+     "yes"
+    ],
+    [
+     "",
+     "violated-ac-item-change",
+     "unauthorized change of authorization state",
+     "B.1.1, B.4.1--4",
+     "yes"
+    ],
+    [
+     "Solhint",
+     "func-visibility",
+     "missing visibility specifier",
+     "B.3.2",
+     "context"
+    ],
+    [
+     "",
+     "avoid-tx-origin",
+     "identity from tx.origin",
+     "B.2.1--2",
+     "context"
+    ],
+    [
+     "SmartCheck",
+     "SOLIDITY_UNCHECKED_CALL",
+     "ignored result of a check or call",
+     "B.1.2",
+     "context"
+    ],
+    [
+     "",
+     "SOLIDITY_GAS_LIMIT_IN_LOOPS",
+     "loop over a growing collection",
+     "B.7",
+     "context"
+    ],
+    [
+     "",
+     "SOLIDITY_VISIBILITY",
+     "missing visibility specifier",
+     "B.3.2",
+     "context"
+    ],
+    [
+     "",
+     "SOLIDITY_TX_ORIGIN",
+     "identity from tx.origin",
+     "B.2.1--2",
+     "context"
+    ],
+    [
+     "SoMo",
+     "bypassable-modifier",
+     "guard satisfiable by any caller",
+     "B.1.1--2, B.4.3",
+     "yes"
+    ],
+    [
+     "CCC",
+     "denial of essential function",
+     "loop over a growing collection",
+     "B.7",
+     "context"
+    ],
+    [
+     "",
+     "unrestricted AC-variable write",
+     "unauthorized change of authorization state",
+     "B.1.1, B.4.1--4",
+     "yes"
+    ]
+   ]
+  },
+  "text": {
+   "NPairs": "137",
+   "NLeaves": "15",
+   "DetPairs": "77",
+   "DetLeaves": "12",
+   "BestDetName": "Aderyn",
+   "BestDetLeaves": "7",
+   "BestDetPairsMax": "31",
+   "BestDetPairsName": "Mythril",
+   "NoRulePairs": "24",
+   "NoRuleMasked": "8",
+   "DetUndist": "60",
+   "DetUndistWithRule": "36",
+   "GptPct": "89%",
+   "DetOnly": "2",
+   "LLMOnly": "50",
+   "Neither": "10",
+   "Both": "75",
+   "AnyDetOnly": "1",
+   "AnyNeither": "0",
+   "DetUncoveredLeaves": "B.3.1, B.6.1 and B.6.3",
+   "DetBOne": "28 of 45",
+   "DetBTwo": "20 of 42",
+   "LLMMinMean": "74",
+   "NLLMAboveUnion": "4",
+   "NLLM": "5",
+   "LLMDelegBoth": "28",
+   "LLMDelegTotal": "105",
+   "LLMOtherBothPct": "6%",
+   "LLMDelegBothPct": "27%",
+   "SlitherBoth": "42",
+   "TrustBoth": "86",
+   "EvuBoth": "79",
+   "BinD": "4 and 8",
+   "GptRunMin": "120",
+   "GptRunMax": "124",
+   "GlmRunMin": "76",
+   "GlmRunMax": "89",
+   "GlmFailed": "3",
+   "GlmRunPairs": "411",
+   "LLMDelegDistPct": "50%",
+   "LLMDelegBothAuth": "12",
+   "OpsNoDetector": "unpause, pause, role management, mint and configuration write",
+   "OpsDistDet": "12",
+   "OpsLLMWeak": "call with value and delegatecall",
+   "OpsLLMWeakShare": "60% and 67%",
+   "NTen": "10",
+   "TenAllConsistent": "GPT-OSS and Qwen",
+   "MintPop": "2 of 8",
+   "RolePop": "2 of 9",
+   "PausePopN": "8",
+   "MechDetRec": "19",
+   "MechDetDist": "12",
+   "MechBOneDist": "8 of 10",
+   "MechBTwoDist": "4 of 9",
+   "NMechBTwoNoDetector": "5",
+   "MechLLMAll": "GPT-OSS and Qwen",
+   "BTwoPairs": "42",
+   "BTwoMythril": "13",
+   "BTwoNext": "Wake 7 and Semgrep 5",
+   "GptBFiveE": "6",
+   "GptBFiveEP": "3",
+   "BFivePairs": "7",
+   "OtherLeafDet": "333",
+   "OtherLeafSmartCheck": "235",
+   "CompDet": "Aderyn",
+   "CompAll": "GPT-OSS and Nemotron",
+   "DetSumBoth": "95",
+   "DetSumNeither": "854",
+   "LLMSumBoth": "140",
+   "LLMSumNeither": "454",
+   "PartialUp": "Slither (9 to 10), Aderyn (25 to 26), AChecker (13 to 15) and GLM-4.7-flash (83 to 83.3)",
+   "PartialDown": "GPT-OSS 120B (121.7 to 117), Qwen3.8 27B (104.3 to 102), Nemotron 30B (91.7 to 90) and HKT-SmartAudit 8B (74 to 73.7)",
+   "LLMFOneMacroMin": "0.58",
+   "LLMFOneMacroMax": "0.82",
+   "StabilityText": "GPT-OSS distinguishes 116 pairs in every repetition and 10 in only some, Qwen 85 and 36, Nemotron 66 and 51, GLM 50 and 67 and HKT 38 and 71",
+   "Repsgpt": "3",
+   "Repsqwen": "3",
+   "Repsnemotron": "3",
+   "Repsglm": "3",
+   "Repshkt": "3",
+   "NKeptRules": "61"
+  }
+ }
+}
