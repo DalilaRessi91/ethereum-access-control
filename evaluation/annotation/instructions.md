@@ -2,6 +2,8 @@
 
 These are the instructions both annotators followed for repetitions 1 and 2, written down as applied, with rules 12–14 and the two properties added on 2026-12-23 after the two annotations were compared. A second annotator receives the same instructions and the same findings, without the first annotator's annotations.
 
+The first annotator is Claude and the second, independent one is Codex, as stated in the paper. An author then reviewed a sample of the annotations and the doubtful disagreements by hand (`AUTHOR_REVIEW.md`), and the corrections were applied (`decisions.csv`).
+
 ## The task
 
 Each row of `results/derived/llm_findings.csv` is one finding reported by a model on one contract of the benchmark. The finding already lies at a relevant location of the case (the function named by the model is the defect function, one of its helpers, or the function that performs the operation): location is checked by a script, not by you.

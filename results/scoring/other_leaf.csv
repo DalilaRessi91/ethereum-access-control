@@ -1,8 +1,8 @@
 scorer,case,version,rule,property,function,line,label,reason,text
 slither,B11_48,safe,unused-return,ignored-return-value,setMultipleAllowances,24,other leaf,property of B.1.2,"Pool.setMultipleAllowances(address,address[],uint256[]) (tool_inputs/pairs/B11_48_safe/Pool.sol#24-28) ignores return value by IERC20(tokens[i]).approve(spender"
 slither,B11_48,vul,unused-return,ignored-return-value,setMultipleAllowances,24,other leaf,property of B.1.2,"Pool.setMultipleAllowances(address,address[],uint256[]) (tool_inputs/pairs/B11_48_vul/Pool.sol#24-28) ignores return value by IERC20(tokens[i]).approve(spender,"
-slither,B63_01,safe,unused-return,ignored-return-value,swap,22,other leaf,property of B.1.2,"SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/v2/B63_01_safe/SwapRouter.sol#22-28) ignores return value by tokenIn.approve(dex,amountIn) (tool_inpu"
-slither,B63_01,vul,unused-return,ignored-return-value,swap,22,other leaf,property of B.1.2,"SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/v2/B63_01_vul/SwapRouter.sol#22-27) ignores return value by tokenIn.approve(dex,amountIn) (tool_input"
+slither,B63_01,safe,unused-return,ignored-return-value,swap,22,other leaf,property of B.1.2,"SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/pairs/B63_01_safe/SwapRouter.sol#22-28) ignores return value by tokenIn.approve(dex,amountIn) (tool_i"
+slither,B63_01,vul,unused-return,ignored-return-value,swap,22,other leaf,property of B.1.2,"SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/pairs/B63_01_vul/SwapRouter.sol#22-27) ignores return value by tokenIn.approve(dex,amountIn) (tool_in"
 smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,126,other leaf,property of B.3.2,
 smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,127,other leaf,property of B.3.2,
 smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,129,other leaf,property of B.3.2,
