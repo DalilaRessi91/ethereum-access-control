@@ -1,0 +1,89 @@
+{
+ "pairs_without_applicable_exact_rule_in_any_tool": 24,
+ "llm": {
+  "openai_gpt-oss-120b": {
+   "runs": [
+    1,
+    2,
+    3
+   ],
+   "complete_runs": [
+    1,
+    2,
+    3
+   ]
+  },
+  "qwen_qwen3.8-27b": {
+   "runs": [
+    1,
+    2,
+    3
+   ],
+   "complete_runs": [
+    1,
+    2,
+    3
+   ]
+  },
+  "ollama_nemotron-3-nano_30b": {
+   "runs": [
+    1,
+    2,
+    3
+   ],
+   "complete_runs": [
+    1,
+    2,
+    3
+   ]
+  },
+  "ollama_glm-4.7-flash_q4_K_M": {
+   "runs": [
+    1,
+    2,
+    3
+   ],
+   "complete_runs": [
+    1,
+    2,
+    3
+   ]
+  },
+  "hkt-vul-deepseek-r1-8b": {
+   "runs": [
+    1,
+    2,
+    3
+   ],
+   "complete_runs": [
+    1,
+    2,
+    3
+   ]
+  },
+  "evullm-trustllm": {
+   "runs": [
+    1,
+    2,
+    3
+   ],
+   "complete_runs": [
+    1,
+    2,
+    3
+   ]
+  },
+  "evullm-evullm": {
+   "runs": [
+    1,
+    2,
+    3
+   ],
+   "complete_runs": [
+    1,
+    2,
+    3
+   ]
+  }
+ }
+}

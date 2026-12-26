@@ -1,0 +1,90 @@
+group,name,detail,count
+caller expression,_msgSender(),,139674
+caller expression,msg.sender,,112451
+caller expression,tx.origin,,18737
+conditions,variable,require,79831
+conditions,disjunction,require,38479
+conditions,ordering comparison,require,28755
+conditions,owner() getter,require,26694
+conditions,call that receives the caller,require,18961
+conditions,variable,if,10369
+conditions,conjunction,if,7627
+conditions,mapping lookup,require,7305
+conditions,result of another call,require,6361
+conditions,sender and origin,require,5534
+conditions,other,if,4387
+conditions,other,require,4059
+conditions,ordering comparison,if,3996
+conditions,mapping or struct element,require,3561
+conditions,role query,require,3461
+conditions,call that receives the caller,if,3090
+conditions,role query,if,2833
+conditions,conjunction,require,2315
+conditions,constant or converted address,require,2071
+conditions,owner() getter,if,1878
+conditions,mapping lookup,if,1831
+conditions,result of another call,if,1679
+conditions,mapping or struct element,if,1348
+conditions,disjunction,if,820
+conditions,sender and origin,if,530
+conditions,constant or converted address,if,516
+conditions,both operators,require,278
+conditions,both operators,if,229
+extended,any,,78826
+extended,Ownable,,76735
+extended,AccessControl,,2220
+extended,IAccessControl,,626
+extended,AccessControlEnumerable,,441
+extended,IAccessControlEnumerable,,135
+extended,Ownable2Step,,92
+extended,AccessManager,,3
+extended,IAccessManager,,2
+extended,IAuthority,,2
+files,any,,92922
+files,variable,,54325
+files,owner() getter,,26592
+files,ordering comparison,,22829
+files,disjunction,,22670
+files,call that receives the caller,,13169
+files,conjunction,,7750
+files,mapping lookup,,6894
+files,other,,6541
+files,sender and origin,,5412
+files,result of another call,,5268
+files,mapping or struct element,,2674
+files,role query,,2035
+files,constant or converted address,,2029
+files,both operators,,400
+imported,any,,18799
+imported,Ownable,,16514
+imported,AccessControl,,2181
+imported,AccessControlEnumerable,,577
+imported,IAccessControl,,135
+imported,Ownable2Step,,45
+imported,IAccessControlEnumerable,,19
+imported,TimelockController,,2
+imported,ownable,,2
+imported,MinterRole,,1
+joined terms,2,require,39053
+joined terms,2,if,7387
+joined terms,3,require,1501
+joined terms,3,if,718
+joined terms,4,if,468
+joined terms,4,require,350
+joined terms,5,require,133
+joined terms,8,if,45
+joined terms,5,if,35
+joined terms,6,require,19
+joined terms,6,if,13
+joined terms,8,require,7
+joined terms,10,require,5
+joined terms,7,if,5
+joined terms,20,require,3
+joined terms,10,if,2
+joined terms,9,if,2
+joined terms,11,if,1
+joined terms,7,require,1
+location,function,,186127
+location,modifier,,82671
+two variables,,require,23287
+two variables,,if,114

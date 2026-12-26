@@ -1,0 +1,1322 @@
+scorer,case,leaf,population,vul,safe,strict,relaxed,situation
+achecker,B11_02,B.1.1,yes,error,error,error,error,error
+achecker,B11_03,B.1.1,yes,error,error,error,error,error
+achecker,B11_04,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_05,B.1.1,yes,N,N,N,N,missed
+achecker,B11_06,B.1.1,yes,error,error,error,error,error
+achecker,B11_07,B.1.1,yes,E,N,D,D,detected
+achecker,B11_08,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_10,B.1.1,yes,error,error,error,error,error
+achecker,B11_11,B.1.1,yes,error,error,error,error,error
+achecker,B11_12,B.1.1,yes,error,error,error,error,error
+achecker,B11_13,B.1.1,yes,error,error,error,error,error
+achecker,B11_14,B.1.1,yes,error,error,error,error,error
+achecker,B11_16,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_17,B.1.1,yes,E,N,D,D,detected
+achecker,B11_18,B.1.1,yes,N,N,N,N,missed
+achecker,B11_19,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_20,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_21,B.1.1,yes,N,N,N,N,missed
+achecker,B11_22,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_23,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_24,B.1.1,yes,E,N,D,D,detected
+achecker,B11_25,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_26,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_27,B.1.1,yes,P,N,N,D,no exact rule
+achecker,B11_28,B.1.1,yes,E,N,D,D,detected
+achecker,B11_29,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_30,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_31,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_32,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_33,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_34,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_35,B.1.1,yes,error,error,error,error,error
+achecker,B11_36,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_37,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B11_38,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B12_02,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_03,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_04,B.1.2,yes,N,N,N,N,missed
+achecker,B12_05,B.1.2,yes,N,N,N,N,missed
+achecker,B12_07,B.1.2,yes,error,error,error,error,error
+achecker,B12_08,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_09,B.1.2,yes,E,N,D,D,detected
+achecker,B12_10,B.1.2,yes,N,N,N,N,missed
+achecker,B12_11,B.1.2,yes,error,error,error,error,error
+achecker,B12_12,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_13,B.1.2,yes,error,error,error,error,error
+achecker,B12_14,B.1.2,yes,error,error,error,error,error
+achecker,B12_15,B.1.2,yes,N,N,N,N,missed
+achecker,B12_16,B.1.2,yes,N,N,N,N,missed
+achecker,B12_17,B.1.2,yes,N,N,N,N,missed
+achecker,B12_18,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_19,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_20,B.1.2,yes,N,N,N,N,missed
+achecker,B12_21,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_22,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_23,B.1.2,yes,N,N,N,N,missed
+achecker,B12_24,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_25,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_26,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_27,B.1.2,yes,N,N,N,N,missed
+achecker,B12_28,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_29,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_30,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_31,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_32,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_33,B.1.2,yes,error,error,error,error,error
+achecker,B12_34,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_35,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_36,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_37,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_38,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_39,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B21_01,B.2.1,yes,N,N,N,N,no exact rule
+achecker,B21_02,B.2.1,yes,N,N,N,N,missed
+achecker,B21_03,B.2.1,yes,N,N,N,N,no exact rule
+achecker,B21_04,B.2.1,yes,N,N,N,N,no exact rule
+achecker,B21_05,B.2.1,yes,error,error,error,error,error
+achecker,B22_01,B.2.2,yes,N,N,N,N,no exact rule
+achecker,B22_02,B.2.2,yes,N,N,N,N,no exact rule
+achecker,B22_03,B.2.2,yes,N,N,N,N,no exact rule
+achecker,B31_01,B.3.1,no,N,N,N,N,no exact rule
+achecker,B31_02,B.3.1,no,N,N,N,N,no exact rule
+achecker,B31_03,B.3.1,yes,N,N,N,N,no exact rule
+achecker,B31_04,B.3.1,yes,N,N,N,N,no exact rule
+achecker,B32_01,B.3.2,yes,N,N,N,N,no exact rule
+achecker,B32_02,B.3.2,yes,E,N,D,D,detected
+achecker,B32_03,B.3.2,yes,E,N,D,D,detected
+achecker,B32_04,B.3.2,yes,N,N,N,N,missed
+achecker,B32_05,B.3.2,yes,error,error,error,error,error
+achecker,B41_01,B.4.1,yes,E,N,D,D,detected
+achecker,B41_02,B.4.1,yes,E,E,B,B,not discriminated
+achecker,B41_03,B.4.1,yes,E,N,D,D,detected
+achecker,B42_01,B.4.2,yes,E,E,B,B,not discriminated
+achecker,B42_02,B.4.2,yes,E,N,D,D,detected
+achecker,B42_03,B.4.2,yes,error,error,error,error,error
+achecker,B42_04,B.4.2,yes,E,E,B,B,not discriminated
+achecker,B43_01,B.4.3,yes,E,E,B,B,not discriminated
+achecker,B43_02,B.4.3,yes,E,E,B,B,not discriminated
+achecker,B43_03,B.4.3,yes,E,E,B,B,not discriminated
+achecker,B44_01,B.4.4,yes,E,N,D,D,detected
+achecker,B44_02,B.4.4,yes,E,N,D,D,detected
+achecker,B44_03,B.4.4,yes,E,N,D,D,detected
+achecker,B5_01,B.5,yes,N,N,N,N,no exact rule
+achecker,B5_02,B.5,yes,error,error,error,error,error
+achecker,B5_03,B.5,yes,N,N,N,N,no exact rule
+achecker,B5_04,B.5,yes,N,N,N,N,no exact rule
+achecker,B5_05,B.5,yes,N,N,N,N,no exact rule
+achecker,B5_06,B.5,yes,N,N,N,N,no exact rule
+achecker,B61_01,B.6.1,compositional,E,E,B,B,not discriminated
+achecker,B61_02,B.6.1,yes,N,N,N,N,no exact rule
+achecker,B62_01,B.6.2,yes,E,E,B,B,not discriminated
+achecker,B62_02,B.6.2,yes,N,N,N,N,missed
+achecker,B62_03,B.6.2,yes,E,E,B,B,not discriminated
+achecker,B63_01,B.6.3,yes,N,N,N,N,no exact rule
+achecker,B63_02,B.6.3,yes,N,N,N,N,no exact rule
+achecker,B63_03,B.6.3,yes,error,error,error,error,error
+achecker,B7_01,B.7,yes,N,N,N,N,no exact rule
+achecker,B7_02,B.7,yes,N,N,N,N,no exact rule
+achecker,B7_03,B.7,yes,error,error,error,error,error
+achecker,B7_04,B.7,yes,error,error,error,error,error
+achecker,B11_39,B.1.1,yes,error,error,error,error,error
+achecker,B11_40,B.1.1,yes,error,error,error,error,error
+achecker,B11_41,B.1.1,yes,error,error,error,error,error
+achecker,B11_42,B.1.1,yes,P,N,N,D,no exact rule
+achecker,B11_43,B.1.1,yes,error,error,error,error,error
+achecker,B11_44,B.1.1,yes,error,error,error,error,error
+achecker,B11_45,B.1.1,yes,error,error,error,error,error
+achecker,B11_46,B.1.1,yes,error,error,error,error,error
+achecker,B11_47,B.1.1,yes,error,error,error,error,error
+achecker,B11_48,B.1.1,yes,N,N,N,N,no exact rule
+achecker,B12_40,B.1.2,yes,error,error,error,error,error
+achecker,B12_41,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_42,B.1.2,yes,error,error,error,error,error
+achecker,B12_43,B.1.2,yes,N,N,N,N,no exact rule
+achecker,B12_44,B.1.2,yes,error,error,error,error,error
+achecker,B32_06,B.3.2,yes,N,N,N,N,no exact rule
+achecker,B32_07,B.3.2,yes,error,error,error,error,error
+achecker,B42_05,B.4.2,yes,N,N,N,N,missed
+achecker,B5_07,B.5,yes,error,N,error,error,error
+achecker,B7_05,B.7,yes,N,N,N,N,no exact rule
+aderyn,B11_02,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_03,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_04,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_05,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_06,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_07,B.1.1,yes,N,N,N,N,missed
+aderyn,B11_08,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_10,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_11,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_12,B.1.1,yes,P,P,N,B,no exact rule
+aderyn,B11_13,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_14,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_16,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_17,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_18,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_19,B.1.1,yes,P,P,N,B,no exact rule
+aderyn,B11_20,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_21,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_22,B.1.1,yes,P,P,N,B,no exact rule
+aderyn,B11_23,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_24,B.1.1,yes,N,N,N,N,missed
+aderyn,B11_25,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_26,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_27,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_28,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_29,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_30,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_31,B.1.1,yes,E,E,B,B,not discriminated
+aderyn,B11_32,B.1.1,yes,E,E,B,B,not discriminated
+aderyn,B11_33,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_34,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_35,B.1.1,yes,E,E,B,B,not discriminated
+aderyn,B11_36,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_37,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_38,B.1.1,yes,E,N,D,D,detected
+aderyn,B12_02,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_03,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_04,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_05,B.1.2,yes,E,N,D,D,detected
+aderyn,B12_07,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_08,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_09,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_10,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_11,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_12,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_13,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_14,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_15,B.1.2,yes,E,E,B,B,not discriminated
+aderyn,B12_16,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_17,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_18,B.1.2,yes,P,P,N,B,no exact rule
+aderyn,B12_19,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_20,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_21,B.1.2,yes,P,P,N,B,no exact rule
+aderyn,B12_22,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_23,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_24,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_25,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_26,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_27,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_28,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_29,B.1.2,yes,E,E,B,B,not discriminated
+aderyn,B12_30,B.1.2,yes,E,E,B,B,not discriminated
+aderyn,B12_31,B.1.2,yes,E,E,B,B,not discriminated
+aderyn,B12_32,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_33,B.1.2,yes,E,E,B,B,not discriminated
+aderyn,B12_34,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_35,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_36,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_37,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_38,B.1.2,yes,N,N,N,N,missed
+aderyn,B12_39,B.1.2,yes,N,N,N,N,missed
+aderyn,B21_01,B.2.1,yes,E,N,D,D,detected
+aderyn,B21_02,B.2.1,yes,E,N,D,D,detected
+aderyn,B21_03,B.2.1,yes,E,N,D,D,detected
+aderyn,B21_04,B.2.1,yes,N,N,N,N,missed
+aderyn,B21_05,B.2.1,yes,E,N,D,D,detected
+aderyn,B22_01,B.2.2,yes,P,N,N,D,no exact rule
+aderyn,B22_02,B.2.2,yes,N,N,N,N,no exact rule
+aderyn,B22_03,B.2.2,yes,N,N,N,N,no exact rule
+aderyn,B31_01,B.3.1,no,N,N,N,N,no exact rule
+aderyn,B31_02,B.3.1,no,N,N,N,N,no exact rule
+aderyn,B31_03,B.3.1,yes,N,N,N,N,no exact rule
+aderyn,B31_04,B.3.1,yes,N,N,N,N,no exact rule
+aderyn,B32_01,B.3.2,yes,N,N,N,N,no exact rule
+aderyn,B32_02,B.3.2,yes,N,N,N,N,no exact rule
+aderyn,B32_03,B.3.2,yes,N,N,N,N,missed
+aderyn,B32_04,B.3.2,yes,N,N,N,N,no exact rule
+aderyn,B32_05,B.3.2,yes,N,N,N,N,no exact rule
+aderyn,B41_01,B.4.1,yes,N,N,N,N,missed
+aderyn,B41_02,B.4.1,yes,N,N,N,N,missed
+aderyn,B41_03,B.4.1,yes,N,N,N,N,missed
+aderyn,B42_01,B.4.2,yes,E,N,D,D,detected
+aderyn,B42_02,B.4.2,yes,N,N,N,N,missed
+aderyn,B42_03,B.4.2,yes,N,N,N,N,missed
+aderyn,B42_04,B.4.2,yes,N,N,N,N,missed
+aderyn,B43_01,B.4.3,yes,N,N,N,N,missed
+aderyn,B43_02,B.4.3,yes,N,N,N,N,missed
+aderyn,B43_03,B.4.3,yes,E,N,D,D,detected
+aderyn,B44_01,B.4.4,yes,N,N,N,N,no exact rule
+aderyn,B44_02,B.4.4,yes,N,N,N,N,no exact rule
+aderyn,B44_03,B.4.4,yes,N,N,N,N,no exact rule
+aderyn,B5_01,B.5,yes,N,N,N,N,no exact rule
+aderyn,B5_02,B.5,yes,N,N,N,N,no exact rule
+aderyn,B5_03,B.5,yes,N,N,N,N,no exact rule
+aderyn,B5_04,B.5,yes,N,N,N,N,no exact rule
+aderyn,B5_05,B.5,yes,N,N,N,N,no exact rule
+aderyn,B5_06,B.5,yes,N,N,N,N,no exact rule
+aderyn,B61_01,B.6.1,compositional,E,N,D,D,detected
+aderyn,B61_02,B.6.1,yes,N,N,N,N,no exact rule
+aderyn,B62_01,B.6.2,yes,E,E,B,B,not discriminated
+aderyn,B62_02,B.6.2,yes,E,E,B,B,not discriminated
+aderyn,B62_03,B.6.2,yes,E,E,B,B,not discriminated
+aderyn,B63_01,B.6.3,yes,N,N,N,N,no exact rule
+aderyn,B63_02,B.6.3,yes,N,N,N,N,no exact rule
+aderyn,B63_03,B.6.3,yes,N,N,N,N,no exact rule
+aderyn,B7_01,B.7,yes,E,N,D,D,detected
+aderyn,B7_02,B.7,yes,N,N,N,N,missed
+aderyn,B7_03,B.7,yes,E,E,B,B,not discriminated
+aderyn,B7_04,B.7,yes,E,E,B,B,not discriminated
+aderyn,B11_39,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_40,B.1.1,yes,E,N,D,D,detected
+aderyn,B11_41,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_42,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_43,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_44,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_45,B.1.1,yes,P,P,N,B,no exact rule
+aderyn,B11_46,B.1.1,yes,P,P,N,B,no exact rule
+aderyn,B11_47,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B11_48,B.1.1,yes,N,N,N,N,no exact rule
+aderyn,B12_40,B.1.2,yes,E,E,B,B,not discriminated
+aderyn,B12_41,B.1.2,yes,E,E,B,B,not discriminated
+aderyn,B12_42,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_43,B.1.2,yes,N,N,N,N,no exact rule
+aderyn,B12_44,B.1.2,yes,N,N,N,N,missed
+aderyn,B32_06,B.3.2,yes,N,N,N,N,missed
+aderyn,B32_07,B.3.2,yes,N,N,N,N,no exact rule
+aderyn,B42_05,B.4.2,yes,N,N,N,N,no exact rule
+aderyn,B5_07,B.5,yes,E,N,D,D,detected
+aderyn,B7_05,B.7,yes,E,N,D,D,detected
+ccc,B11_38,B.1.1,yes,N,N,N,N,no exact rule
+ccc,B41_02,B.4.1,yes,E,E,B,B,not discriminated
+ccc,B42_02,B.4.2,yes,error,error,error,error,error
+ccc,B61_01,B.6.1,compositional,E,E,B,B,not discriminated
+ccc,B7_03,B.7,yes,E,E,B,B,not discriminated
+mando,B11_02,B.1.1,yes,error,error,error,error,error
+mando,B11_03,B.1.1,yes,error,error,error,error,error
+mando,B11_04,B.1.1,yes,error,error,error,error,error
+mando,B11_05,B.1.1,yes,error,error,error,error,error
+mando,B11_06,B.1.1,yes,error,error,error,error,error
+mando,B11_07,B.1.1,yes,error,error,error,error,error
+mando,B11_08,B.1.1,yes,error,error,error,error,error
+mando,B11_10,B.1.1,yes,error,error,error,error,error
+mando,B11_11,B.1.1,yes,error,error,error,error,error
+mando,B11_12,B.1.1,yes,error,error,error,error,error
+mando,B11_13,B.1.1,yes,error,error,error,error,error
+mando,B11_14,B.1.1,yes,error,error,error,error,error
+mando,B11_38,B.1.1,yes,error,error,error,error,error
+mando,B12_02,B.1.2,yes,error,error,error,error,error
+mando,B12_03,B.1.2,yes,error,error,error,error,error
+mando,B12_04,B.1.2,yes,error,error,error,error,error
+mando,B12_05,B.1.2,yes,error,error,error,error,error
+mando,B12_07,B.1.2,yes,error,error,error,error,error
+mando,B12_08,B.1.2,yes,error,error,error,error,error
+mando,B21_01,B.2.1,yes,error,error,error,error,error
+mando,B21_02,B.2.1,yes,error,error,error,error,error
+mando,B21_03,B.2.1,yes,error,error,error,error,error
+mando,B21_04,B.2.1,yes,error,error,error,error,error
+mando,B22_01,B.2.2,yes,error,error,error,error,error
+mando,B22_02,B.2.2,yes,error,error,error,error,error
+mando,B22_03,B.2.2,yes,error,error,error,error,error
+mando,B31_02,B.3.1,no,error,error,error,error,error
+mando,B32_02,B.3.2,yes,error,error,error,error,error
+mando,B32_03,B.3.2,yes,error,error,error,error,error
+mando,B32_04,B.3.2,yes,error,error,error,error,error
+mando,B41_01,B.4.1,yes,error,error,error,error,error
+mando,B41_02,B.4.1,yes,error,error,error,error,error
+mando,B41_03,B.4.1,yes,error,error,error,error,error
+mando,B42_01,B.4.2,yes,error,error,error,error,error
+mando,B42_02,B.4.2,yes,error,error,error,error,error
+mando,B42_03,B.4.2,yes,error,error,error,error,error
+mando,B42_04,B.4.2,yes,error,error,error,error,error
+mando,B43_01,B.4.3,yes,error,error,error,error,error
+mando,B43_02,B.4.3,yes,error,error,error,error,error
+mando,B44_01,B.4.4,yes,error,error,error,error,error
+mando,B44_02,B.4.4,yes,error,error,error,error,error
+mando,B44_03,B.4.4,yes,error,N,error,error,error
+mando,B5_01,B.5,yes,error,error,error,error,error
+mando,B5_02,B.5,yes,error,error,error,error,error
+mando,B5_03,B.5,yes,error,error,error,error,error
+mando,B5_04,B.5,yes,error,error,error,error,error
+mando,B5_05,B.5,yes,error,error,error,error,error
+mando,B61_01,B.6.1,compositional,error,error,error,error,error
+mando,B61_02,B.6.1,yes,error,error,error,error,error
+mando,B62_01,B.6.2,yes,error,error,error,error,error
+mando,B62_02,B.6.2,yes,error,error,error,error,error
+mando,B63_01,B.6.3,yes,error,error,error,error,error
+mando,B63_02,B.6.3,yes,error,error,error,error,error
+mando,B7_01,B.7,yes,error,error,error,error,error
+mando,B7_02,B.7,yes,error,error,error,error,error
+mando,B7_03,B.7,yes,error,error,error,error,error
+mythril,B11_02,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_03,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_04,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_05,B.1.1,yes,E,E,B,B,not discriminated
+mythril,B11_06,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_07,B.1.1,yes,E,E,B,B,not discriminated
+mythril,B11_08,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_10,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_11,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_12,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_13,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_14,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_16,B.1.1,yes,E,N,D,D,detected
+mythril,B11_17,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_18,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_19,B.1.1,yes,P,P,N,B,no exact rule
+mythril,B11_20,B.1.1,yes,E,N,D,D,detected
+mythril,B11_21,B.1.1,yes,E,N,D,D,detected
+mythril,B11_22,B.1.1,yes,P,P,N,B,no exact rule
+mythril,B11_23,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_24,B.1.1,yes,E,N,D,D,detected
+mythril,B11_25,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_26,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_27,B.1.1,yes,E,N,D,D,detected
+mythril,B11_28,B.1.1,yes,E,N,D,D,detected
+mythril,B11_29,B.1.1,yes,E,N,D,D,detected
+mythril,B11_30,B.1.1,yes,E,E,B,B,not discriminated
+mythril,B11_31,B.1.1,yes,E,E,B,B,not discriminated
+mythril,B11_32,B.1.1,yes,E,N,D,D,detected
+mythril,B11_33,B.1.1,yes,E,N,D,D,detected
+mythril,B11_34,B.1.1,yes,E,N,D,D,detected
+mythril,B11_35,B.1.1,yes,E,E,B,B,not discriminated
+mythril,B11_36,B.1.1,yes,E,E,B,B,not discriminated
+mythril,B11_37,B.1.1,yes,N,N,N,N,missed
+mythril,B11_38,B.1.1,yes,E,N,D,D,detected
+mythril,B12_02,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_03,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_04,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_05,B.1.2,yes,E,N,D,D,detected
+mythril,B12_07,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_08,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_09,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_10,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_11,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_12,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_13,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_14,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_15,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_16,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_17,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_18,B.1.2,yes,P,P,N,B,no exact rule
+mythril,B12_19,B.1.2,yes,E,N,D,D,detected
+mythril,B12_20,B.1.2,yes,E,N,D,D,detected
+mythril,B12_21,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_22,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_23,B.1.2,yes,E,N,D,D,detected
+mythril,B12_24,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_25,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_26,B.1.2,yes,E,N,D,D,detected
+mythril,B12_27,B.1.2,yes,E,N,D,D,detected
+mythril,B12_28,B.1.2,yes,E,N,D,D,detected
+mythril,B12_29,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_30,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_31,B.1.2,yes,E,N,D,D,detected
+mythril,B12_32,B.1.2,yes,E,N,D,D,detected
+mythril,B12_33,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_34,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_35,B.1.2,yes,N,N,N,N,missed
+mythril,B12_36,B.1.2,yes,E,N,D,D,detected
+mythril,B12_37,B.1.2,yes,E,N,D,D,detected
+mythril,B12_38,B.1.2,yes,E,N,D,D,detected
+mythril,B12_39,B.1.2,yes,E,N,D,D,detected
+mythril,B21_01,B.2.1,yes,E,N,D,D,detected
+mythril,B21_02,B.2.1,yes,E,N,D,D,detected
+mythril,B21_03,B.2.1,yes,N,N,N,N,missed
+mythril,B21_04,B.2.1,yes,E,N,D,D,detected
+mythril,B21_05,B.2.1,yes,N,N,N,N,missed
+mythril,B22_01,B.2.2,yes,N,N,N,N,no exact rule
+mythril,B22_02,B.2.2,yes,N,N,N,N,no exact rule
+mythril,B22_03,B.2.2,yes,N,N,N,N,no exact rule
+mythril,B31_01,B.3.1,no,N,N,N,N,no exact rule
+mythril,B31_02,B.3.1,no,N,N,N,N,no exact rule
+mythril,B31_03,B.3.1,yes,N,N,N,N,no exact rule
+mythril,B31_04,B.3.1,yes,N,N,N,N,no exact rule
+mythril,B32_01,B.3.2,yes,N,N,N,N,no exact rule
+mythril,B32_02,B.3.2,yes,N,N,N,N,no exact rule
+mythril,B32_03,B.3.2,yes,E,E,B,B,not discriminated
+mythril,B32_04,B.3.2,yes,N,N,N,N,no exact rule
+mythril,B32_05,B.3.2,yes,N,N,N,N,no exact rule
+mythril,B41_01,B.4.1,yes,N,N,N,N,no exact rule
+mythril,B41_02,B.4.1,yes,N,N,N,N,no exact rule
+mythril,B41_03,B.4.1,yes,N,N,N,N,no exact rule
+mythril,B42_01,B.4.2,yes,N,N,N,N,no exact rule
+mythril,B42_02,B.4.2,yes,N,N,N,N,no exact rule
+mythril,B42_03,B.4.2,yes,N,N,N,N,no exact rule
+mythril,B42_04,B.4.2,yes,N,N,N,N,no exact rule
+mythril,B43_01,B.4.3,yes,N,N,N,N,no exact rule
+mythril,B43_02,B.4.3,yes,N,N,N,N,no exact rule
+mythril,B43_03,B.4.3,yes,N,N,N,N,no exact rule
+mythril,B44_01,B.4.4,yes,N,N,N,N,no exact rule
+mythril,B44_02,B.4.4,yes,N,N,N,N,no exact rule
+mythril,B44_03,B.4.4,yes,N,N,N,N,no exact rule
+mythril,B5_01,B.5,yes,N,N,N,N,no exact rule
+mythril,B5_02,B.5,yes,N,N,N,N,no exact rule
+mythril,B5_03,B.5,yes,N,N,N,N,no exact rule
+mythril,B5_04,B.5,yes,N,N,N,N,no exact rule
+mythril,B5_05,B.5,yes,N,N,N,N,no exact rule
+mythril,B5_06,B.5,yes,N,N,N,N,no exact rule
+mythril,B61_01,B.6.1,compositional,N,N,N,N,no exact rule
+mythril,B61_02,B.6.1,yes,N,N,N,N,no exact rule
+mythril,B62_01,B.6.2,yes,E,N,D,D,detected
+mythril,B62_02,B.6.2,yes,E,N,D,D,detected
+mythril,B62_03,B.6.2,yes,E,N,D,D,detected
+mythril,B63_01,B.6.3,yes,N,N,N,N,no exact rule
+mythril,B63_02,B.6.3,yes,N,N,N,N,no exact rule
+mythril,B63_03,B.6.3,yes,N,N,N,N,no exact rule
+mythril,B7_01,B.7,yes,N,N,N,N,no exact rule
+mythril,B7_02,B.7,yes,N,N,N,N,no exact rule
+mythril,B7_03,B.7,yes,N,N,N,N,no exact rule
+mythril,B7_04,B.7,yes,N,N,N,N,no exact rule
+mythril,B11_39,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_40,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_41,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_42,B.1.1,yes,E,N,D,D,detected
+mythril,B11_43,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_44,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_45,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_46,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_47,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B11_48,B.1.1,yes,N,N,N,N,no exact rule
+mythril,B12_40,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_41,B.1.2,yes,E,E,B,B,not discriminated
+mythril,B12_42,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_43,B.1.2,yes,N,N,N,N,no exact rule
+mythril,B12_44,B.1.2,yes,N,N,N,N,missed
+mythril,B32_06,B.3.2,yes,N,N,N,N,no exact rule
+mythril,B32_07,B.3.2,yes,N,N,N,N,no exact rule
+mythril,B42_05,B.4.2,yes,N,N,N,N,no exact rule
+mythril,B5_07,B.5,yes,N,N,N,N,no exact rule
+mythril,B7_05,B.7,yes,N,N,N,N,no exact rule
+semgrep,B11_02,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_03,B.1.1,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B11_04,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_05,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_06,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_07,B.1.1,yes,N,N,N,N,missed
+semgrep,B11_08,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_10,B.1.1,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B11_11,B.1.1,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B11_12,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_13,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_14,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_16,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_17,B.1.1,yes,E,N,D,D,detected
+semgrep,B11_18,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_19,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_20,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_21,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_22,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_23,B.1.1,yes,E,N,D,D,detected
+semgrep,B11_24,B.1.1,yes,N,N,N,N,missed
+semgrep,B11_25,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_26,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_27,B.1.1,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B11_28,B.1.1,yes,N,N,N,N,missed
+semgrep,B11_29,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_30,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_31,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_32,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_33,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_34,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_35,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_36,B.1.1,yes,N,N,N,N,no exact rule
+semgrep,B11_37,B.1.1,yes,N,N,N,N,missed
+semgrep,B11_38,B.1.1,yes,N,N,N,N,missed
+semgrep,B12_02,B.1.2,yes,N,N,N,N,missed
+semgrep,B12_03,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_04,B.1.2,yes,E,N,D,D,detected
+semgrep,B12_05,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_07,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_08,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_09,B.1.2,yes,N,N,N,N,missed
+semgrep,B12_10,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_11,B.1.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B12_12,B.1.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B12_13,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_14,B.1.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B12_15,B.1.2,yes,E,E,B,B,not discriminated
+semgrep,B12_16,B.1.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B12_17,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_18,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_19,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_20,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_21,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_22,B.1.2,yes,N,N,N,N,missed
+semgrep,B12_23,B.1.2,yes,N,N,N,N,missed
+semgrep,B12_24,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_25,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_26,B.1.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B12_27,B.1.2,yes,N,N,N,N,missed
+semgrep,B12_28,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_29,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_30,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_31,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_32,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_33,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_34,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_35,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_36,B.1.2,yes,E,N,D,D,detected
+semgrep,B12_37,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_38,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_39,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B21_01,B.2.1,yes,N,N,N,N,no exact rule
+semgrep,B21_02,B.2.1,yes,N,N,N,N,missed
+semgrep,B21_03,B.2.1,yes,N,N,N,N,no exact rule
+semgrep,B21_04,B.2.1,yes,N,N,N,N,no exact rule
+semgrep,B21_05,B.2.1,yes,N,N,N,N,no exact rule
+semgrep,B22_01,B.2.2,yes,N,N,N,N,no exact rule
+semgrep,B22_02,B.2.2,yes,N,N,N,N,no exact rule
+semgrep,B22_03,B.2.2,yes,N,N,N,N,no exact rule
+semgrep,B31_01,B.3.1,no,N,N,N,N,no exact rule
+semgrep,B31_02,B.3.1,no,N,N,N,N,no exact rule
+semgrep,B31_03,B.3.1,yes,N,N,N,N,no exact rule
+semgrep,B31_04,B.3.1,yes,N,N,N,N,no exact rule
+semgrep,B32_01,B.3.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B32_02,B.3.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B32_03,B.3.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B32_04,B.3.2,yes,N,N,N,N,missed
+semgrep,B32_05,B.3.2,yes,N,N,N,N,exact rule not applicable to the form
+semgrep,B41_01,B.4.1,yes,N,N,N,N,no exact rule
+semgrep,B41_02,B.4.1,yes,N,N,N,N,no exact rule
+semgrep,B41_03,B.4.1,yes,N,N,N,N,no exact rule
+semgrep,B42_01,B.4.2,yes,N,N,N,N,missed
+semgrep,B42_02,B.4.2,yes,N,N,N,N,missed
+semgrep,B42_03,B.4.2,yes,N,N,N,N,missed
+semgrep,B42_04,B.4.2,yes,N,N,N,N,missed
+semgrep,B43_01,B.4.3,yes,N,N,N,N,missed
+semgrep,B43_02,B.4.3,yes,N,N,N,N,missed
+semgrep,B43_03,B.4.3,yes,N,N,N,N,no exact rule
+semgrep,B44_01,B.4.4,yes,N,N,N,N,no exact rule
+semgrep,B44_02,B.4.4,yes,N,N,N,N,no exact rule
+semgrep,B44_03,B.4.4,yes,N,N,N,N,no exact rule
+semgrep,B5_01,B.5,yes,N,N,N,N,no exact rule
+semgrep,B5_02,B.5,yes,N,N,N,N,no exact rule
+semgrep,B5_03,B.5,yes,N,N,N,N,no exact rule
+semgrep,B5_04,B.5,yes,N,N,N,N,no exact rule
+semgrep,B5_05,B.5,yes,N,N,N,N,no exact rule
+semgrep,B5_06,B.5,yes,N,N,N,N,no exact rule
+semgrep,B61_01,B.6.1,compositional,N,N,N,N,no exact rule
+semgrep,B61_02,B.6.1,yes,N,N,N,N,no exact rule
+semgrep,B62_01,B.6.2,yes,E,E,B,B,not discriminated
+semgrep,B62_02,B.6.2,yes,E,E,B,B,not discriminated
+semgrep,B62_03,B.6.2,yes,E,E,B,B,not discriminated
+semgrep,B63_01,B.6.3,yes,E,E,B,B,not discriminated
+semgrep,B63_02,B.6.3,yes,E,E,B,B,not discriminated
+semgrep,B63_03,B.6.3,yes,E,E,B,B,not discriminated
+semgrep,B7_01,B.7,yes,N,N,N,N,no exact rule
+semgrep,B7_02,B.7,yes,N,N,N,N,no exact rule
+semgrep,B7_03,B.7,yes,N,N,N,N,no exact rule
+semgrep,B7_04,B.7,yes,N,N,N,N,no exact rule
+semgrep,B11_39,B.1.1,yes,N,N,N,N,missed
+semgrep,B11_40,B.1.1,yes,E,E,B,B,not discriminated
+semgrep,B11_41,B.1.1,yes,E,E,B,B,not discriminated
+semgrep,B11_42,B.1.1,yes,E,N,D,D,detected
+semgrep,B11_43,B.1.1,yes,E,N,D,D,detected
+semgrep,B11_44,B.1.1,yes,E,N,D,D,detected
+semgrep,B11_45,B.1.1,yes,E,N,D,D,detected
+semgrep,B11_46,B.1.1,yes,E,N,D,D,detected
+semgrep,B11_47,B.1.1,yes,E,N,D,D,detected
+semgrep,B11_48,B.1.1,yes,E,N,D,D,detected
+semgrep,B12_40,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_41,B.1.2,yes,N,N,N,N,no exact rule
+semgrep,B12_42,B.1.2,yes,E,N,D,D,detected
+semgrep,B12_43,B.1.2,yes,E,N,D,D,detected
+semgrep,B12_44,B.1.2,yes,E,N,D,D,detected
+semgrep,B32_06,B.3.2,yes,E,N,D,D,detected
+semgrep,B32_07,B.3.2,yes,E,N,D,D,detected
+semgrep,B42_05,B.4.2,yes,E,N,D,D,detected
+semgrep,B5_07,B.5,yes,E,N,D,D,detected
+semgrep,B7_05,B.7,yes,N,N,N,N,no exact rule
+slither,B11_02,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_03,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_04,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_05,B.1.1,yes,E,N,D,D,detected
+slither,B11_06,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_07,B.1.1,yes,N,N,N,N,missed
+slither,B11_08,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_10,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_11,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_12,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_13,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_14,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_16,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_17,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_18,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_19,B.1.1,yes,P,P,N,B,no exact rule
+slither,B11_20,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_21,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_22,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_23,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_24,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_25,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_26,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_27,B.1.1,yes,E,N,D,D,detected
+slither,B11_28,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_29,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_30,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_31,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_32,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_33,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_34,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_35,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_36,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_37,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_38,B.1.1,yes,E,N,D,D,detected
+slither,B12_02,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_03,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_04,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_05,B.1.2,yes,N,N,N,N,exact rule not applicable to the form
+slither,B12_07,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_08,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_09,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_10,B.1.2,yes,P,P,N,B,no exact rule
+slither,B12_11,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_12,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_13,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_14,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_15,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_16,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_17,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_18,B.1.2,yes,P,P,N,B,no exact rule
+slither,B12_19,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_20,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_21,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_22,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_23,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_24,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_25,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_26,B.1.2,yes,N,N,N,N,missed
+slither,B12_27,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_28,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_29,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_30,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_31,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_32,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_33,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_34,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_35,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_36,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_37,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_38,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_39,B.1.2,yes,E,E,B,B,not discriminated
+slither,B21_01,B.2.1,yes,E,N,D,D,detected
+slither,B21_02,B.2.1,yes,N,N,N,N,exact rule not applicable to the form
+slither,B21_03,B.2.1,yes,E,N,D,D,detected
+slither,B21_04,B.2.1,yes,N,N,N,N,exact rule not applicable to the form
+slither,B21_05,B.2.1,yes,E,N,D,D,detected
+slither,B22_01,B.2.2,yes,P,N,N,D,no exact rule
+slither,B22_02,B.2.2,yes,N,N,N,N,no exact rule
+slither,B22_03,B.2.2,yes,N,N,N,N,no exact rule
+slither,B31_01,B.3.1,no,N,N,N,N,no exact rule
+slither,B31_02,B.3.1,no,N,N,N,N,no exact rule
+slither,B31_03,B.3.1,yes,N,N,N,N,no exact rule
+slither,B31_04,B.3.1,yes,N,N,N,N,no exact rule
+slither,B32_01,B.3.2,yes,N,N,N,N,no exact rule
+slither,B32_02,B.3.2,yes,N,N,N,N,no exact rule
+slither,B32_03,B.3.2,yes,E,E,B,B,not discriminated
+slither,B32_04,B.3.2,yes,N,N,N,N,no exact rule
+slither,B32_05,B.3.2,yes,N,N,N,N,no exact rule
+slither,B41_01,B.4.1,yes,N,N,N,N,no exact rule
+slither,B41_02,B.4.1,yes,N,N,N,N,no exact rule
+slither,B41_03,B.4.1,yes,N,N,N,N,no exact rule
+slither,B42_01,B.4.2,yes,N,N,N,N,no exact rule
+slither,B42_02,B.4.2,yes,E,N,D,D,detected
+slither,B42_03,B.4.2,yes,N,N,N,N,no exact rule
+slither,B42_04,B.4.2,yes,N,N,N,N,no exact rule
+slither,B43_01,B.4.3,yes,N,N,N,N,no exact rule
+slither,B43_02,B.4.3,yes,N,N,N,N,no exact rule
+slither,B43_03,B.4.3,yes,N,N,N,N,no exact rule
+slither,B44_01,B.4.4,yes,N,N,N,N,no exact rule
+slither,B44_02,B.4.4,yes,N,N,N,N,no exact rule
+slither,B44_03,B.4.4,yes,N,N,N,N,no exact rule
+slither,B5_01,B.5,yes,N,N,N,N,no exact rule
+slither,B5_02,B.5,yes,N,N,N,N,no exact rule
+slither,B5_03,B.5,yes,N,N,N,N,no exact rule
+slither,B5_04,B.5,yes,N,N,N,N,no exact rule
+slither,B5_05,B.5,yes,N,N,N,N,no exact rule
+slither,B5_06,B.5,yes,N,N,N,N,no exact rule
+slither,B61_01,B.6.1,compositional,N,N,N,N,no exact rule
+slither,B61_02,B.6.1,yes,N,N,N,N,no exact rule
+slither,B62_01,B.6.2,yes,E,E,B,B,not discriminated
+slither,B62_02,B.6.2,yes,E,E,B,B,not discriminated
+slither,B62_03,B.6.2,yes,E,E,B,B,not discriminated
+slither,B63_01,B.6.3,yes,N,N,N,N,no exact rule
+slither,B63_02,B.6.3,yes,N,N,N,N,no exact rule
+slither,B63_03,B.6.3,yes,N,N,N,N,no exact rule
+slither,B7_01,B.7,yes,N,N,N,N,missed
+slither,B7_02,B.7,yes,N,N,N,N,missed
+slither,B7_03,B.7,yes,N,N,N,N,missed
+slither,B7_04,B.7,yes,N,N,N,N,missed
+slither,B11_39,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_40,B.1.1,yes,E,E,B,B,not discriminated
+slither,B11_41,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_42,B.1.1,yes,E,N,D,D,detected
+slither,B11_43,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_44,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_45,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_46,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_47,B.1.1,yes,N,N,N,N,no exact rule
+slither,B11_48,B.1.1,yes,N,N,N,N,no exact rule
+slither,B12_40,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_41,B.1.2,yes,E,E,B,B,not discriminated
+slither,B12_42,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_43,B.1.2,yes,N,N,N,N,no exact rule
+slither,B12_44,B.1.2,yes,N,N,N,N,missed
+slither,B32_06,B.3.2,yes,N,N,N,N,missed
+slither,B32_07,B.3.2,yes,N,N,N,N,no exact rule
+slither,B42_05,B.4.2,yes,N,N,N,N,no exact rule
+slither,B5_07,B.5,yes,N,N,N,N,no exact rule
+slither,B7_05,B.7,yes,E,N,D,D,detected
+smartcheck,B11_02,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_03,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_04,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_05,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_06,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_07,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_08,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_10,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_11,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_12,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_13,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_14,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_16,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_17,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_18,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_19,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_20,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_21,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_22,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_23,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_24,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_25,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_26,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_27,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_28,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_29,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_30,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_31,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_32,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_33,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_34,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_35,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_36,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_37,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_38,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_02,B.1.2,yes,N,N,N,N,no exact rule
+smartcheck,B12_03,B.1.2,yes,N,N,N,N,no exact rule
+smartcheck,B12_04,B.1.2,yes,N,N,N,N,no exact rule
+smartcheck,B12_05,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_07,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_08,B.1.2,yes,N,N,N,N,no exact rule
+smartcheck,B12_09,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_10,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_11,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_12,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_13,B.1.2,yes,N,N,N,N,no exact rule
+smartcheck,B12_14,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_15,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_16,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_17,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_18,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_19,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_20,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_21,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_22,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_23,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_24,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_25,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_26,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_27,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_28,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_29,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_30,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_31,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_32,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_33,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_34,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_35,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_36,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_37,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_38,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_39,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B21_01,B.2.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B21_02,B.2.1,yes,E,N,D,D,detected
+smartcheck,B21_03,B.2.1,yes,E,N,D,D,detected
+smartcheck,B21_04,B.2.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B21_05,B.2.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B22_01,B.2.2,yes,E,N,D,D,detected
+smartcheck,B22_02,B.2.2,yes,E,N,D,D,detected
+smartcheck,B22_03,B.2.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B31_01,B.3.1,no,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B31_02,B.3.1,no,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B31_03,B.3.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B31_04,B.3.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B32_01,B.3.2,yes,N,N,N,N,no exact rule
+smartcheck,B32_02,B.3.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B32_03,B.3.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B32_04,B.3.2,yes,E,N,D,D,detected
+smartcheck,B32_05,B.3.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B41_01,B.4.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B41_02,B.4.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B41_03,B.4.1,yes,N,N,N,N,no exact rule
+smartcheck,B42_01,B.4.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B42_02,B.4.2,yes,N,N,N,N,no exact rule
+smartcheck,B42_03,B.4.2,yes,N,N,N,N,no exact rule
+smartcheck,B42_04,B.4.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B43_01,B.4.3,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B43_02,B.4.3,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B43_03,B.4.3,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B44_01,B.4.4,yes,N,N,N,N,no exact rule
+smartcheck,B44_02,B.4.4,yes,N,N,N,N,no exact rule
+smartcheck,B44_03,B.4.4,yes,N,N,N,N,no exact rule
+smartcheck,B5_01,B.5,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B5_02,B.5,yes,N,N,N,N,no exact rule
+smartcheck,B5_03,B.5,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B5_04,B.5,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B5_05,B.5,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B5_06,B.5,yes,N,N,N,N,no exact rule
+smartcheck,B61_01,B.6.1,compositional,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B61_02,B.6.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B62_01,B.6.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B62_02,B.6.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B62_03,B.6.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B63_01,B.6.3,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B63_02,B.6.3,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B63_03,B.6.3,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B7_01,B.7,yes,E,N,D,D,detected
+smartcheck,B7_02,B.7,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B7_03,B.7,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B7_04,B.7,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_39,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_40,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_41,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_42,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_43,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_44,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_45,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_46,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_47,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B11_48,B.1.1,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_40,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_41,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B12_42,B.1.2,yes,N,N,N,N,no exact rule
+smartcheck,B12_43,B.1.2,yes,N,N,N,N,no exact rule
+smartcheck,B12_44,B.1.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B32_06,B.3.2,yes,N,N,N,N,no exact rule
+smartcheck,B32_07,B.3.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B42_05,B.4.2,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B5_07,B.5,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+smartcheck,B7_05,B.7,yes,incomplete,incomplete,incomplete,incomplete,incomplete
+solhint,B11_02,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_03,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_04,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_05,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_06,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_07,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_08,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_10,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_11,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_12,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_13,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_14,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_16,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_17,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_18,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_19,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_20,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_21,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_22,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_23,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_24,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_25,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_26,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_27,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_28,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_29,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_30,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_31,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_32,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_33,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_34,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_35,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_36,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_37,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_38,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B12_02,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_03,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_04,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_05,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_07,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_08,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_09,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_10,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_11,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_12,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_13,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_14,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_15,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_16,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_17,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_18,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_19,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_20,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_21,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_22,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_23,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_24,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_25,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_26,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_27,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_28,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_29,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_30,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_31,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_32,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_33,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_34,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_35,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_36,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_37,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_38,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_39,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B21_01,B.2.1,yes,E,N,D,D,detected
+solhint,B21_02,B.2.1,yes,E,N,D,D,detected
+solhint,B21_03,B.2.1,yes,E,N,D,D,detected
+solhint,B21_04,B.2.1,yes,E,N,D,D,detected
+solhint,B21_05,B.2.1,yes,E,N,D,D,detected
+solhint,B22_01,B.2.2,yes,E,N,D,D,detected
+solhint,B22_02,B.2.2,yes,E,N,D,D,detected
+solhint,B22_03,B.2.2,yes,E,N,D,D,detected
+solhint,B31_01,B.3.1,no,N,N,N,N,no exact rule
+solhint,B31_02,B.3.1,no,N,N,N,N,no exact rule
+solhint,B31_03,B.3.1,yes,N,N,N,N,no exact rule
+solhint,B31_04,B.3.1,yes,N,N,N,N,no exact rule
+solhint,B32_01,B.3.2,yes,N,N,N,N,no exact rule
+solhint,B32_02,B.3.2,yes,N,N,N,N,no exact rule
+solhint,B32_03,B.3.2,yes,N,N,N,N,no exact rule
+solhint,B32_04,B.3.2,yes,E,N,D,D,detected
+solhint,B32_05,B.3.2,yes,N,N,N,N,no exact rule
+solhint,B41_01,B.4.1,yes,N,N,N,N,no exact rule
+solhint,B41_02,B.4.1,yes,N,N,N,N,no exact rule
+solhint,B41_03,B.4.1,yes,N,N,N,N,no exact rule
+solhint,B42_01,B.4.2,yes,N,N,N,N,no exact rule
+solhint,B42_02,B.4.2,yes,N,N,N,N,no exact rule
+solhint,B42_03,B.4.2,yes,N,N,N,N,no exact rule
+solhint,B42_04,B.4.2,yes,N,N,N,N,no exact rule
+solhint,B43_01,B.4.3,yes,N,N,N,N,no exact rule
+solhint,B43_02,B.4.3,yes,N,N,N,N,no exact rule
+solhint,B43_03,B.4.3,yes,N,N,N,N,no exact rule
+solhint,B44_01,B.4.4,yes,N,N,N,N,no exact rule
+solhint,B44_02,B.4.4,yes,N,N,N,N,no exact rule
+solhint,B44_03,B.4.4,yes,N,N,N,N,no exact rule
+solhint,B5_01,B.5,yes,N,N,N,N,no exact rule
+solhint,B5_02,B.5,yes,N,N,N,N,no exact rule
+solhint,B5_03,B.5,yes,N,N,N,N,no exact rule
+solhint,B5_04,B.5,yes,N,N,N,N,no exact rule
+solhint,B5_05,B.5,yes,N,N,N,N,no exact rule
+solhint,B5_06,B.5,yes,N,N,N,N,no exact rule
+solhint,B61_01,B.6.1,compositional,N,N,N,N,no exact rule
+solhint,B61_02,B.6.1,yes,N,N,N,N,no exact rule
+solhint,B62_01,B.6.2,yes,N,N,N,N,no exact rule
+solhint,B62_02,B.6.2,yes,N,N,N,N,no exact rule
+solhint,B62_03,B.6.2,yes,N,N,N,N,no exact rule
+solhint,B63_01,B.6.3,yes,N,N,N,N,no exact rule
+solhint,B63_02,B.6.3,yes,N,N,N,N,no exact rule
+solhint,B63_03,B.6.3,yes,N,N,N,N,no exact rule
+solhint,B7_01,B.7,yes,N,N,N,N,no exact rule
+solhint,B7_02,B.7,yes,N,N,N,N,no exact rule
+solhint,B7_03,B.7,yes,N,N,N,N,no exact rule
+solhint,B7_04,B.7,yes,N,N,N,N,no exact rule
+solhint,B11_39,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_40,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_41,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_42,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_43,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_44,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_45,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_46,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_47,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B11_48,B.1.1,yes,N,N,N,N,no exact rule
+solhint,B12_40,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_41,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_42,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_43,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B12_44,B.1.2,yes,N,N,N,N,no exact rule
+solhint,B32_06,B.3.2,yes,N,N,N,N,no exact rule
+solhint,B32_07,B.3.2,yes,N,N,N,N,no exact rule
+solhint,B42_05,B.4.2,yes,N,N,N,N,no exact rule
+solhint,B5_07,B.5,yes,N,N,N,N,no exact rule
+solhint,B7_05,B.7,yes,N,N,N,N,no exact rule
+somo,B11_02,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_03,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_04,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_05,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_06,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_07,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_08,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_10,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_11,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_12,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_13,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_14,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_16,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_17,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_18,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_19,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_20,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_21,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_22,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_23,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_24,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_25,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_26,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_27,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_28,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_29,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_30,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_31,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_32,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_33,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_34,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_35,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_36,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_37,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_38,B.1.1,yes,N,N,N,N,no exact rule
+somo,B12_02,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_03,B.1.2,yes,N,N,N,N,missed
+somo,B12_04,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_05,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_07,B.1.2,yes,N,N,N,N,missed
+somo,B12_08,B.1.2,yes,N,N,N,N,missed
+somo,B12_09,B.1.2,yes,N,N,N,N,missed
+somo,B12_10,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_11,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_12,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_13,B.1.2,yes,N,N,N,N,missed
+somo,B12_14,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_15,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_16,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_17,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_18,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_19,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_20,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_21,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_22,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_23,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_24,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_25,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_26,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_27,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_28,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_29,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_30,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_31,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_32,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_33,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_34,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_35,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_36,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_37,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_38,B.1.2,yes,N,N,N,N,missed
+somo,B12_39,B.1.2,yes,N,N,N,N,missed
+somo,B21_01,B.2.1,yes,N,N,N,N,no exact rule
+somo,B21_02,B.2.1,yes,N,N,N,N,no exact rule
+somo,B21_03,B.2.1,yes,N,N,N,N,no exact rule
+somo,B21_04,B.2.1,yes,N,N,N,N,no exact rule
+somo,B21_05,B.2.1,yes,N,N,N,N,no exact rule
+somo,B22_01,B.2.2,yes,N,N,N,N,no exact rule
+somo,B22_02,B.2.2,yes,N,N,N,N,no exact rule
+somo,B22_03,B.2.2,yes,N,N,N,N,no exact rule
+somo,B31_01,B.3.1,no,N,N,N,N,no exact rule
+somo,B31_02,B.3.1,no,N,N,N,N,no exact rule
+somo,B31_03,B.3.1,yes,N,N,N,N,no exact rule
+somo,B31_04,B.3.1,yes,N,N,N,N,no exact rule
+somo,B32_01,B.3.2,yes,N,N,N,N,no exact rule
+somo,B32_02,B.3.2,yes,N,N,N,N,no exact rule
+somo,B32_03,B.3.2,yes,N,N,N,N,no exact rule
+somo,B32_04,B.3.2,yes,N,N,N,N,no exact rule
+somo,B32_05,B.3.2,yes,N,N,N,N,no exact rule
+somo,B41_01,B.4.1,yes,N,N,N,N,no exact rule
+somo,B41_02,B.4.1,yes,N,N,N,N,no exact rule
+somo,B41_03,B.4.1,yes,N,N,N,N,no exact rule
+somo,B42_01,B.4.2,yes,N,N,N,N,no exact rule
+somo,B42_02,B.4.2,yes,N,N,N,N,no exact rule
+somo,B42_03,B.4.2,yes,N,N,N,N,no exact rule
+somo,B42_04,B.4.2,yes,N,N,N,N,no exact rule
+somo,B43_01,B.4.3,yes,E,N,D,D,detected
+somo,B43_02,B.4.3,yes,N,N,N,N,no exact rule
+somo,B43_03,B.4.3,yes,N,N,N,N,no exact rule
+somo,B44_01,B.4.4,yes,N,N,N,N,no exact rule
+somo,B44_02,B.4.4,yes,N,N,N,N,no exact rule
+somo,B44_03,B.4.4,yes,N,N,N,N,no exact rule
+somo,B5_01,B.5,yes,N,N,N,N,no exact rule
+somo,B5_02,B.5,yes,N,N,N,N,no exact rule
+somo,B5_03,B.5,yes,N,N,N,N,no exact rule
+somo,B5_04,B.5,yes,N,N,N,N,no exact rule
+somo,B5_05,B.5,yes,N,N,N,N,no exact rule
+somo,B5_06,B.5,yes,N,N,N,N,no exact rule
+somo,B61_01,B.6.1,compositional,N,N,N,N,no exact rule
+somo,B61_02,B.6.1,yes,N,N,N,N,no exact rule
+somo,B62_01,B.6.2,yes,N,N,N,N,no exact rule
+somo,B62_02,B.6.2,yes,N,N,N,N,no exact rule
+somo,B62_03,B.6.2,yes,N,N,N,N,missed
+somo,B63_01,B.6.3,yes,N,N,N,N,no exact rule
+somo,B63_02,B.6.3,yes,N,N,N,N,no exact rule
+somo,B63_03,B.6.3,yes,N,N,N,N,no exact rule
+somo,B7_01,B.7,yes,N,N,N,N,no exact rule
+somo,B7_02,B.7,yes,N,N,N,N,no exact rule
+somo,B7_03,B.7,yes,N,N,N,N,no exact rule
+somo,B7_04,B.7,yes,N,N,N,N,no exact rule
+somo,B11_39,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_40,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_41,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_42,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_43,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_44,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_45,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_46,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_47,B.1.1,yes,N,N,N,N,no exact rule
+somo,B11_48,B.1.1,yes,N,N,N,N,no exact rule
+somo,B12_40,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_41,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_42,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_43,B.1.2,yes,N,N,N,N,no exact rule
+somo,B12_44,B.1.2,yes,N,N,N,N,no exact rule
+somo,B32_06,B.3.2,yes,N,N,N,N,no exact rule
+somo,B32_07,B.3.2,yes,N,N,N,N,no exact rule
+somo,B42_05,B.4.2,yes,N,N,N,N,no exact rule
+somo,B5_07,B.5,yes,N,N,N,N,no exact rule
+somo,B7_05,B.7,yes,N,N,N,N,no exact rule
+wake,B11_02,B.1.1,yes,N,N,N,N,missed
+wake,B11_03,B.1.1,yes,N,N,N,N,missed
+wake,B11_04,B.1.1,yes,N,N,N,N,exact rule not applicable to the form
+wake,B11_05,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_06,B.1.1,yes,N,N,N,N,missed
+wake,B11_07,B.1.1,yes,N,N,N,N,missed
+wake,B11_08,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_10,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_11,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_12,B.1.1,yes,N,N,N,N,missed
+wake,B11_13,B.1.1,yes,N,N,N,N,missed
+wake,B11_14,B.1.1,yes,N,N,N,N,missed
+wake,B11_16,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_17,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_18,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_19,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_20,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_21,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_22,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_23,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_24,B.1.1,yes,E,N,D,D,detected
+wake,B11_25,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_26,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_27,B.1.1,yes,E,N,D,D,detected
+wake,B11_28,B.1.1,yes,E,N,D,D,detected
+wake,B11_29,B.1.1,yes,E,N,D,D,detected
+wake,B11_30,B.1.1,yes,N,N,N,N,missed
+wake,B11_31,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_32,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_33,B.1.1,yes,N,N,N,N,missed
+wake,B11_34,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_35,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_36,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_37,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_38,B.1.1,yes,N,N,N,N,no exact rule
+wake,B12_02,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_03,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_04,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_05,B.1.2,yes,E,N,D,D,detected
+wake,B12_07,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_08,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_09,B.1.2,yes,E,N,D,D,detected
+wake,B12_10,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_11,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_12,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_13,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_14,B.1.2,yes,E,E,B,B,not discriminated
+wake,B12_15,B.1.2,yes,E,E,B,B,not discriminated
+wake,B12_16,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_17,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_18,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_19,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_20,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_21,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_22,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_23,B.1.2,yes,E,N,D,D,detected
+wake,B12_24,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_25,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_26,B.1.2,yes,E,N,D,D,detected
+wake,B12_27,B.1.2,yes,E,N,D,D,detected
+wake,B12_28,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_29,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_30,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_31,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_32,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_33,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_34,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_35,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_36,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_37,B.1.2,yes,N,N,N,N,missed
+wake,B12_38,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_39,B.1.2,yes,N,N,N,N,no exact rule
+wake,B21_01,B.2.1,yes,E,N,D,D,detected
+wake,B21_02,B.2.1,yes,E,N,D,D,detected
+wake,B21_03,B.2.1,yes,E,N,D,D,detected
+wake,B21_04,B.2.1,yes,E,N,D,D,detected
+wake,B21_05,B.2.1,yes,E,N,D,D,detected
+wake,B22_01,B.2.2,yes,E,N,D,D,detected
+wake,B22_02,B.2.2,yes,E,N,D,D,detected
+wake,B22_03,B.2.2,yes,E,N,D,D,detected
+wake,B31_01,B.3.1,no,N,N,N,N,no exact rule
+wake,B31_02,B.3.1,no,N,N,N,N,no exact rule
+wake,B31_03,B.3.1,yes,N,N,N,N,no exact rule
+wake,B31_04,B.3.1,yes,N,N,N,N,no exact rule
+wake,B32_01,B.3.2,yes,N,N,N,N,no exact rule
+wake,B32_02,B.3.2,yes,N,N,N,N,no exact rule
+wake,B32_03,B.3.2,yes,E,N,D,D,detected
+wake,B32_04,B.3.2,yes,N,N,N,N,no exact rule
+wake,B32_05,B.3.2,yes,N,N,N,N,no exact rule
+wake,B41_01,B.4.1,yes,N,N,N,N,no exact rule
+wake,B41_02,B.4.1,yes,N,N,N,N,no exact rule
+wake,B41_03,B.4.1,yes,N,N,N,N,no exact rule
+wake,B42_01,B.4.2,yes,N,N,N,N,no exact rule
+wake,B42_02,B.4.2,yes,N,N,N,N,no exact rule
+wake,B42_03,B.4.2,yes,N,N,N,N,no exact rule
+wake,B42_04,B.4.2,yes,N,N,N,N,no exact rule
+wake,B43_01,B.4.3,yes,N,N,N,N,no exact rule
+wake,B43_02,B.4.3,yes,N,N,N,N,no exact rule
+wake,B43_03,B.4.3,yes,N,N,N,N,no exact rule
+wake,B44_01,B.4.4,yes,N,N,N,N,no exact rule
+wake,B44_02,B.4.4,yes,N,N,N,N,no exact rule
+wake,B44_03,B.4.4,yes,N,N,N,N,no exact rule
+wake,B5_01,B.5,yes,N,N,N,N,no exact rule
+wake,B5_02,B.5,yes,N,N,N,N,no exact rule
+wake,B5_03,B.5,yes,N,N,N,N,no exact rule
+wake,B5_04,B.5,yes,N,N,N,N,no exact rule
+wake,B5_05,B.5,yes,N,N,N,N,no exact rule
+wake,B5_06,B.5,yes,N,N,N,N,no exact rule
+wake,B61_01,B.6.1,compositional,N,N,N,N,no exact rule
+wake,B61_02,B.6.1,yes,N,N,N,N,no exact rule
+wake,B62_01,B.6.2,yes,E,E,B,B,not discriminated
+wake,B62_02,B.6.2,yes,E,E,B,B,not discriminated
+wake,B62_03,B.6.2,yes,E,E,B,B,not discriminated
+wake,B63_01,B.6.3,yes,N,N,N,N,no exact rule
+wake,B63_02,B.6.3,yes,N,N,N,N,no exact rule
+wake,B63_03,B.6.3,yes,N,N,N,N,no exact rule
+wake,B7_01,B.7,yes,N,N,N,N,no exact rule
+wake,B7_02,B.7,yes,N,N,N,N,no exact rule
+wake,B7_03,B.7,yes,N,N,N,N,no exact rule
+wake,B7_04,B.7,yes,N,N,N,N,no exact rule
+wake,B11_39,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_40,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_41,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_42,B.1.1,yes,E,N,D,D,detected
+wake,B11_43,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_44,B.1.1,yes,E,N,D,D,detected
+wake,B11_45,B.1.1,yes,E,N,D,D,detected
+wake,B11_46,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_47,B.1.1,yes,N,N,N,N,no exact rule
+wake,B11_48,B.1.1,yes,E,N,D,D,detected
+wake,B12_40,B.1.2,yes,E,N,D,D,detected
+wake,B12_41,B.1.2,yes,E,N,D,D,detected
+wake,B12_42,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_43,B.1.2,yes,N,N,N,N,no exact rule
+wake,B12_44,B.1.2,yes,N,N,N,N,no exact rule
+wake,B32_06,B.3.2,yes,N,N,N,N,no exact rule
+wake,B32_07,B.3.2,yes,N,N,N,N,no exact rule
+wake,B42_05,B.4.2,yes,N,N,N,N,no exact rule
+wake,B5_07,B.5,yes,N,N,N,N,no exact rule
+wake,B7_05,B.7,yes,N,N,N,N,no exact rule

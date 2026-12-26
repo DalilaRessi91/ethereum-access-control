@@ -1,5 +1,5 @@
-construct,files_with_sender_equality,all,identity_subset,msg.sender,tx.origin,_msgSender,sender_equality,sender_equality_root_owner,sender_equality_nested,identity_with_boolean
-require,22283,1890981,227005,82890,17621,131501,42820,4590,6284,45425
-if,4055,1508621,38520,29561,1116,8173,4776,80,607,12096
-assert,142,4430,211,204,0,1,149,25,4,4
-ternary,47,89040,382,320,1,54,56,2,15,51
+construct,files_with_sender_equality,all,msg.sender,tx.origin,_msgSender,sender_equality,sender_equality_root_owner
+require,22283,1890981,82890,17621,131501,42820,4590
+if,4055,1508621,29561,1116,8173,4776,80
+assert,142,4430,204,0,1,149,25
+ternary,47,89040,320,1,54,56,2

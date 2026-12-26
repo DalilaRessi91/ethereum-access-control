@@ -1,5 +1,0 @@
-[2026-12-16 00:25:12.994408] MANDO Initializing
-Setting the default backend to "pytorch". You can change it in the ~/.dgl/config.json file or export the DGLBACKEND environment variable.  Valid options are: pytorch, mxnet, tensorflow (all lowercase)
-[2026-12-16 00:36:23.251118] INFO: __main__: Setting execution timeout to 900 seconds
-[2026-12-16 00:36:24.463533] INFO: __main__: Analyzing only for bug types: ['access_control', 'arithmetic', 'denial_of_service', 'front_running', 'reentrancy', 'time_manipulation', 'unchecked_low_level_calls']
-Killed

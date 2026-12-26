@@ -1,8 +1,0 @@
-Solidity version 0.8.39 detected, skipping SOLC_BIN export
-[2026-12-15 23:20:37.473822] MANDO Initializing
-Setting the default backend to "pytorch". You can change it in the ~/.dgl/config.json file or export the DGLBACKEND environment variable.  Valid options are: pytorch, mxnet, tensorflow (all lowercase)
-[2026-12-15 23:27:09.920979] INFO: __main__: Setting execution timeout to 900 seconds
-[2026-12-15 23:27:10.542959] INFO: __main__: Analyzing only for bug types: ['access_control', 'arithmetic', 'denial_of_service', 'front_running', 'reentrancy', 'time_manipulation', 'unchecked_low_level_calls']
-[2026-12-15 23:29:30.871370] INFO: __main__: Number of buggy nodes: 7
-[2026-12-15 23:29:30.886142] INFO: __main__: Number of clean nodes: 1
-Killed

@@ -1,0 +1,22 @@
+{
+ "tables": {},
+ "text": {
+  "false alarms": "191",
+  "false alarms, trust": "44",
+  "false alarms, pattern": "45",
+  "false alarms, other": "13",
+  "false alarms, denied": "42",
+  "false alarms, flag": "47",
+  "false alarms, denied, HKT-SmartAudit": "33",
+  "missed": "488",
+  "missed, no access control property": "284",
+  "missed, only other functions": "81",
+  "missed, no finding": "65",
+  "missed, related property": "58",
+  "missed, relevant function": "342",
+  "missed sample": "80",
+  "missed sample, generic": "48",
+  "missed sample, vague": "25",
+  "missed sample, consequence": "7"
+ }
+}

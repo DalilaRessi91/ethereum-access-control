@@ -1,0 +1,352 @@
+scorer,case,version,rule,property,function,line,label,reason,text
+slither,B11_48,safe,unused-return,ignored-return-value,setMultipleAllowances,24,other leaf,property of B.1.2,"Pool.setMultipleAllowances(address,address[],uint256[]) (tool_inputs/pairs/B11_48_safe/Pool.sol#24-28) ignores return value by IERC20(tokens[i]).approve(spender"
+slither,B11_48,vul,unused-return,ignored-return-value,setMultipleAllowances,24,other leaf,property of B.1.2,"Pool.setMultipleAllowances(address,address[],uint256[]) (tool_inputs/pairs/B11_48_vul/Pool.sol#24-28) ignores return value by IERC20(tokens[i]).approve(spender,"
+slither,B63_01,safe,unused-return,ignored-return-value,swap,22,other leaf,property of B.1.2,"SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/v2/B63_01_safe/SwapRouter.sol#22-28) ignores return value by tokenIn.approve(dex,amountIn) (tool_inpu"
+slither,B63_01,vul,unused-return,ignored-return-value,swap,22,other leaf,property of B.1.2,"SwapRouter.swap(IERC20,uint256,address,bytes) (tool_inputs/v2/B63_01_vul/SwapRouter.sol#22-27) ignores return value by tokenIn.approve(dex,amountIn) (tool_input"
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,126,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,127,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,129,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,129,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,129,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,130,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,130,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,130,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,130,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,131,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,131,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,131,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,132,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,133,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,133,other leaf,property of B.3.2,
+smartcheck,B11_07,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,133,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,126,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,127,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,129,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,129,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,129,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,130,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,130,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,130,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,130,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,131,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,131,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,131,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,132,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,133,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,133,other leaf,property of B.3.2,
+smartcheck,B11_07,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,133,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,11,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,11,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,11,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,13,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,13,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,13,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,14,other leaf,property of B.3.2,
+smartcheck,B11_38,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,15,other leaf,property of B.3.2,
+smartcheck,B11_38,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,11,other leaf,property of B.3.2,
+smartcheck,B11_38,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,11,other leaf,property of B.3.2,
+smartcheck,B11_38,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,11,other leaf,property of B.3.2,
+smartcheck,B11_38,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B11_38,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B11_38,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B11_38,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,13,other leaf,property of B.3.2,
+smartcheck,B11_38,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,14,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,24,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,24,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,24,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,25,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,25,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,25,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,26,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,26,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,26,other leaf,property of B.3.2,
+smartcheck,B11_48,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,26,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,24,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,24,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,24,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,25,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,25,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,25,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,26,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,26,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,26,other leaf,property of B.3.2,
+smartcheck,B11_48,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,setMultipleAllowances,26,other leaf,property of B.3.2,
+smartcheck,B12_09,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,22,other leaf,property of B.3.2,
+smartcheck,B12_09,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,23,other leaf,property of B.3.2,
+smartcheck,B12_09,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,23,other leaf,property of B.3.2,
+smartcheck,B12_09,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,24,other leaf,property of B.3.2,
+smartcheck,B12_09,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,25,other leaf,property of B.3.2,
+smartcheck,B12_09,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,25,other leaf,property of B.3.2,
+smartcheck,B12_09,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,25,other leaf,property of B.3.2,
+smartcheck,B12_09,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,22,other leaf,property of B.3.2,
+smartcheck,B12_09,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,23,other leaf,property of B.3.2,
+smartcheck,B12_09,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,23,other leaf,property of B.3.2,
+smartcheck,B12_09,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,24,other leaf,property of B.3.2,
+smartcheck,B12_09,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,25,other leaf,property of B.3.2,
+smartcheck,B12_09,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,25,other leaf,property of B.3.2,
+smartcheck,B12_09,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,fallback,25,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,26,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,26,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,26,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,26,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,27,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,27,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,28,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,28,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,29,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,30,other leaf,property of B.3.2,
+smartcheck,B12_44,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,31,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,26,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,26,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,26,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,26,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,27,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,27,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,28,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,29,other leaf,property of B.3.2,
+smartcheck,B12_44,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,30,other leaf,property of B.3.2,
+smartcheck,B32_03,safe,SOLIDITY_UNCHECKED_CALL,ignored-return-value,fallback,23,other leaf,property of B.1.2,
+smartcheck,B32_03,vul,SOLIDITY_UNCHECKED_CALL,ignored-return-value,fallback,23,other leaf,property of B.1.2,
+smartcheck,B42_03,safe,SOLIDITY_GAS_LIMIT_IN_LOOPS,loop-over-growing-collection,configure,17,other leaf,property of B.7,
+smartcheck,B42_03,vul,SOLIDITY_GAS_LIMIT_IN_LOOPS,loop-over-growing-collection,configure,14,other leaf,property of B.7,
+smartcheck,B42_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,31,other leaf,property of B.3.2,
+smartcheck,B42_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,31,other leaf,property of B.3.2,
+smartcheck,B42_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,31,other leaf,property of B.3.2,
+smartcheck,B42_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,32,other leaf,property of B.3.2,
+smartcheck,B42_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,32,other leaf,property of B.3.2,
+smartcheck,B42_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,33,other leaf,property of B.3.2,
+smartcheck,B42_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,31,other leaf,property of B.3.2,
+smartcheck,B42_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,31,other leaf,property of B.3.2,
+smartcheck,B42_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,31,other leaf,property of B.3.2,
+smartcheck,B42_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,32,other leaf,property of B.3.2,
+smartcheck,B42_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,32,other leaf,property of B.3.2,
+smartcheck,B42_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,33,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,13,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,14,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,14,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,15,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,15,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,15,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,15,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,16,other leaf,property of B.3.2,
+smartcheck,B5_03,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,17,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,12,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,13,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,14,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,14,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,15,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,15,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,15,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,15,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,16,other leaf,property of B.3.2,
+smartcheck,B5_03,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,claim,17,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,13,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,13,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,14,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,15,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B5_04,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,17,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,12,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,13,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,13,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,14,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,15,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B5_04,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,17,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,12,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,12,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,12,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,12,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,13,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,14,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,14,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,15,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,16,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,16,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,16,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,16,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,16,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,16,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,18,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,12,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,12,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,12,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,12,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,13,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,14,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,14,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,15,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,16,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,17,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,18,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,18,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,18,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,18,other leaf,property of B.3.2,
+smartcheck,B5_05,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,redeem,19,other leaf,property of B.3.2,
+smartcheck,B61_01,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B61_01,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B61_01,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B61_01,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,17,other leaf,property of B.3.2,
+smartcheck,B61_01,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,17,other leaf,property of B.3.2,
+smartcheck,B61_01,safe,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,18,other leaf,property of B.3.2,
+smartcheck,B61_01,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,15,other leaf,property of B.3.2,
+smartcheck,B61_01,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,15,other leaf,property of B.3.2,
+smartcheck,B61_01,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,15,other leaf,property of B.3.2,
+smartcheck,B61_01,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B61_01,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,16,other leaf,property of B.3.2,
+smartcheck,B61_01,vul,SOLIDITY_VISIBILITY,missing-visibility-specifier,withdraw,17,other leaf,property of B.3.2,
+smartcheck,B61_02,safe,SOLIDITY_GAS_LIMIT_IN_LOOPS,loop-over-growing-collection,multicall,33,other leaf,property of B.7,
+smartcheck,B61_02,safe,SOLIDITY_UNCHECKED_CALL,ignored-return-value,multicall,35,other leaf,property of B.1.2,
+smartcheck,B61_02,vul,SOLIDITY_GAS_LIMIT_IN_LOOPS,loop-over-growing-collection,multicall,31,other leaf,property of B.7,
+smartcheck,B61_02,vul,SOLIDITY_UNCHECKED_CALL,ignored-return-value,multicall,32,other leaf,property of B.1.2,
+smartcheck,B62_02,safe,SOLIDITY_UNCHECKED_CALL,ignored-return-value,swap,25,other leaf,property of B.1.2,
+smartcheck,B62_02,vul,SOLIDITY_UNCHECKED_CALL,ignored-return-value,swap,24,other leaf,property of B.1.2,
+smartcheck,B63_01,safe,SOLIDITY_UNCHECKED_CALL,ignored-return-value,swap,26,other leaf,property of B.1.2,
+smartcheck,B63_01,vul,SOLIDITY_UNCHECKED_CALL,ignored-return-value,swap,25,other leaf,property of B.1.2,
+smartcheck,B63_02,safe,SOLIDITY_UNCHECKED_CALL,ignored-return-value,harvest,15,other leaf,property of B.1.2,
+smartcheck,B63_02,vul,SOLIDITY_UNCHECKED_CALL,ignored-return-value,harvest,14,other leaf,property of B.1.2,
+smartcheck,B63_03,safe,SOLIDITY_UNCHECKED_CALL,ignored-return-value,deposit,18,other leaf,property of B.1.2,
+smartcheck,B63_03,vul,SOLIDITY_UNCHECKED_CALL,ignored-return-value,deposit,17,other leaf,property of B.1.2,
+mythril,B31_02,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,redeem,24,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B31_02,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,redeem,24,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B32_02,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,release,29,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B32_04,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,24,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B32_04,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,24,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B41_01,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,sweep,15,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B41_01,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,sweep,18,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B41_02,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,429,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B41_02,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,425,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B42_01,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,emergencyWithdraw,24,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B42_01,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,emergencyWithdraw,21,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B42_04,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,27,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B42_04,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,25,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B43_01,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,442,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B43_01,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,442,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B43_02,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,34,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B43_02,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,34,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B43_03,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,28,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B43_03,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,28,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B44_01,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,15,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B44_02,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,15,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B44_03,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,15,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B5_04,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,16,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B5_04,safe,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,17,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B5_04,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,16,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B5_04,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,17,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+mythril,B61_01,vul,SWC-105 Unprotected Ether Withdrawal,unauthorized-ether-transfer,withdraw,17,other leaf,property of B.1.1/B.1.2,Any sender can withdraw Ether from the contract account. Arbitrary senders other than the contract creator can profitably extract Ether from the contract accoun
+achecker,B31_01,vul,violated-ac-item-change,unauthorized-write-to-authorization-state,recover,,other leaf,property of B.1.1/B.4.1/B.4.2/B.4.3/B.4.4,+--Attacker can make changes to AC item {0} in function recover(bytes32)
+aderyn,B11_10,safe,unchecked-return,ignored-return-value,flashCallback,31,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_10,vul,unchecked-return,ignored-return-value,flashCallback,30,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_11,safe,unchecked-return,ignored-return-value,stakeFor,18,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_11,vul,unchecked-return,ignored-return-value,stakeFor,17,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_39,safe,unchecked-return,ignored-return-value,depositWithPermit,26,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_39,safe,unchecked-return,ignored-return-value,withdraw,32,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_39,vul,unchecked-return,ignored-return-value,depositWithPermit,25,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_39,vul,unchecked-return,ignored-return-value,withdraw,31,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_40,safe,unchecked-return,ignored-return-value,pay,21,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_40,vul,unchecked-return,ignored-return-value,pay,20,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_44,safe,unchecked-return,ignored-return-value,beforeSwap,28,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_44,vul,unchecked-return,ignored-return-value,beforeSwap,28,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_45,safe,unchecked-return,ignored-return-value,sell,32,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_45,vul,unchecked-return,ignored-return-value,sell,32,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_46,safe,unchecked-return,ignored-return-value,redeem,41,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_46,vul,unchecked-return,ignored-return-value,redeem,40,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_47,safe,unchecked-return,ignored-return-value,sweepToken,25,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_47,vul,unchecked-return,ignored-return-value,sweepToken,24,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_48,safe,unchecked-return,ignored-return-value,setMultipleAllowances,26,other leaf,property of B.1.2,Unchecked Return
+aderyn,B11_48,vul,unchecked-return,ignored-return-value,setMultipleAllowances,26,other leaf,property of B.1.2,Unchecked Return
+aderyn,B31_02,safe,eth-send-unchecked-address,unauthorized-ether-transfer,redeem,19,other leaf,property of B.1.1/B.1.2,ETH transferred without address checks
+aderyn,B31_02,vul,eth-send-unchecked-address,unauthorized-ether-transfer,redeem,19,other leaf,property of B.1.1/B.1.2,ETH transferred without address checks
+aderyn,B32_07,safe,unchecked-return,ignored-return-value,_transferFeesSupportingTaxTokens,40,other leaf,property of B.1.2,Unchecked Return
+aderyn,B32_07,vul,unchecked-return,ignored-return-value,_transferFeesSupportingTaxTokens,40,other leaf,property of B.1.2,Unchecked Return
+aderyn,B42_03,safe,costly-loop,loop-over-growing-collection,configure,17,other leaf,property of B.7,Costly operations inside loop
+aderyn,B42_03,vul,costly-loop,loop-over-growing-collection,configure,14,other leaf,property of B.7,Costly operations inside loop
+aderyn,B5_07,safe,eth-send-unchecked-address,unauthorized-ether-transfer,withdraw,26,other leaf,property of B.1.1/B.1.2,ETH transferred without address checks
+aderyn,B5_07,safe,costly-loop,loop-over-growing-collection,addUsers,22,other leaf,property of B.7,Costly operations inside loop
+aderyn,B5_07,safe,costly-loop,loop-over-growing-collection,addUsers,23,other leaf,property of B.7,Costly operations inside loop
+aderyn,B5_07,vul,eth-send-unchecked-address,unauthorized-ether-transfer,withdraw,26,other leaf,property of B.1.1/B.1.2,ETH transferred without address checks
+aderyn,B5_07,vul,costly-loop,loop-over-growing-collection,addUsers,22,other leaf,property of B.7,Costly operations inside loop
+aderyn,B5_07,vul,costly-loop,loop-over-growing-collection,addUsers,23,other leaf,property of B.7,Costly operations inside loop
+aderyn,B62_02,safe,unchecked-return,ignored-return-value,swap,24,other leaf,property of B.1.2,Unchecked Return
+aderyn,B62_02,vul,unchecked-return,ignored-return-value,swap,23,other leaf,property of B.1.2,Unchecked Return
+aderyn,B63_01,safe,unchecked-return,ignored-return-value,swap,24,other leaf,property of B.1.2,Unchecked Return
+aderyn,B63_01,safe,unchecked-return,ignored-return-value,swap,25,other leaf,property of B.1.2,Unchecked Return
+aderyn,B63_01,vul,unchecked-return,ignored-return-value,swap,23,other leaf,property of B.1.2,Unchecked Return
+aderyn,B63_01,vul,unchecked-return,ignored-return-value,swap,24,other leaf,property of B.1.2,Unchecked Return
+aderyn,B63_03,safe,unchecked-return,ignored-return-value,deposit,17,other leaf,property of B.1.2,Unchecked Return
+aderyn,B63_03,vul,unchecked-return,ignored-return-value,deposit,16,other leaf,property of B.1.2,Unchecked Return
+wake,B11_10,safe,unchecked-return-value,ignored-return-value,flashCallback,31,other leaf,property of B.1.2,Unchecked return value
+wake,B11_10,vul,unchecked-return-value,ignored-return-value,flashCallback,30,other leaf,property of B.1.2,Unchecked return value
+wake,B11_11,safe,unchecked-return-value,ignored-return-value,stakeFor,18,other leaf,property of B.1.2,Unchecked return value
+wake,B11_11,vul,unchecked-return-value,ignored-return-value,stakeFor,17,other leaf,property of B.1.2,Unchecked return value
+wake,B11_39,safe,unchecked-return-value,ignored-return-value,depositWithPermit,26,other leaf,property of B.1.2,Unchecked return value
+wake,B11_39,safe,unchecked-return-value,ignored-return-value,withdraw,32,other leaf,property of B.1.2,Unchecked return value
+wake,B11_39,vul,unchecked-return-value,ignored-return-value,depositWithPermit,25,other leaf,property of B.1.2,Unchecked return value
+wake,B11_39,vul,unchecked-return-value,ignored-return-value,withdraw,31,other leaf,property of B.1.2,Unchecked return value
+wake,B11_40,safe,unchecked-return-value,ignored-return-value,pay,21,other leaf,property of B.1.2,Unchecked return value
+wake,B11_40,vul,unchecked-return-value,ignored-return-value,pay,20,other leaf,property of B.1.2,Unchecked return value
+wake,B11_43,safe,unchecked-return-value,ignored-return-value,uniswapV3SwapCallback,34,other leaf,property of B.1.2,Unchecked return value
+wake,B11_43,vul,unchecked-return-value,ignored-return-value,uniswapV3SwapCallback,33,other leaf,property of B.1.2,Unchecked return value
+wake,B11_44,safe,unchecked-return-value,ignored-return-value,beforeSwap,28,other leaf,property of B.1.2,Unchecked return value
+wake,B11_44,vul,unchecked-return-value,ignored-return-value,beforeSwap,28,other leaf,property of B.1.2,Unchecked return value
+wake,B11_45,safe,unchecked-return-value,ignored-return-value,sell,32,other leaf,property of B.1.2,Unchecked return value
+wake,B11_45,vul,unchecked-return-value,ignored-return-value,sell,32,other leaf,property of B.1.2,Unchecked return value
+wake,B11_46,safe,unchecked-return-value,ignored-return-value,redeem,41,other leaf,property of B.1.2,Unchecked return value
+wake,B11_46,vul,unchecked-return-value,ignored-return-value,redeem,40,other leaf,property of B.1.2,Unchecked return value
+wake,B11_47,safe,unchecked-return-value,ignored-return-value,sweepToken,25,other leaf,property of B.1.2,Unchecked return value
+wake,B11_47,vul,unchecked-return-value,ignored-return-value,sweepToken,24,other leaf,property of B.1.2,Unchecked return value
+wake,B11_48,safe,unchecked-return-value,ignored-return-value,setMultipleAllowances,26,other leaf,property of B.1.2,Unchecked return value
+wake,B11_48,vul,unchecked-return-value,ignored-return-value,setMultipleAllowances,26,other leaf,property of B.1.2,Unchecked return value
+wake,B32_07,safe,unchecked-return-value,ignored-return-value,_transferFeesSupportingTaxTokens,40,other leaf,property of B.1.2,Unchecked return value
+wake,B32_07,vul,unchecked-return-value,ignored-return-value,_transferFeesSupportingTaxTokens,40,other leaf,property of B.1.2,Unchecked return value
+wake,B62_02,safe,unchecked-return-value,ignored-return-value,swap,24,other leaf,property of B.1.2,Unchecked return value
+wake,B62_02,vul,unchecked-return-value,ignored-return-value,swap,23,other leaf,property of B.1.2,Unchecked return value
+wake,B63_01,safe,unchecked-return-value,ignored-return-value,swap,24,other leaf,property of B.1.2,Unchecked return value
+wake,B63_01,safe,unchecked-return-value,ignored-return-value,swap,25,other leaf,property of B.1.2,Unchecked return value
+wake,B63_01,vul,unchecked-return-value,ignored-return-value,swap,23,other leaf,property of B.1.2,Unchecked return value
+wake,B63_01,vul,unchecked-return-value,ignored-return-value,swap,24,other leaf,property of B.1.2,Unchecked return value
+wake,B63_03,safe,unchecked-return-value,ignored-return-value,deposit,17,other leaf,property of B.1.2,Unchecked return value
+wake,B63_03,vul,unchecked-return-value,ignored-return-value,deposit,16,other leaf,property of B.1.2,Unchecked return value
