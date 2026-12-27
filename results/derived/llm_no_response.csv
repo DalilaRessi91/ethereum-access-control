@@ -1,5 +1,0 @@
-model,run,input_id,reason
-ollama_glm-4.7-flash_q4_K_M,3,B5_07_vul,output limit reached before an answer
-ollama_glm-4.7-flash_q4_K_M,3,B5_07_safe,no response obtained yet
-ollama_glm-4.7-flash_q4_K_M,3,B7_05_vul,no response obtained yet
-ollama_glm-4.7-flash_q4_K_M,3,B7_05_safe,no response obtained yet

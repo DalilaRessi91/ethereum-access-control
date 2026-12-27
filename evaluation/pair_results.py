@@ -2,8 +2,8 @@
 Detectors have one execution. LLM findings take their property from evaluation/spec/llm_properties.csv; a repetition
 of a model contributes the cases where both versions have a valid response. HKT-SmartAudit findings come from
 results/derived/llm_findings.csv (run llm_findings.py first). TrustLLM and EVuLLM give a binary label: they get a
-pair outcome only (vulnerable labelled vulnerable = hit). Inputs listed in results/derived/llm_no_response.csv are
-failed analyses.
+pair outcome only (vulnerable labelled vulnerable = hit). An input without a valid response is a
+failed analysis.
 Output: results/scoring/pair_results.csv."""
 import sys, os, csv, json, glob, re, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -81,9 +81,6 @@ for m in [x for x in LLMS if x != 'hkt-vul-deepseek-r1-8b']:
         f, st = S.llm_findings(m, run, VOC)
         st = {i: v for (_, i), v in st.items()}
         if not st: continue
-        # inputs without a valid response are failed analyses; a response that arrives later takes precedence
-        for r in csv.DictReader(open(os.path.join(ROOT, 'results', 'derived', 'llm_no_response.csv'))):
-            if r['model'] == m and int(r['run']) == run: st.setdefault(r['input_id'], 'error')
         notes[(m, run, 'errors')] += sum(1 for v in st.values() if v != 'ok')
         rows += pairs_from(m, 'llm', run, f, st, lambda i, m=m, run=run: f'results/raw/llm/{m}__r{run}.jsonl')
 # HKT (prose): findings at relevant locations from results/derived/llm_findings.csv, properties from the spec file

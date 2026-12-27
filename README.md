@@ -148,8 +148,8 @@ explanatory comments) and keeps OpenZeppelin imports as imports. Every model has
 Responses rejected as invalid JSON are kept; `llm/repair_failed.py` recovers those whose only problem is syntactic
 (unescaped quotes, literal escapes, trailing brackets), checking that the repair can be undone exactly. Every response
 is stored in `results/raw/llm/<model>__r<run>.jsonl`, one per line; `llm/responses.py` unpacks them to one file per
-response, so that a new run skips the inputs already answered, and packs them again. The inputs of the third GLM repetition without a valid response are listed in
-`results/derived/llm_no_response.csv` and count as failed analyses.
+response, so that a new run skips the inputs already answered, and packs them again. One input has no valid response after ten
+attempts (GLM-4.7-flash, repetition 2, `B11_12_safe`) and counts as a failed analysis.
 
 The property stated by each finding at a relevant location is in `evaluation/spec/llm_properties.csv`, assigned
 following `evaluation/annotation/instructions.md`.

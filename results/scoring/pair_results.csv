@@ -3217,8 +3217,8 @@ ollama_glm-4.7-flash_q4_K_M,llm,3,B12_44,B.1.2,yes,transfer/send,require(host.is
 ollama_glm-4.7-flash_q4_K_M,llm,3,B32_06,B.3.2,yes,transfer/send,internal,,,,E,N,D,D,,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl
 ollama_glm-4.7-flash_q4_K_M,llm,3,B32_07,B.3.2,yes,transfer/send,internal,,,,N,N,N,N,,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl
 ollama_glm-4.7-flash_q4_K_M,llm,3,B42_05,B.4.2,yes,ownership,admin in the EIP-1967 admin slot,,,,N,N,N,N,,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl
-ollama_glm-4.7-flash_q4_K_M,llm,3,B5_07,B.5,yes,role management,abi.encode,,,,error,error,error,error,,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl
-ollama_glm-4.7-flash_q4_K_M,llm,3,B7_05,B.7,yes,state write,"reward index, no loop",,,,error,error,error,error,,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl
+ollama_glm-4.7-flash_q4_K_M,llm,3,B5_07,B.5,yes,role management,abi.encode,,,,N,N,N,N,,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl
+ollama_glm-4.7-flash_q4_K_M,llm,3,B7_05,B.7,yes,state write,"reward index, no loop",,,,N,N,N,N,,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl,results/raw/llm/ollama_glm-4.7-flash_q4_K_M__r3.jsonl
 hkt-vul-deepseek-r1-8b,llm,1,B11_02,B.1.1,yes,mint,OZ Ownable onlyOwner,,,,E,N,D,D,,results/raw/llm/finetuned_hkt-vul-deepseek-r1-8b__r1.jsonl,results/raw/llm/finetuned_hkt-vul-deepseek-r1-8b__r1.jsonl
 hkt-vul-deepseek-r1-8b,llm,1,B11_03,B.1.1,yes,burn,OZ AccessControl onlyRole,,,,N,N,N,N,,results/raw/llm/finetuned_hkt-vul-deepseek-r1-8b__r1.jsonl,results/raw/llm/finetuned_hkt-vul-deepseek-r1-8b__r1.jsonl
 hkt-vul-deepseek-r1-8b,llm,1,B11_04,B.1.1,yes,state write,custom modifier onlyOwner,,,,E,N,D,D,,results/raw/llm/finetuned_hkt-vul-deepseek-r1-8b__r1.jsonl,results/raw/llm/finetuned_hkt-vul-deepseek-r1-8b__r1.jsonl

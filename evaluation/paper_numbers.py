@@ -8,7 +8,7 @@ Conventions stated in the paper
 - Detectors: one execution. LLMs producing findings: values are means over complete repetitions;
   a pair is 'consistently' distinguished when it is distinguished in every repetition.
 - Binary classifiers have no property: they enter the outcome table and the metrics only.
-- Inputs listed in results/derived/llm_no_response.csv are failed analyses.
+- An input without a valid response is a failed analysis.
 - Contract-level metrics exclude pairs with an error or incomplete analysis; per-leaf averages give
   each leaf the same weight, a leaf without positive predictions has precision 0."""
 from decimal import Decimal, ROUND_HALF_UP
