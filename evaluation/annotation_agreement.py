@@ -1,8 +1,9 @@
 """Compare the final annotation (evaluation/spec/llm_properties.csv) with the blind second annotation
 (evaluation/annotation/second_annotation.csv) on every LLM finding at a relevant location
 (results/derived/llm_findings.csv). Reports the share of findings with the same property and, per model and
-repetition, the distinguished pairs (Exact) under each annotation. Output: results/annotation_agreement.md."""
-import sys, os, csv, collections
+repetition, the distinguished pairs (Exact) under each annotation. Output: results/annotation_agreement.md
+and results/paper_agreement.json (the numbers quoted in the paper)."""
+import sys, os, csv, json, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.argv = ['x']; sys.path.insert(0, HERE)
 import score as S
@@ -37,4 +38,13 @@ L = ['# Final annotation vs blind second annotation', '',
 for m in models:
     L.append(f'| {m} | ' + ' | '.join(f'{distinguished(m, r, A1)} / {distinguished(m, r, A2)}' if any(F[f]["model"] == m and F[f]["run"] == r for f in both) else '–' for r in ('1', '2', '3')) + ' |')
 open(os.path.join(ROOT, 'results', 'annotation_agreement.md'), 'w').write('\n'.join(L) + '\n')
+mean = lambda m, A: sum(distinguished(m, r, A) for r in ('1', '2', '3')) / 3
+drops = [mean(m, A1) - mean(m, A2) for m in models]
+detectors = len({r['case'] for r in csv.DictReader(open(os.path.join(ROOT, 'results', 'scoring', 'pair_results.csv')))
+                 if r['population'] == 'yes' and r['strict'] == 'D' and r['run'] == '1' and r['scorer'] in
+                 ('slither', 'mythril', 'aderyn', 'wake', 'semgrep', 'achecker', 'solhint', 'smartcheck', 'somo')})
+text = {'findings annotated by both': f'{len(both):,}', 'same property (%)': f'{100 * same / len(both):.1f}',
+        'fewer pairs with the second annotation': f'{min(drops):.0f} to {max(drops):.0f}',
+        'models above the detectors, second annotation': str(sum(mean(m, A2) > detectors for m in models))}
+json.dump({'tables': {}, 'text': text}, open(os.path.join(ROOT, 'results', 'paper_agreement.json'), 'w'), indent=1)
 print('\n'.join(L))

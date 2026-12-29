@@ -18,7 +18,13 @@
    "missed sample": "80",
    "missed sample, generic": "48",
    "missed sample, vague": "25",
-   "missed sample, consequence": "7"
+   "missed sample, consequence": "7",
+   "exact, not marked as access control": "118 of 1,343",
+   "exact, not marked, guards": "43 of 930",
+   "exact, not marked, B.5": "19 of 42",
+   "exact, not marked, B.6.3": "10 of 25",
+   "exact, not marked, B.7": "27 of 30",
+   "pairs marked both ways": "39"
   }
  },
  "empirical": {
@@ -874,7 +880,7 @@
      "3"
     ],
     [
-     "Leaves",
+     "Subcategories",
      "15",
      "4",
      "4",
@@ -1187,9 +1193,9 @@
      "0",
      "0",
      "17",
-     "0.44",
-     "0.37",
-     "0.39"
+     "--",
+     "--",
+     "--"
     ],
     [
      "SoMo",
@@ -1293,7 +1299,7 @@
      "arbitrary-send-erc20-permit",
      "tokens moved from an arbitrary owner",
      "B.1.1",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1307,35 +1313,35 @@
      "unused-return",
      "ignored result of a check or call",
      "B.1.2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "costly-loop",
      "loop over a growing collection",
      "B.7",
-     "context"
+     "conditional"
     ],
     [
      "",
      "uninitialized-state",
      "guard variable never written",
      "B.4.1--2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "tx-origin",
      "authorization by tx.origin",
      "B.2.1--2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "arbitrary-send-eth",
      "unauthorized Ether transfer",
      "B.1.1--2",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1363,14 +1369,14 @@
      "SWC-104 Unchecked return value",
      "ignored result of a check or call",
      "B.1.2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "SWC-115 Dependence on tx.origin",
      "authorization by tx.origin",
      "B.2.1--2",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1405,21 +1411,21 @@
      "unchecked-return",
      "ignored result of a check or call",
      "B.1.2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "costly-loop",
      "loop over a growing collection",
      "B.7",
-     "context"
+     "conditional"
     ],
     [
      "",
      "abi-encode-packed-hash-collision",
      "ambiguous packed encoding",
      "B.5",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1433,42 +1439,42 @@
      "eth-send-unchecked-address",
      "unauthorized Ether transfer",
      "B.1.1--2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "unprotected-initializer",
      "unprotected initializer",
      "B.4.1--3",
-     "context"
+     "conditional"
     ],
     [
      "Wake",
      "unsafe-delegatecall",
      "caller-chosen delegated-call target",
      "B.6.2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "unchecked-return-value",
      "ignored result of a check or call",
      "B.1.2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "tx-origin",
      "identity from tx.origin",
      "B.2.1--2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "unused-modifier",
      "modifier not applied",
      "B.1.1",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1489,7 +1495,7 @@
      "arbitrary-low-level-call",
      "caller-chosen call target and data",
      "B.6.3",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1503,14 +1509,14 @@
      "encode-packed-collision",
      "ambiguous packed encoding",
      "B.5",
-     "context"
+     "conditional"
     ],
     [
      "",
      "proxy-storage-collision",
      "proxy storage collision",
      "B.4.2",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1531,7 +1537,7 @@
      "missing-assignment",
      "check not enforced",
      "B.1.2",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1587,7 +1593,7 @@
      "compound-sweeptoken-not-restricted",
      "unauthorized token sweep",
      "B.1.1",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1601,14 +1607,14 @@
      "uniswap-v4-callback-not-protected",
      "unprotected callback",
      "B.1.1",
-     "context"
+     "conditional"
     ],
     [
      "",
      "superfluid-ctx-injection",
      "unvalidated caller context",
      "B.1.2",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1650,42 +1656,42 @@
      "func-visibility",
      "missing visibility specifier",
      "B.3.2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "avoid-tx-origin",
      "identity from tx.origin",
      "B.2.1--2",
-     "context"
+     "conditional"
     ],
     [
      "SmartCheck",
      "SOLIDITY_UNCHECKED_CALL",
      "ignored result of a check or call",
      "B.1.2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "SOLIDITY_GAS_LIMIT_IN_LOOPS",
      "loop over a growing collection",
      "B.7",
-     "context"
+     "conditional"
     ],
     [
      "",
      "SOLIDITY_VISIBILITY",
      "missing visibility specifier",
      "B.3.2",
-     "context"
+     "conditional"
     ],
     [
      "",
      "SOLIDITY_TX_ORIGIN",
      "identity from tx.origin",
      "B.2.1--2",
-     "context"
+     "conditional"
     ],
     [
      "SoMo",
@@ -1699,7 +1705,7 @@
      "denial of essential function",
      "loop over a growing collection",
      "B.7",
-     "context"
+     "conditional"
     ],
     [
      "",
@@ -1791,7 +1797,37 @@
    "Repsnemotron": "3",
    "Repsglm": "3",
    "Repshkt": "3",
-   "NKeptRules": "61"
+   "NKeptRules": "61",
+   "NoRuleSure": "16",
+   "GuardPairs": "87",
+   "GuardDet": "48",
+   "OtherPairs": "50",
+   "OtherDet": "29",
+   "PairsFromTaxonomy": "117",
+   "PairsFromRules": "20",
+   "PairsSmallChange": "119",
+   "GuardLLMRange": "50.7 to 81.3",
+   "OtherLLM": "40.3, 27.3, 23.3 to 25.3",
+   "UpgradePop": "5 of 5",
+   "PausePopDist": "0",
+   "OneToolOnly": "41",
+   "ToolsForUnion": "7",
+   "ToolsForMissingGuards": "4",
+   "BestMissingGuards": "15",
+   "LeavesNoCompleteDet": "11",
+   "BestDetGuard": "25",
+   "BestDetOther": "9",
+   "OpAxisAlone": "Mythril 10 and Wake 6",
+   "OpAxisOthersMax": "3"
+  }
+ },
+ "agreement": {
+  "tables": {},
+  "text": {
+   "findings annotated by both": "5,453",
+   "same property (%)": "89.0",
+   "fewer pairs with the second annotation": "3 to 8",
+   "models above the detectors, second annotation": "4"
   }
  }
 }

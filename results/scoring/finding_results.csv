@@ -1531,12 +1531,12 @@ wake,tool,1,B63_01_vul,B63_01,vul,unchecked-return-value,swap,24,ignored-return-
 wake,tool,1,B63_03_safe,B63_03,safe,unchecked-return-value,deposit,17,ignored-return-value,,other leaf,property of B.1.2,Unchecked return value
 wake,tool,1,B63_03_vul,B63_03,vul,unchecked-return-value,deposit,16,ignored-return-value,,other leaf,property of B.1.2,Unchecked return value
 somo,tool,1,B43_01_vul,B43_01,vul,bypassable-modifier,__OwnableBase_init,,bypassable-modifier,,E,Exact property of the case,SoMo: modifier bypassable via this entry point
-ccc,tool,1,B61_01_safe,B61_01,safe,Non constructor function insufficiently restricts writes to to access control variables,initWallet,11,unauthorized-write-to-authorization-state,,E,Exact property of the case,
-ccc,tool,1,B61_01_vul,B61_01,vul,Non constructor function insufficiently restricts writes to to access control variables,initWallet,11,unauthorized-write-to-authorization-state,,E,Exact property of the case,
-ccc,tool,1,B7_03_vul,B7_03,vul,Operation may lead to a denial of essential contract function.,processQueue,30,loop-over-growing-collection,,E,Exact property of the case,
 ccc,tool,1,B41_02_safe,B41_02,safe,Non constructor function insufficiently restricts writes to to access control variables,initialize,421,unauthorized-write-to-authorization-state,,E,Exact property of the case,
 ccc,tool,1,B41_02_vul,B41_02,vul,Non constructor function insufficiently restricts writes to to access control variables,initialize,417,unauthorized-write-to-authorization-state,,E,Exact property of the case,
 ccc,tool,1,B7_03_safe,B7_03,safe,Operation may lead to a denial of essential contract function.,processQueue,33,loop-over-growing-collection,,E,Exact property of the case,
+ccc,tool,1,B7_03_vul,B7_03,vul,Operation may lead to a denial of essential contract function.,processQueue,30,loop-over-growing-collection,,E,Exact property of the case,
+ccc,tool,1,B61_01_safe,B61_01,safe,Non constructor function insufficiently restricts writes to to access control variables,initWallet,11,unauthorized-write-to-authorization-state,,E,Exact property of the case,
+ccc,tool,1,B61_01_vul,B61_01,vul,Non constructor function insufficiently restricts writes to to access control variables,initWallet,11,unauthorized-write-to-authorization-state,,E,Exact property of the case,
 openai_gpt-oss-120b,llm,1,B11_02_safe,B11_02,safe,1,mint,10,none,low,N,no vocabulary property,"Unrestricted Minting by Owner: The `mint` function is only guarded by `onlyOwner`, allowing the contract owner to mint an arbitrary amount of tokens to any addr"
 openai_gpt-oss-120b,llm,1,B11_02_vul,B11_02,vul,1,mint,10,unauthorized-mint,high,E,Exact property of the case,Unrestricted Mint Function: The `mint` function is declared as `external` without any access control modifiers. This allows any address to call `mint` and arbit
 openai_gpt-oss-120b,llm,1,B11_03_safe,B11_03,safe,1,burnFrom,19,none,low,N,no vocabulary property,Unrestricted token burning: The `burnFrom` function allows any address holding the `BURNER_ROLE` to burn tokens from *any* account without requiring the account

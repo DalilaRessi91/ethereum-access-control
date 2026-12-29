@@ -1,7 +1,7 @@
-# An Empirical Analysis of Access Control Patterns in Ethereum Smart Contracts — replication package
+# Access Control in Ethereum Smart Contracts: An Empirical Study of Patterns, Vulnerabilities and Detection — replication package
 
 This repository contains everything needed to regenerate the tables and numbers of the paper
-*An Empirical Analysis of Access Control Patterns in Ethereum Smart Contracts* (journal extension of
+*Access Control in Ethereum Smart Contracts: An Empirical Study of Patterns, Vulnerabilities and Detection* (journal extension of
 the DLT 2026 workshop paper *Access Control in Ethereum Smart Contracts*):
 
 - the **empirical characterization** of 181,378 Solidity source files (AST analysis, Sections 4 and 5);
@@ -23,13 +23,13 @@ docker run --rm --platform linux/amd64 -v "$PWD:/artifact" ac-artifact make tabl
 
 `make tables` recomputes the tables and the numbers quoted in the text from the stored results and compares them
 with the values printed in the paper (`evaluation/paper_values.json`). It ends with
-`1374 values of the paper checked: all match`. It uses only the Python standard library, so it also runs without
+`1405 values of the paper checked: all match`. It uses only the Python standard library, so it also runs without
 Docker. Other targets (`make help`):
 
 | Command | What it does | Time |
 |---|---|---|
 | `make tables` | parse the raw outputs, score them, recompute tables and numbers, check them against the paper | < 1 min |
-| `make agreement` | compare the final annotation of the LLM findings with the second, independent one | < 1 min |
+| `make agreement` | (also part of `make tables`) compare the final annotation of the LLM findings with the second, independent one | < 1 min |
 | `make test` | install pinned dependencies and run the Foundry tests (578 for the pairs, 15 for the workshop examples) | ~2 min |
 | `make inputs` | rebuild the tool inputs from the benchmark and check they equal the analysed ones | ~2 min |
 | `make tools` | re-run the nine tools; outputs already stored are kept (unpack them and delete a file to re-run it) | hours |
@@ -49,14 +49,15 @@ Docker. Other targets (`make help`):
 | Section 4.5 (validation of the analyzer) | `results/paper_empirical.json` | `empirical/paper_numbers.py` | `empirical/validation/` |
 | Section 5 and Appendix B: tables of the conditions, abstractions, OpenZeppelin contracts, operations and robustness; figure of the guards | `results/paper_empirical.json` | `empirical/paper_numbers.py` | `results/empirical/*.csv` |
 | Section 8: coverage, operations, mechanisms, performance | `results/paper_detection.json` | `evaluation/paper_numbers.py` | `results/scoring/` |
-| Section 8.3: error analysis | `results/paper_errors.json` | `evaluation/error_analysis.py` | `results/scoring/`, `evaluation/annotation/` |
+| Section 8.3: error analysis, and exact findings that the models do not mark as access control | `results/paper_errors.json` | `evaluation/error_analysis.py` | `results/scoring/`, `evaluation/annotation/`, `results/raw/llm/` |
+| Threats to validity: agreement between the two annotations | `results/paper_agreement.json` | `evaluation/annotation_agreement.py` | `evaluation/annotation/second_annotation.csv` |
 | Appendix C: detection rules | `results/paper_detection.json` | `evaluation/paper_numbers.py` | `evaluation/rules/table9_filtered.csv` |
 
 ## Layout
 
 ```
 benchmark/      Foundry project: src/pairs (140 cases), src/dlt (15 workshop examples), test/ (exploit tests),
-                manifest.csv (leaf, operation, guard form, vulnerable function, SHA-256 of every file)
+                manifest.csv (subcategory, operation, guard form, vulnerable function, SHA-256 of every file)
 tool_inputs/    the exact inputs given to the tools: flattened sources and compiled bytecode
 tools/          tool installation (setup.sh, pinned requirements, patches), run_tools.sh, make_inputs.py
 evaluation/     parse_results.py (raw outputs -> findings), spec/ (scoring criteria per rule and per case), score.py
@@ -90,16 +91,19 @@ pairs), EVM `paris`, OpenZeppelin Contracts 4.9.6, forge-std 1.18.0.
 
 ## Evaluation criteria
 
+The paper calls the fifteen lowest-level categories of the taxonomy *subcategories*; the data files and the scripts
+call them *leaves* (columns `leaf` and `leaves`, label `other leaf`).
+
 The criteria are fixed in `evaluation/spec/` before scoring and never derived from outputs:
 `rule_properties.csv` lists the detector rules whose flagged condition can, on its own, make a
-contract exploitable, with the property each detects and the taxonomy leaves of that property;
+contract exploitable, with the property each detects and the taxonomy subcategories of that property;
 `case_spec.csv` gives, for every case, the relevant program locations and the properties that count
 as exact. A finding at a relevant location is
 
 - **Exact (E)** — its property is one of the case's exact properties (the defect, or the unauthorized
   operation the attacker reaches through it);
-- **Partial (P)** — its property belongs to the case's leaf but is not exact for the case;
-- **other leaf** — its property belongs to another leaf: recorded in `results/scoring/other_leaf.csv`,
+- **Partial (P)** — its property belongs to the case's subcategory but is not exact for the case;
+- **other leaf** — its property belongs to another subcategory: recorded in `results/scoring/other_leaf.csv`,
   never counted;
 - **none** — anything else.
 
@@ -141,7 +145,8 @@ explanatory comments) and keeps OpenZeppelin imports as imports. Every model has
 
 - `openai/gpt-oss-120b` and `qwen/qwen3.8-27b` on Groq (`llm/run_groq.py`) and Nemotron 3 Nano 30B and GLM-4.7-Flash
   through Ollama (`llm/run_ollama.py`, temperature 1.0, context 16384 tokens) receive the same generic auditing prompt
-  with JSON output. The local models passed the screening in `llm/QUALIFICATION.md`.
+  with JSON output. For each finding the model also states whether it concerns access control (field `access_control`);
+  the answer does not affect the scoring and is analysed separately (Section 8.3). The local models passed the screening in `llm/QUALIFICATION.md`.
 - HKT-SmartAudit 8B, TrustLLM 7B and EVuLLM 7B are served by llama.cpp and receive the prompts of their authors
   (`llm/run_finetuned.py`; `llm/merge_lora.py` merges the EVuLLM adapter). The last two answer only safe or vulnerable.
 

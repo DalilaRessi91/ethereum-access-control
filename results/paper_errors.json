@@ -17,6 +17,12 @@
   "missed sample": "80",
   "missed sample, generic": "48",
   "missed sample, vague": "25",
-  "missed sample, consequence": "7"
+  "missed sample, consequence": "7",
+  "exact, not marked as access control": "118 of 1,343",
+  "exact, not marked, guards": "43 of 930",
+  "exact, not marked, B.5": "19 of 42",
+  "exact, not marked, B.6.3": "10 of 25",
+  "exact, not marked, B.7": "27 of 30",
+  "pairs marked both ways": "39"
  }
 }

@@ -1,0 +1,9 @@
+{
+ "tables": {},
+ "text": {
+  "findings annotated by both": "5,453",
+  "same property (%)": "89.0",
+  "fewer pairs with the second annotation": "3 to 8",
+  "models above the detectors, second annotation": "4"
+ }
+}

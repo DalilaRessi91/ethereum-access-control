@@ -289,7 +289,7 @@ def parse_smartbugs():
     Several runs may cover the same input (restarts); a successful result is preferred,
     otherwise the failure of the last run in run-id order is kept."""
     best = {}
-    for f in glob.glob(os.path.join(SB, "*", "*", "*", "*", "result.json")):
+    for f in sorted(glob.glob(os.path.join(SB, "*", "*", "*", "*", "result.json"))):
         parts = f.split(os.sep)
         tool, ds, iid = parts[-5], parts[-3], parts[-2]
         name = tool + (" [runtime]" if ds.endswith("_bin") else "")

@@ -22,6 +22,7 @@ tables:
 	python3 evaluation/pair_results.py
 	python3 evaluation/paper_numbers.py
 	python3 evaluation/error_analysis.py
+	python3 evaluation/annotation_agreement.py > /dev/null
 	python3 empirical/paper_numbers.py
 	python3 evaluation/check_paper.py
 

@@ -2733,182 +2733,182 @@ somo,v1_tx_authorization,ok,
 somo,v1_uninitialized,ok,
 somo,v1_variable_visibility,ok,
 somo,v1_wrong_constructor,ok,
-ccc,v1_tx_authorization,timeout,DOCKER_TIMEOUT
-ccc,v1_function_visibility,fail,DOCKER_KILL_OOM
-ccc,v1_forward_msg_data,timeout,DOCKER_TIMEOUT
-ccc,v1_replay,fail,DOCKER_KILL_OOM
-ccc,v1_tx_as_sender,fail,DOCKER_KILL_OOM
 ccc,v1_re_inherit,fail,DOCKER_KILL_OOM
-ccc,B61_01_safe,ok,
-ccc,B61_01_vul,ok,
-ccc,v1_missing_revert,timeout,DOCKER_TIMEOUT
-ccc,v1_variable_visibility,timeout,DOCKER_TIMEOUT
-ccc,v1_arbitrary_to,fail,DOCKER_KILL_OOM
-ccc,v1_uninitialized,timeout,DOCKER_TIMEOUT
-ccc,v1_dos_gas,timeout,DOCKER_TIMEOUT
-ccc,v1_incorrect_guard,timeout,DOCKER_TIMEOUT
-ccc,v1_missing_guard,fail,DOCKER_KILL_OOM
-ccc,v1_re_initialized,fail,DOCKER_KILL_OOM
-ccc,v1_wrong_constructor,timeout,DOCKER_TIMEOUT
-ccc,B31_01_vul,timeout,DOCKER_TIMEOUT
-ccc,B21_04_vul,fail,DOCKER_KILL_OOM
-ccc,B42_02_vul,timeout,DOCKER_TIMEOUT
-ccc,B21_02_vul,timeout,DOCKER_TIMEOUT
-ccc,B42_01_safe,fail,DOCKER_KILL_OOM
+ccc,B11_01_vul,timeout,DOCKER_TIMEOUT
+ccc,B11_03_vul,timeout,DOCKER_TIMEOUT
 ccc,B11_09_safe,timeout,DOCKER_TIMEOUT
 ccc,B11_10_vul,fail,DOCKER_KILL_OOM
-ccc,B11_01_vul,timeout,DOCKER_TIMEOUT
+ccc,B12_03_vul,timeout,DOCKER_TIMEOUT
+ccc,B21_02_vul,timeout,DOCKER_TIMEOUT
+ccc,B21_04_vul,fail,DOCKER_KILL_OOM
+ccc,B31_01_vul,timeout,DOCKER_TIMEOUT
+ccc,B32_04_safe,fail,DOCKER_KILL_OOM
+ccc,B42_01_safe,fail,DOCKER_KILL_OOM
+ccc,B42_02_vul,timeout,DOCKER_TIMEOUT
 ccc,B5_01_vul,fail,DOCKER_KILL_OOM
 ccc,B5_03_vul,fail,DOCKER_KILL_OOM
-ccc,B11_03_vul,timeout,DOCKER_TIMEOUT
-ccc,B12_03_vul,timeout,DOCKER_TIMEOUT
 ccc,B63_02_vul,timeout,DOCKER_TIMEOUT
-ccc,B32_04_safe,fail,DOCKER_KILL_OOM
-ccc,B44_01_safe,timeout,DOCKER_TIMEOUT
+ccc,v1_arbitrary_to,fail,DOCKER_KILL_OOM
+ccc,v1_dos_gas,timeout,DOCKER_TIMEOUT
+ccc,v1_forward_msg_data,timeout,DOCKER_TIMEOUT
+ccc,v1_function_visibility,fail,DOCKER_KILL_OOM
+ccc,v1_incorrect_guard,timeout,DOCKER_TIMEOUT
+ccc,v1_missing_guard,fail,DOCKER_KILL_OOM
+ccc,v1_missing_revert,timeout,DOCKER_TIMEOUT
+ccc,v1_re_initialized,fail,DOCKER_KILL_OOM
+ccc,v1_replay,fail,DOCKER_KILL_OOM
+ccc,v1_tx_as_sender,fail,DOCKER_KILL_OOM
+ccc,v1_tx_authorization,timeout,DOCKER_TIMEOUT
+ccc,v1_uninitialized,timeout,DOCKER_TIMEOUT
+ccc,v1_variable_visibility,timeout,DOCKER_TIMEOUT
+ccc,v1_wrong_constructor,timeout,DOCKER_TIMEOUT
 ccc,B41_01_vul,timeout,DOCKER_TIMEOUT
 ccc,B42_02_safe,timeout,DOCKER_TIMEOUT
-ccc,B7_03_vul,ok,
-ccc,B61_01_proxy,ok,
-ccc,B7_02_vul,ok,
-ccc,B11_38_vul,ok,
+ccc,B44_01_safe,timeout,DOCKER_TIMEOUT
 ccc,B11_38_safe,ok,
+ccc,B11_38_vul,ok,
 ccc,B41_02_safe,ok,
 ccc,B41_02_vul,ok,
-ccc,B7_03_safe,ok,
 ccc,B5_05_safe,ok,
-mando,v1_tx_authorization,fail,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file'
-mando,v1_function_visibility,ok,
-mando,v1_missing_revert,ok,
-mando,v1_variable_visibility,ok,
+ccc,B61_01_proxy,ok,
+ccc,B7_02_vul,ok,
+ccc,B7_03_safe,ok,
+ccc,B7_03_vul,ok,
+ccc,B61_01_safe,ok,
+ccc,B61_01_vul,ok,
 mando,v1_arbitrary_to,fail,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file'
-mando,v1_forward_msg_data,ok,
-mando,v1_uninitialized,ok,
-mando,v1_replay,ok,
 mando,v1_tx_as_sender,ok,
-mando,v1_dos_gas,fail,exception (ValueError: Failed to generate CFG for /sb/Example.sol)
-mando,v1_incorrect_guard,fail,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file'
-mando,v1_missing_guard,ok,
-mando,v1_re_initialized,ok,
-mando,v1_wrong_constructor,fail,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file'
-mando,v1_re_inherit,ok,
-mando,B61_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/WalletLibrary.sol)
-mando,B61_01_vul,fail,exception (ValueError: Failed to generate CFG for /sb/WalletLibrary.sol)
-mando,B31_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B42_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B21_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_12_safe,fail,exception (ValueError: Failed to generate CFG for /sb/RewardsDistributor.sol)
-mando,B12_08_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B31_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_08_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B21_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B43_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B42_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B21_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B42_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B21_03_vul,fail,exception (ValueError: Failed to generate CFG for /sb/Coupon.sol)
-mando,B42_03_vul,fail,exception (ValueError: Failed to generate CFG for /sb/Bridge.sol)
-mando,B11_09_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B42_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B21_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B61_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B5_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/Cheque.sol)
-mando,B11_13_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_05_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B44_03_safe,ok,
-mando,B62_02_vul,fail,exception (ValueError: Failed to generate CFG for /sb/Aggregator.sol)
-mando,B11_13_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
 mando,B11_07_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_08_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B22_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_06_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_12_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B7_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B5_05_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B62_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_04_vul,fail,exception (ValueError: Failed to generate CFG for /sb/FeeVault.sol)
 mando,B11_10_vul,fail,exception (ValueError: Failed to generate CFG for /sb/FlashBorrower.sol)
-mando,B12_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B63_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_14_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_11_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_05_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B5_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B7_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B62_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_05_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_14_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B44_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B5_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_03_safe,fail,exception (ValueError: Failed to generate CFG for /sb/StableToken.sol)
-mando,B41_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/RewardPool.sol)
-mando,B5_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B44_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_03_vul,fail,exception (ValueError: Failed to generate CFG for /sb/StableToken.sol)
-mando,B44_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B5_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B44_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B22_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B41_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B42_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B32_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B22_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B44_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B22_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B62_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B5_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B41_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B32_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B22_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/Treasury.sol)
-mando,B7_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_08_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B63_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/SwapRouter.sol)
-mando,B12_07_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B43_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_09_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B32_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B21_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B32_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B32_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B22_02_safe,fail,exception (ValueError: Failed to generate CFG for /sb/Token.sol)
-mando,B43_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B41_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B32_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B5_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_10_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_06_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B63_01_vul,fail,exception (ValueError: Failed to generate CFG for /sb/SwapRouter.sol)
-mando,B42_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B21_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B63_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B31_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B21_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B32_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B43_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_07_vul,fail,error parsing results: Expecting value: line 1 column 1 (char 0);exception (ValueError: Failed to generate CFG for /sb/Marketplace.sol)
-mando,B61_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B42_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_07_safe,fail,exception (ValueError: Failed to generate CFG for /sb/UpgradeableProxy.sol)
-mando,B12_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B12_05_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B11_11_safe,fail,exception (ValueError: Failed to generate CFG for /sb/StakingPool.sol)
 mando,B12_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B5_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
-mando,B7_03_vul,fail,exception (ValueError: Failed to generate CFG for /sb/WithdrawalQueue.sol)
-mando,B61_01_proxy,fail,exception (ValueError: Failed to generate CFG for /sb/Wallet.sol)
-mando,B7_02_vul,fail,exception (ValueError: Failed to generate CFG for /sb/RevenueShare.sol)
-mando,B11_38_vul,fail,exception (ValueError: Failed to generate CFG for /sb/Custody.sol)
+mando,B21_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B21_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B31_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B42_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B44_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,v1_forward_msg_data,ok,
+mando,v1_function_visibility,ok,
+mando,v1_missing_guard,ok,
+mando,v1_missing_revert,ok,
+mando,v1_re_inherit,ok,
+mando,v1_re_initialized,ok,
+mando,v1_replay,ok,
+mando,v1_tx_authorization,fail,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file'
+mando,v1_uninitialized,ok,
+mando,v1_variable_visibility,ok,
+mando,v1_wrong_constructor,fail,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file'
 mando,B11_38_safe,fail,exception (ValueError: Failed to generate CFG for /sb/Custody.sol)
+mando,B11_38_vul,fail,exception (ValueError: Failed to generate CFG for /sb/Custody.sol)
 mando,B41_02_safe,fail,exception (ValueError: Failed to generate CFG for /sb/UserVault.sol)
 mando,B41_02_vul,fail,exception (ValueError: Failed to generate CFG for /sb/UserVault.sol)
-mando,B7_03_safe,fail,exception (ValueError: Failed to generate CFG for /sb/WithdrawalQueue.sol)
 mando,B5_05_safe,fail,exception (ValueError: Failed to generate CFG for /sb/Voucher.sol)
+mando,B61_01_proxy,fail,exception (ValueError: Failed to generate CFG for /sb/Wallet.sol)
+mando,B7_02_vul,fail,exception (ValueError: Failed to generate CFG for /sb/RevenueShare.sol)
+mando,B7_03_safe,fail,exception (ValueError: Failed to generate CFG for /sb/WithdrawalQueue.sol)
+mando,B7_03_vul,fail,exception (ValueError: Failed to generate CFG for /sb/WithdrawalQueue.sol)
+mando,B61_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/WalletLibrary.sol)
+mando,B61_01_vul,fail,exception (ValueError: Failed to generate CFG for /sb/WalletLibrary.sol)
+mando,v1_dos_gas,fail,exception (ValueError: Failed to generate CFG for /sb/Example.sol)
+mando,v1_incorrect_guard,fail,DOCKER_KILL_OOM;error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file'
+mando,B11_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/Treasury.sol)
+mando,B11_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_03_safe,fail,exception (ValueError: Failed to generate CFG for /sb/StableToken.sol)
+mando,B11_03_vul,fail,exception (ValueError: Failed to generate CFG for /sb/StableToken.sol)
+mando,B11_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_04_vul,fail,exception (ValueError: Failed to generate CFG for /sb/FeeVault.sol)
+mando,B11_05_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_05_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_06_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_06_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_07_safe,fail,exception (ValueError: Failed to generate CFG for /sb/UpgradeableProxy.sol)
+mando,B11_08_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_08_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_09_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_09_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_10_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_11_safe,fail,exception (ValueError: Failed to generate CFG for /sb/StakingPool.sol)
+mando,B11_11_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_12_safe,fail,exception (ValueError: Failed to generate CFG for /sb/RewardsDistributor.sol)
+mando,B11_12_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_13_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_13_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_14_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B11_14_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_05_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_05_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_07_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_07_vul,fail,error parsing results: Expecting value: line 1 column 1 (char 0);exception (ValueError: Failed to generate CFG for /sb/Marketplace.sol)
+mando,B12_08_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B12_08_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B21_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B21_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B21_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B21_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B21_03_vul,fail,exception (ValueError: Failed to generate CFG for /sb/Coupon.sol)
+mando,B21_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B22_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B22_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B22_02_safe,fail,exception (ValueError: Failed to generate CFG for /sb/Token.sol)
+mando,B22_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B22_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B22_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B31_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B31_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B32_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B32_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B32_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B32_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B32_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B32_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B32_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B41_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/RewardPool.sol)
+mando,B41_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B41_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B41_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B42_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B42_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B42_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B42_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B42_03_vul,fail,exception (ValueError: Failed to generate CFG for /sb/Bridge.sol)
+mando,B42_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B42_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B43_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B43_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B43_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B43_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B44_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B44_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B44_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B44_03_safe,ok,
+mando,B44_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B5_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/Cheque.sol)
+mando,B5_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B5_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B5_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B5_03_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B5_03_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B5_04_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B5_04_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B5_05_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B61_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B61_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B62_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B62_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B62_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B62_02_vul,fail,exception (ValueError: Failed to generate CFG for /sb/Aggregator.sol)
+mando,B63_01_safe,fail,exception (ValueError: Failed to generate CFG for /sb/SwapRouter.sol)
+mando,B63_01_vul,fail,exception (ValueError: Failed to generate CFG for /sb/SwapRouter.sol)
+mando,B63_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B63_02_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B7_01_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B7_01_vul,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 
+mando,B7_02_safe,fail,error parsing results: file could not be opened successfully: - method gz: ReadError('empty file') - method bz2: ReadError('not a bzip2 file') - method xz: ReadError('not an lzma file') - method tar: 

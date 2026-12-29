@@ -9,8 +9,9 @@ Conventions stated in the paper
   a pair is 'consistently' distinguished when it is distinguished in every repetition.
 - Binary classifiers have no property: they enter the outcome table and the metrics only.
 - An input without a valid response is a failed analysis.
-- Contract-level metrics exclude pairs with an error or incomplete analysis; per-leaf averages give
-  each leaf the same weight, a leaf without positive predictions has precision 0."""
+- Contract-level metrics exclude pairs with an error or incomplete analysis; averages give each
+  subcategory (leaf of the taxonomy) the same weight, a subcategory without positive predictions has precision 0.
+  They are not reported for an approach that completes the analysis of no pair in some subcategory."""
 from decimal import Decimal, ROUND_HALF_UP
 import sys, os, csv, json, re, statistics, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -141,6 +142,7 @@ RULELEAVES = {'achecker': {'B.1.1', 'B.4.1', 'B.4.2', 'B.4.3', 'B.4.4', 'B.6.2'}
 _ok = ('no exact rule', 'exact rule not applicable to the form', 'error', 'incomplete')
 _norule = [c for c in CASES if all(ROW[(t, '1', c)]['situation'] in _ok for t in TOOLS)]
 m('NoRuleMasked', sum(1 for c in _norule if any(ROW[(t, '1', c)]['situation'] in ('error', 'incomplete') and INFO[c]['leaf'] in RULELEAVES[t] for t in RULELEAVES)))
+m('NoRuleSure', len(_norule) - int(M['NoRuleMasked']))
 m('DetUndist', len(CASES) - len(DET)); m('DetUndistWithRule', len(CASES) - len(DET) - N['pairs_without_applicable_exact_rule_in_any_tool'])
 g = LLMS[0]
 m('GptMean', fmt(mean_count(g, set(CASES)))); m('QwenMean', fmt(mean_count(LLMS[1], set(CASES)))); m('HktMean', fmt(mean_count(LLMS[4], set(CASES))))
@@ -155,6 +157,26 @@ m('DetUncoveredLeaves', L([lf for lf in LEAVES if not (DET & leaf_cases(lf))]))
 m('LLMUncoveredLeaves', L([lf for lf in LEAVES if not (anyrun & leaf_cases(lf))]))
 m('LLMInconsistentLeaves', L([lf for lf in LEAVES if not (LLMC & leaf_cases(lf))]))
 m('DetBOne', f"{len(DET & leaf_cases('B.1.1'))} of {len(leaf_cases('B.1.1'))}"); m('DetBTwo', f"{len(DET & leaf_cases('B.1.2'))} of {len(leaf_cases('B.1.2'))}")
+
+# ---- guard pairs (B.1) and the other pairs, separately ----
+for key, cs in (('Guard', {c for c in CASES if INFO[c]['leaf'].startswith('B.1.')}), ('Other', {c for c in CASES if not INFO[c]['leaf'].startswith('B.1.')})):
+    m(key + 'Pairs', len(cs)); m(key + 'Det', len(DET & cs)); v = sorted((mean_count(s_, cs) for s_ in LLMS), reverse=True)
+    if key == 'Guard': m('GuardLLMRange', f'{fmt(v[-1])} to {fmt(v[0])}')
+    else: m('OtherLLM', f'{fmt(v[0])}, {fmt(v[1])}, {fmt(v[-1])} to {fmt(v[2])}')
+# ---- what a single detector achieves, against the union of the nine ----
+import itertools
+DT = {t: dist(t, '1') for t in TOOLS}
+def tools_needed(cs): return next(k for k in range(len(TOOLS) + 1) for ts in itertools.combinations(TOOLS, k) if DET & cs <= set().union(*[DT[t] for t in ts]))
+OP24 = {c for c in CASES if 'operation' in INFO[c]['controlled_axis'].split(';')}
+m('OneToolOnly', sum(sum(c in DT[t] for t in TOOLS) == 1 for c in DET)); m('ToolsForUnion', tools_needed(set(CASES)))
+m('ToolsForMissingGuards', tools_needed(leaf_cases('B.1.1'))); m('BestMissingGuards', max(len(DT[t] & leaf_cases('B.1.1')) for t in TOOLS))
+m('LeavesNoCompleteDet', sum(not any(leaf_cases(lf) <= DT[t] for t in TOOLS) for lf in LEAVES))
+m('BestDetGuard', max(len(DT[t] & leaf_cases('B.1.1') | DT[t] & leaf_cases('B.1.2')) for t in TOOLS)); m('BestDetOther', max(len(DT[t] - leaf_cases('B.1.1') - leaf_cases('B.1.2')) for t in TOOLS))
+m('OpAxisAlone', L([f'{NAME[t]} {len(DT[t] & OP24)}' for t in sorted(TOOLS, key=lambda t: -len(DT[t] & OP24))[:2]])); m('OpAxisOthersMax', sorted(len(DT[t] & OP24) for t in TOOLS)[-3])
+# ---- composition of the benchmark ----
+MAN = [r for r in csv.DictReader(open(os.path.join(ROOT, 'benchmark', 'manifest.csv'))) if r['in_primary_evaluation'] == 'yes']
+m('PairsFromRules', sum(1 for r in MAN if r['origin'])); m('PairsFromTaxonomy', sum(1 for r in MAN if not r['origin']))
+m('PairsSmallChange', sum(1 for r in MAN if int(r['diff_lines']) <= 2))
 
 # ---- LLMs against detectors ----
 llm_means = {s_: mean_count(s_, set(CASES)) for s_ in LLMS}
@@ -198,7 +220,7 @@ for lf in LEAVES:
     r += [cell(mean_count(s, cs), n) for s in LLMS]
     rows.append(' & '.join(r) + ' \\\\')
 rows.append('\\midrule')
-rows.append(' & '.join(['Leaves', str(len(LEAVES))] + [str(nleaves(dist(t, '1'))) for t in TOOLS] + [f'\\textbf{{{nleaves(DET)}}}'] +
+rows.append(' & '.join(['Subcategories', str(len(LEAVES))] + [str(nleaves(dist(t, '1'))) for t in TOOLS] + [f'\\textbf{{{nleaves(DET)}}}'] +
                        [str(nleaves(some(s))) for s in LLMS]) + ' \\\\')
 rows.append(' & '.join(['Pairs', str(len(CASES))] + [str(len(dist(t, '1'))) for t in TOOLS] + [f'\\textbf{{{len(DET)}}}'] +
                        [fmt(mean_count(s, set(CASES))) for s in LLMS]) + ' \\\\')
@@ -239,6 +261,7 @@ pop_ops = collections.defaultdict(set)
 for c in CASES: pop_ops[INFO[c]['operation']].add(c)
 m('MintPop', f"{len(DET & pop_ops['mint'])} of {len(pop_ops['mint'])}"); m('RolePop', f"{len(DET & pop_ops['role management'])} of {len(pop_ops['role management'])}")
 m('PausePop', len(DET & (pop_ops['pause'] | pop_ops['unpause']))); m('PausePopN', len(pop_ops['pause'] | pop_ops['unpause']))
+m('UpgradePop', f"{len(DET & pop_ops['upgrade'])} of {len(pop_ops['upgrade'])}"); m('PausePopDist', len(DET & (pop_ops['pause'] | pop_ops['unpause'])))
 m('EtherRec', len(detrec(pop_ops['transfer/send']))); m('EtherDist', len(DET & pop_ops['transfer/send'])); m('EtherN', len(pop_ops['transfer/send']))
 
 MECH = {'transfer/send': 'owner, \\texttt{require} (reference)', 'owner via custom modifier': 'owner, custom modifier',
@@ -309,6 +332,7 @@ def metr(s, run):
     return dict(n=tp + fn, mi=prf(tp, fp, fn), ma=[statistics.mean(x[i] for x in per) for i in range(3)] if per else [0, 0, 0])
 PERF = {s: [metr(s, r) for r in RUNS[s]] for s in TOOLS + LLMS + BIN if RUNS[s]}
 def mean(s, k, i): return statistics.mean(x[k][i] for x in PERF[s])
+def covers_all(s): return all(sum(counts(s, r, leaf_cases(lf))) for r in RUNS[s] for lf in LEAVES)
 prow = []
 for grp, ss in (('Detectors', TOOLS), ('LLMs', LLMS), ('Binary', BIN)):
     ss = [x for x in ss if x in PERF]
@@ -319,7 +343,7 @@ for grp, ss in (('Detectors', TOOLS), ('LLMs', LLMS), ('Binary', BIN)):
         n = statistics.mean(x['n'] for x in PERF[s]); mark = '$^{*}$' if n < len(CASES) else ''
         head = f'\\multirow{{{len(ss)}}}{{*}}{{\\rotatebox{{90}}{{\\scriptsize {grp}}}}}' if i_ == 0 else ''
         prow.append(f"{head} & {NAME[s]}{mark} & {fmt(n)} & \\textbf{{{fmt(cnt['D'])}}} & {fmt(cnt['B'])} & {fmt(cnt['S'])} & {fmt(cnt['N'])} & " +
-                    ' & '.join(f'{mean(s, "ma", i):.2f}' for i in range(3)) + ' \\\\')
+                    ' & '.join(f'{mean(s, "ma", i):.2f}' if covers_all(s) else '--' for i in range(3)) + ' \\\\')
 PERFROWS = '\n'.join(prow)
 full = [t for t in TOOLS if PERF[t][0]['n'] == len(CASES)]
 m('DetMaxRecall', f"{max(mean(t, 'mi', 1) for t in full):.2f}")
@@ -382,7 +406,7 @@ for t_ in order:
         rname = SHORTRULE.get(r['rule'], r['rule'])
         rule = rname.replace('_', '\\_\\allowbreak{}').replace('-', '-\\allowbreak{}')
         rule = rule if r['tool'] == 'ccc' or r['rule'].startswith('SWC-') else '\\texttt{' + rule + '}'
-        longrows.append(f"{TOOLNAME[t_] if i_ == 0 else ''} & {rule} & {prop} & {lv_} & {'yes' if r['exploitable_alone'] == 'yes' else 'context'} \\\\")
+        longrows.append(f"{TOOLNAME[t_] if i_ == 0 else ''} & {rule} & {prop} & {lv_} & {'yes' if r['exploitable_alone'] == 'yes' else 'conditional'} \\\\")
 RULEROWSLONG = '\n'.join(longrows)
 m('NKeptRules', len(KEPT)); m('NKeptAlone', sum(1 for r in KEPT if r['exploitable_alone'] == 'yes'))
 

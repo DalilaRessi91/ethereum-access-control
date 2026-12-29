@@ -1531,9 +1531,9 @@ wake,B63_01,vul,unchecked-return-value,ignored-return-value,swap,24,other leaf,p
 wake,B63_03,safe,unchecked-return-value,ignored-return-value,deposit,17,other leaf,property of B.1.2,Unchecked return value
 wake,B63_03,vul,unchecked-return-value,ignored-return-value,deposit,16,other leaf,property of B.1.2,Unchecked return value
 somo,B43_01,vul,bypassable-modifier,bypassable-modifier,__OwnableBase_init,,E,Exact property of the case,SoMo: modifier bypassable via this entry point
-ccc,B61_01,safe,Non constructor function insufficiently restricts writes to to access control variables,unauthorized-write-to-authorization-state,initWallet,11,E,Exact property of the case,
-ccc,B61_01,vul,Non constructor function insufficiently restricts writes to to access control variables,unauthorized-write-to-authorization-state,initWallet,11,E,Exact property of the case,
-ccc,B7_03,vul,Operation may lead to a denial of essential contract function.,loop-over-growing-collection,processQueue,30,E,Exact property of the case,
 ccc,B41_02,safe,Non constructor function insufficiently restricts writes to to access control variables,unauthorized-write-to-authorization-state,initialize,421,E,Exact property of the case,
 ccc,B41_02,vul,Non constructor function insufficiently restricts writes to to access control variables,unauthorized-write-to-authorization-state,initialize,417,E,Exact property of the case,
 ccc,B7_03,safe,Operation may lead to a denial of essential contract function.,loop-over-growing-collection,processQueue,33,E,Exact property of the case,
+ccc,B7_03,vul,Operation may lead to a denial of essential contract function.,loop-over-growing-collection,processQueue,30,E,Exact property of the case,
+ccc,B61_01,safe,Non constructor function insufficiently restricts writes to to access control variables,unauthorized-write-to-authorization-state,initWallet,11,E,Exact property of the case,
+ccc,B61_01,vul,Non constructor function insufficiently restricts writes to to access control variables,unauthorized-write-to-authorization-state,initWallet,11,E,Exact property of the case,
